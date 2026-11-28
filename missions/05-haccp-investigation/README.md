@@ -128,6 +128,50 @@ Preserve the source's tasks:
 
 **Assessment:** learners submit one hazard-prevention procedure and one completed monitoring record. The thermometer presentation can be an extension or instructor-assigned deliverable.
 
+## Verified supplementary source — Excellent, Module 6, “Safety and Nutrition” (pp. 126–131)
+
+**Provenance:** Excellent, Module 6 “Catering in Theory”, pp. 126–131, worksheet file “HACCP System_Excellent.pdf”. All six pages were visually inspected. This is a supplementary English-language resource, not Culinary Essentials source text.
+
+### Page 126 — HACCP overview
+- Defines HACCP as Hazard Analysis and Critical Control Point.
+- Describes it as a recognised, self-regulatory system for responsible and continuous management of food-safety hazards.
+- Covers food processing, preparation, storage and serving.
+- Identifies biological, physical and chemical hazards, with examples.
+- Describes CCPs as predetermined checks at specified points in food production/preparation, including monitoring, storage, temperature, cooking time and correct food handling.
+- Mentions manual checks and CAM (computer-aided manufacturing) as a machinery-control software concept.
+- Warm-up asks what HACCP and CAM stand for; vocabulary includes self-regulatory, processing, precaution, foreign body, detergents and inspections.
+
+### Page 127 — Hazard classification
+- Picture-based hazards include sneezing, rat poison, mould on bread, knife on table, insecticide left out, glass on floor, dripping blood, flame too high, earring in food, bleach in a bucket, dog eating, and unsafe chemical use.
+- Learners classify examples as biological, physical or chemical hazards.
+- Preserve the source's classification activity as an interactive visual sorting task; do not reveal matches before submission.
+
+### Page 128 — HACCP principles and preparation
+- Source describes preparatory activities: form a working group, describe products, define product consumer, draw one or more flow charts, and validate flow charts on site.
+- Seven principles are presented:
+  1. Hazard analysis — identify biological, chemical and physical hazards; source formula: frequency × seriousness × probability of hazard.
+  2. Identify CCPs — operating factor, phase or processing activity where measures prevent, eliminate or reduce hazards to acceptable levels; decision tree.
+  3. Define critical limits — parameters confirming acceptability of a monitored CCP, including physical, chemical, normative or behavioural values such as time, temperature, procedure and product quantity.
+- Flow chart definition: graphical/symbolic representation of a process, with steps represented by symbols and arrows indicating direction.
+- Decision tree: yes/no model for deciding whether a raw material or work phase should be considered critical.
+- Activity: sequence the preparatory actions.
+
+### Page 129 — Monitoring, corrective action, verification and records
+- Principle 4: establish a monitoring system for each CCP to maintain critical limits.
+- Principle 5: define corrective measures when a CCP exceeds limits or a potentially dangerous product is found; source says measures should be planned in advance and applied promptly.
+- Principle 6: apply inspection/evaluation procedures regularly; verify documentation against actual activity and check that monitoring and corrective actions are applied.
+- Principle 7: create a recording system; records must reflect the business and comply with relevant law, and be available for health-authority inspection.
+- Listening 2.10 concerns application of monitoring; Listening 2.11 concerns corrective measures. Exact audio files remain unmapped.
+
+### Page 130–131 — Critical points and critical limits
+- Critical points differ by food process and product.
+- Examples include staff hygiene/training and environmental/equipment cleaning; cooking times and temperatures; cooling times; temperature and exposure time for hot/cold foods; meat mincing hygiene; water quality, salt/nitrate concentrations, pH and water content for artisan cured meats; staff/equipment/environment during retail cutting; tool/cutlery cleaning; ice from drinking-water sources; qualified suppliers and pesticide limits for produce; and purchasing from qualified suppliers for bread.
+- Page 131 activities ask learners to match products to critical points and limits, identify synonyms, complete Listening 2.12, and prepare a 3–5 minute presentation on three food processes and three food products, their critical points and critical limits.
+- Exact audio file for 2.12 remains unmapped.
+
+### Integration rule
+Add the Excellent content as a clearly labelled English-language layer: vocabulary, visual hazard classification, process flow chart, decision-tree activity, principle sequencing, monitoring/corrective-action reading, and short presentation. Do not collapse these tasks into a generic quiz. Audio tasks 2.10–2.12 remain disabled until exact track-to-script matching is complete. All operational limits and legal references require jurisdictional review before production.
+
 ## Assessment rubric (proposed)
 - HACCP concept and flow-of-food definition: 0–2
 - Seven-step sequence: 0–2
