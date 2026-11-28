@@ -57,3 +57,10 @@ scripts/              Build and validation utilities
 Repository foundation only. No source course files or finished application have been imported yet.
 
 See [Project architecture](docs/architecture.md), [Content workflow](docs/content-workflow.md), and [Quality checklist](docs/quality-checklist.md).
+
+
+## Mission scenarios
+
+Mission scripts are first-class project assets and are maintained in `missions/`, not buried in application code. Each mission has a dedicated folder containing its narrative brief, screen-by-screen script, learning objectives, source map, interactions, answer/feedback rules, visual and audio requirements, assessment criteria, and QA status.
+
+See [Mission design index](missions/README.md) and the [mission specification template](missions/_template/README.md).
