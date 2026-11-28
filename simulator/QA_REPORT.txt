@@ -1,0 +1,34 @@
+GOLDEN SERVICE QUEST 5.3.0 · COURSEBOOK LANGUAGE LAB + FINAL AUDIT
+
+Validation performed
+- JavaScript syntax checked for every file in js/.
+- SCORM 1.2 imsmanifest.xml parsed; 204 unique declared resources exist in the package folder.
+- All 16 audio tracks added for Cases 02–07 are present and declared in the manifest.
+- Language Lab bank integrity checked for Cases 02–07: questions, answer indexes, source labels, matching keys, sequence order, grammar references, glossaries and writing word-count criteria.
+- Case 02–07 banks each contain a reading activity, listening activity, writing activity, coursebook grammar reference, vocabulary, and a matching activity; Case 03 includes a recipe-sequencing activity.
+- Correct answer positions are varied. Incorrect-answer feedback does not display the answer key.
+- Case-specific Language Lab progress and score are saved so an unfinished lab resumes after exit; retry clears that case’s saved matching and sequence selections.
+- Case 01’s dedicated six-tab Language Lab was not modified; the existing case route and order-first-in-Case-03 rule were retained.
+
+Course map checked
+- Case 02: EXCELLENT! Module 3 + Module 6 safety pages; tracks 1.21 and 1.22.
+- Case 03: EXCELLENT! Modules 2–5; tracks 1.10, 1.15, 1.26, 1.28 and 1.29.
+- Case 04: EXCELLENT! Module 7; tracks 2.19, 2.22 and 2.23.
+- Case 05: EXCELLENT! Modules 6 and 2 hygiene; tracks 2.10 and 2.17.
+- Case 06: EXCELLENT! Modules 5 and 7; tracks 2.04, 2.05 and 2.07.
+- Case 07: EXCELLENT! Modules 7 and 5; tracks 2.04 and 2.28.
+
+Validation limits
+- The browser security policy blocked opening a local file:// package for visual preview. Static JavaScript, activity-data, SCORM XML and resource checks passed.
+- A live Moodle SCORM launch was not available, so LMS resume and grade reporting still need confirmation in Moodle.
+
+Case 08 integration — Final Safety Audit
+- Added Case 08 to the existing Case Academy hub; it unlocks only after Case 07 is complete.
+- Added 35 sequential project screens, one Continue action per screen, a screen progress bar, editable project fields and a dynamic inspection-sheet builder.
+- Included the source project requirements, suggested interview questions, Safety Manual task, HACCP task and selected Review and Applications activities.
+- Preserved the distinction between source requirements and simulator scaffolding; local inspection rules and emergency contacts are not invented.
+- The final SCORM completion status is now reserved for submission of Case 08; closing Case 07 no longer marks the SCO complete.
+- Updated the SCORM manifest to include js/case08-project.js.
+- Static validation: Case 08 JavaScript syntax passed; manifest XML parsed; every manifest-declared resource exists.
+- Case 08 data array contains 35 screens.
+- A live browser visual test and Moodle SCORM launch were not available in this build session; verify navigation, project persistence, mobile layout and LMS completion after import.

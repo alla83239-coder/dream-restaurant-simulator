@@ -1,0 +1,7 @@
+
+/* QA-only recipe key; visible only when the URL contains ?cookdebug=1 */
+.cook-answer-key{margin:18px 0;padding:13px 16px;border:1px dashed rgba(225,190,120,.55);border-radius:12px;background:rgba(216,178,105,.08);color:#eadfc9;font-size:12px}
+.cook-answer-key summary{cursor:pointer;color:#f0d69c;font-weight:700;letter-spacing:.04em}
+.cook-answer-key ol{padding-left:22px;line-height:1.65}
+.cook-answer-key p{margin:7px 0}
+.cook-submit-row button:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.4)}
