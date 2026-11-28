@@ -56,6 +56,45 @@ A guest reports feeling unwell after a meal. The manager asks the learner to inv
 - Complete source MCQ and short scenario response.
 - Submit an outbreak-response plan outline.
 
+## Verified supplementary source — Excellent, Module 6, “Safety and Nutrition” (pp. 132–137)
+
+**Provenance:** Excellent, Module 6 “Catering in Theory”, pp. 132–137, worksheet file “Sanitation Challenges_Excellent!”. These pages were visually inspected. They are an additional English-language resource and must not be relabelled as Culinary Essentials content.
+
+### Page 132 — Food transmitted infections and food poisoning
+- Foodstuffs of vegetable and animal origin can be breeding grounds for microbes because of chemical and physical characteristics.
+- Not all microorganisms are harmful; lactic bacteria are important in fermented products such as wine/yoghurt and cured meats such as salami because they reduce pH and increase preservation time.
+- Pathogenic bacteria/spores can colonise the intestine and produce toxins.
+- Bacteria grow in the presence of oxygen; foods of animal origin (meat, fish, eggs, dairy) are particularly relevant; water and pH conditions affect growth.
+- Room temperature facilitates bacterial growth; high temperatures kill microorganisms; low temperatures render bacteria inactive but do not kill them. The source says bacteria can double every 20 minutes in favourable conditions.
+- WHO note in the source discusses changes in eating patterns and foodborne illness incidence.
+- Activities: tick contributing factors (acidity, alkalinity, fermentation, oxygen, temperature, water); reading comprehension with ten statements.
+
+### Page 133 — Bacteria, food sources and prevention
+- Vocabulary: breeding ground, microbes, lactic, pH, pathogenic, spore, colonise, intestine.
+- Listening 2.13: complete a table of bacteria, food source and prevention for Bacillus cereus, Campylobacter, E. coli, Listeria, Salmonella and Staphylococcus aureus.
+- Speaking: explain which foods transmit each bacterium and how to prevent it.
+- Audio 2.13 is not yet mapped to an exact file; keep this listening task disabled until verified.
+
+### Page 134–135 — Risks and preventive measures (1)
+- Cured meat and vegetable products preserved in oil: source discusses Clostridium botulinum and the conditions/controls for prevention.
+- Cooked meat: source discusses Clostridia risk if cooked products are cooled slowly; preventive measures include rapid cooling or maintaining high temperature until service.
+- Long-life canned foods: damaged packaging (dents, rust, corrosion) can make products dangerous/altered; source advises dry, airy storage.
+- Deep-frozen food: freezing stops microbial proliferation but does not necessarily destroy microorganisms; avoid overloading freezers, cool products before freezing, prevent condensation and frost.
+- Activities: classify foods by risk; complete a mind map of foods/additives/processes; Listening 2.14 on procedures for cooked meats and preserving vegetables; writing lists of procedures for canned and frozen food.
+- Audio 2.14 is not yet mapped; do not fabricate listening content.
+
+### Page 136–137 — Risks and preventive measures (2)
+- Flour, cereals, bakery products and nuts: insect infestation, including moths/weevils; sealed packaging, storage conditions, checking for mould, smells and colour changes, rotation.
+- Fruits and vegetables: residual pesticide risk; source emphasises supplier documentation and certificates of analysis / origin as part of HACCP.
+- Mushrooms: purchase only from regulated and highly trained sellers, in sealed packaging.
+- Fish: Anisakis risk; source describes inspection and supplier declarations / controls.
+- Molluscs and fish from contaminated water can carry biological agents such as viruses and bacteria; avoid unknown-origin products for resale.
+- Activities: picture-based vocabulary (bacteria, mould, pesticide, virus, weevil); reading comprehension; multi-answer classification; pair speaking; email response of 140–190 words to a colleague facing insect infestation and mould during a health-and-safety visit; final reflection questions.
+- Keep the email task as a writing artifact within the learning experience; do not replace it with a multiple-choice question.
+
+### Integration rule
+Use these pages as a supplementary English-for-Culinary-Purposes layer inside Mission 03. Preserve page references, activity types and source vocabulary. The textbook's food-safety claims and chemical/process instructions are source-era learning content; any operational recommendation must be checked against current local requirements before release.
+
 ## Source-based activities to integrate
 - Task 1: use content and academic vocabulary in meaningful workplace sentences; vocabulary list from Chapter 1 review should be available in the glossary, not reduced to a few terms.
 - Task 5: describe contamination sources.
