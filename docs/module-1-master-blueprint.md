@@ -197,7 +197,7 @@ Mission completion requires all mandatory screens and evidence. A learner may re
 ## 8. Known source checks before production
 
 - Insert the full original text of all Culinary Essentials reading passages and exercises into the screen content, preserving their sequence. This blueprint maps their locations but is not a substitute for the source text.
-- Finish checking the full text of Chapter 1.1.1 and 1.1.2 against the original PDFs.
+- Finish checking the full text of Chapter 1.1.1 and 1.1.2 against the original PDFs. The 13-page Chapter 1 PDF's final pages (burns, wounds, choking, CPR, reports/audits and Section 1.1 review tasks 1–5) have now been inspected; full editorial transcription is still pending.
 - Review Chapter 2 Reviews and Applications tasks 1–15; only tasks 16–20 are currently represented in the inspected notes.
 - Verify source diagrams and the frozen-storage notation in Chapter 2.3.
 - Match Excellent Disk 1/2 recordings to Listening 2.10–2.14 and “Listen 4”.
@@ -206,3 +206,53 @@ Mission completion requires all mandatory screens and evidence. A learner may re
 - Review current local food-safety / workplace rules separately from textbook-era statements.
 
 **Approval requested:** approve the overall eight-mission architecture and screen sequence. Source-text insertion, outstanding source checks and media verification remain content-production tasks before implementation.
+
+
+## 9. Source audit — verified findings (28 November 2026)
+
+### 9.1 Chapter 1.1.1 — Sanitation Principles PDF (13 pages)
+
+The PDF is a larger Chapter 1 source, not a short standalone sanitation-only reading. Its inspected final pages contain:
+- Types of burns: first-, second- and third-degree; source emergency action tips; source first-aid-for-burns text.
+- Wound categories: abrasion, laceration, avulsion and puncture wound; separate source guidance for minor and serious wounds.
+- Choking and the Heimlich maneuver, with an explicit source requirement for formal training.
+- CPR overview and referral to American Heart Association / American Red Cross training.
+- Reports and Audits: emergency documentation and general safety audit; source says the audit should be performed at least once a year.
+- Section 1.1 Review Key Concepts tasks 1–3, English Language Arts research report task 4, and Fahrenheit-to-Celsius mathematics task 5.
+
+**Editorial consequence:** Mission 02 must contain the complete source section on workplace safety, including the end-of-chapter first-aid, documentation, audit and review material. Mission 07 may use emergency scenarios as simulation scaffolding, but it must not replace or contradict the source's training caveats. No learner is certified in first aid, CPR, fire response or choking response.
+
+### 9.2 Chapter 1.1.2 — Sanitation Challenges PDF (8 pages)
+
+The complete 8-page text has been inspected. Its source sequence is:
+1. Section preview, learning objectives, main idea, graphic organizer and vocabulary.
+2. Contamination basics; direct contamination and cross-contamination; biological hazards; foodborne illness; bacteria and FATTOM.
+3. Foodborne illness table (source examples and associated symptoms/foods); FATTOM details and source danger-zone range 41°F (5°C)–135°F (57°C).
+4. Viruses, parasites, fungi, molds and yeast; Salmonella and Hepatitis A discussion; critical-thinking prompt.
+5. Keep Food Cool history application; outbreak definition and response; source instructions to notify supervisor, avoid panic, preserve suspected food and label “Do Not Use”.
+6. Chemical hazards; MSDS / Right to Know; detergent, hygiene detergent, degreaser, abrasive cleaner and acid cleaner; safe storage and disposal; cleaning versus sanitizing; personal hygiene.
+7. Cleaning and sanitizing procedures; four-hour tool interval as stated by the source; color-coded boards; pesticides and their storage/disposal.
+8. Physical hazards; pest management; storage controls (including source 6 in / 15 cm clearance); supervisor / professional exterminator escalation; Review Key Concepts tasks 1–3, Science procedure/analysis task 4, and Mathematics bleach-to-water ratio task 5.
+
+**Editorial consequence:** Preserve the foodborne-illness table and FATTOM as source content, not just as a short summary. Include all review/practice tasks 1–5. The bleach ratio problem is a textbook math exercise; do not convert it into a real sanitizer-mixing instruction.
+
+### 9.3 Chapter 2 Reviews and Applications PDF — scope correction
+
+The file is 3 pages and contains the Chapter 2 end-of-chapter items numbered 16–20:
+- 16 Get Ready for Work (time-management schedule).
+- 17 Customer Service (role-play as restaurant manager after a foodborne-illness outbreak, assuming an HACCP system is in place).
+- 18 Make a Spreadsheet (CCP checklist and critical actions).
+- 19 Dishwashing Options (commercial dishwasher cost $4,000; manual dishwashing uses three employees at $7.25/hour, 8 hours/day; calculate when the machine becomes more cost-effective).
+- 20 Create an HACCP System (team investigation of receiving, storage, preparation/cooking, holding and serving; SOPs, poster, foods-lab inspection, report and discussion), followed by two evaluation questions.
+
+The same PDF also contains the separate **Research and Development** career feature (Patrick Sullivan, metabolic kitchen nutritionist) and **Competition Practice** sandwich activity. These are not Chapter 2 HACCP review items and must remain separately labelled.
+
+**Open source gap:** Tasks 1–15 are not present in this PDF. They must be located in another exact source or explicitly recorded as unavailable; do not reconstruct them.
+
+### 9.4 Current content-audit status
+
+- Chapter 1.1 safety material: source pages 11–13 inspected; remaining pages and full screen-by-screen transcription still require editorial processing.
+- Chapter 1.2 Sanitation Challenges: all 8 pages inspected; full screen-by-screen transcription still requires processing.
+- Chapter 2 Reviews and Applications: tasks 16–20 verified; tasks 1–15 remain unlocated.
+- Chapter 2.3 frozen-storage notation: still requires image-level verification before display.
+- Excellent audio mappings: still pending exact recording checks.
