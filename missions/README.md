@@ -34,3 +34,19 @@ Use [the mission specification template]( _template/README.md ) as the checklist
 ## Naming
 
 Use numbered folders to preserve the intended order, for example `01-welcome`, `02-safety-inspection`. Keep mission IDs stable even if the visible title changes.
+
+
+## Script progress
+
+| Mission | Documentation | Status |
+|---|---|---|
+| 01 — Welcome to Your Restaurant | `01-welcome/README.md` | Narrative shell only |
+| 02 — The Safety Inspection | Planned | Source mapping / scripting pending |
+| 03 — The Sanitation Challenge | Planned | Scanned Excellent worksheet requires visual inspection |
+| 04 — The Safe Foodhandler | `04-safe-foodhandler/README.md` | Source-mapped scripted draft |
+| 05 — HACCP Investigation | `05-haccp-investigation/README.md` | Source-mapped scripted draft |
+| 06 — Follow the Food | `06-follow-the-food/README.md` | Source-mapped structured script |
+| 07 — Emergency at the Restaurant | Planned | Source mapping / scripting pending |
+| 08 — The Final Safety Audit | Planned | Must preserve the original Restaurant Inspections project |
+
+The current scripted drafts are not yet approved for implementation. They require source-image verification, media alignment, editorial review of food-safety values, and QA sign-off.
