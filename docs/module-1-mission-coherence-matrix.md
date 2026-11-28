@@ -3,7 +3,7 @@
 **Status:** editorial review draft; not implementation approval  
 **Scope:** eight missions in the proposed Module 1 sequence.  
 **Primary source set:** Culinary Essentials, Module 1: Culinary Safety, Unit 1 (Chapter 1: Safety and Sanitation Principles, Sections 1.1 and 1.2, review/application pages, Culinary Project and Career Spot) and Unit 2 (HACCP Applications, Chapters 2.1–2.3 and associated review/application pages).  
-**Cross-curricular source:** Excellent worksheets M6W1/M6W4 and Flash on English material only where explicitly mapped. The scanned Excellent sanitation/HACCP PDFs remain pending visual inspection.
+**Cross-curricular source:** Excellent worksheets M6W1/M6W4 and Flash on English material only where explicitly mapped. The scanned Excellent sanitation/HACCP PDFs have now been visually inspected and their content mapped into Missions 03 and 05.
 
 ## 1. Mission sequence and instructional progression
 
@@ -81,8 +81,8 @@
 |---|---|---|
 | Chapter 1.1 Safety Basics PDF | Text and page structure inspected; detailed source review available | Check all extracted page text against page images before final copy lock |
 | Chapter 1.2 Sanitation Challenges PDF | 8 pages extracted and inspected | Check diagrams / illness table layout and image captions |
-| Sanitation Challenges_Excellent!.pdf | Image-only; not OCR-verified | Visual inspection or approved OCR before use |
-| HACCP System_Excellent.pdf | Image-only; not OCR-verified | Visual inspection or approved OCR before use |
+| Sanitation Challenges_Excellent!.pdf | All 6 pages visually inspected; source content mapped into Mission 03 | Check detailed transcription against images during editorial pass |
+| HACCP System_Excellent.pdf | All 6 pages visually inspected; source content mapped into Mission 05 | Check detailed transcription against images during editorial pass |
 | Excellent audio “Listen 4” | Exact track not mapped | Match script, audio and worksheet before enabling listening |
 | Excellent M6W1 listening task | Exact track not mapped | Match audio track and worksheet order before implementation |
 | Chapter 2 Reviews and Applications PDF | 3 pages inspected; contains tasks 16–20 | Confirm whether any other task set is a separate source document; do not invent tasks 1–15 |
@@ -92,7 +92,7 @@
 ## 6. Implementation gate
 
 The eight mission documents are **source-mapped drafts**, not approved production content. Before coding:
-- inspect all scanned supplements and source page images;
+- finish source-image comparison for all transcribed materials;
 - confirm audio mapping;
 - approve the full screen-by-screen content and visual plan;
 - verify current food-safety and emergency guidance for the deployment jurisdiction;
