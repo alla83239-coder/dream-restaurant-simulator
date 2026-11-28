@@ -1,7 +1,7 @@
 # Mission 02 — Safety Inspection
 
 **Status:** scripted draft; not approved for implementation  
-**Source base:** Culinary Essentials, Module 1, Unit 1, Chapter 1, Section 1.1 “Safety Basics”; Chapter 1 “Review and Applications” (tasks 2, 8, 11, 13, 18, 19, 20).  
+**Source base:** Culinary Essentials, Module 1, Unit 1, Chapter 1, Section 1.1 “Safety Basics”; Chapter 1 “Review and Applications” (tasks 2, 8, 11, 13).  
 **Role in sequence:** establish safe working conditions before the learner enters sanitation and HACCP investigations.
 
 ## Learning outcomes
@@ -53,8 +53,6 @@ The learner identifies common kitchen hazards, selects preventive actions, appli
 - Chapter 1.1 Review task 8: explain why footwear matters and consequences of inappropriate shoes.
 - Task 11: outline a five-minute first-day kitchen safety presentation and select visual aids.
 - Task 13: proportion problem, 3 tbsp vinegar per 1 gallon water; scale to 2.5 gallons. Expected calculation: 7.5 tbsp, derived from the source ratio. This is a mathematics exercise, not a chemical-sanitizer recipe.
-- Task 18: $500 emergency kit; maximum 25% for a fire extinguisher. Mathematical cap: $125; remaining budget: $375. Do not imply these figures are a real procurement recommendation.
-- Task 19: create a disaster-plan poster covering kitchen fire, minor cut, and customer heart attack, with employee responsibilities, general procedure, and key emergency locations.
 
 ## Assessment
 - Hazard recognition: 0–2 per hotspot.
