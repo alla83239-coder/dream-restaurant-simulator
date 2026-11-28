@@ -80,3 +80,21 @@ Do not assume every LMS supports identical launch or navigation behavior. Valida
 ## 7. Proposed source-code organization
 
 See the top-level directory structure in the repository README. Module content should be data-driven where possible, with source attribution stored alongside each content item.
+
+
+## 8. Mission scenario repository
+
+Mission scenarios are maintained as version-controlled learning-design documents in `missions/`. The application implementation must be derived from approved mission specifications rather than becoming the only place where scenario logic exists.
+
+Each mission specification should include:
+- mission purpose, narrative premise, learner role, and scenario context;
+- measurable learning outcomes;
+- exact source references and source-derived content;
+- screen sequence, screen text, and navigation/progress behavior;
+- character dialogue and branching decisions, where applicable;
+- interaction rules, accepted responses, scoring, feedback, and retry logic;
+- required visual/audio/video assets and their provenance;
+- assessment evidence and completion/unlock conditions;
+- accessibility, responsive behavior, and QA test cases.
+
+Keep source text, editorial notes, and project-authored narrative clearly distinguished. A mission cannot be marked approved until its source mapping and media alignment have been verified.
