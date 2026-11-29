@@ -18,22 +18,22 @@
    <file href="index.html" />
    <file href="style.css" />
    <file href="app.js" />
-   <file href="content/01-welcome/README.md" />
-   <file href="content/02-safety-inspection/README.md" />
+   <file href="content/01-welcome/block-1-welcome-orientation.md" />
+   <file href="content/02-safety-inspection/block-1-safety-inspection.md" />
    <file href="content/02-safety-inspection/block-2-burns-lifting-equipment-fire.md" />
    <file href="content/02-safety-inspection/block-3-first-aid-reports-audit.md" />
-   <file href="content/03-sanitation-challenge/README.md" />
+
    <file href="content/03-sanitation-challenge/block-1-sanitation-challenge.md" />
    <file href="content/03-sanitation-challenge/english-lab-excellent.md" />
-   <file href="content/04-safe-foodhandler/README.md" />
+
    <file href="content/04-safe-foodhandler/block-1-safe-foodhandler.md" />
-   <file href="content/05-haccp-investigation/README.md" />
+
    <file href="content/05-haccp-investigation/block-1-haccp-system.md" />
-   <file href="content/06-follow-the-food/README.md" />
+
    <file href="content/06-follow-the-food/block-1-flow-of-food.md" />
-   <file href="content/07-emergency-response/README.md" />
+
    <file href="content/07-emergency-response/block-1-emergency-response.md" />
-   <file href="content/08-final-safety-audit/README.md" />
+
    <file href="content/08-final-safety-audit/block-1-restaurant-inspections.md" />
    <file href="assets/images/sheet-00.png" />
   </resource>
