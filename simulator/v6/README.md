@@ -24,4 +24,4 @@ All mission text is loaded from `content/`. Keep the source mission files in syn
 
 ## Current implementation boundary
 
-The eight mission routes and source text files are present. Mission-specific interactive mechanics are implemented only where an interaction has been explicitly authored and mapped to a reliable source. Do not convert editorial notes or source-era safety instructions into current operational advice without review. Mission 01 is currently an orientation shell, and some source scripts are explicitly marked as drafts; these require content approval before the course can be considered instructionally complete.
+The learner interface loads scenario block files only; mission README files are internal production notes and are never loaded as learner content. All existing Module 1 draft/proposed scenarios have been approved for implementation. Technical source, media, safety-context, browser and LMS verification remains required. Mission activities use submission gates where a scenario interaction is present; specialist interactions are being implemented incrementally.
