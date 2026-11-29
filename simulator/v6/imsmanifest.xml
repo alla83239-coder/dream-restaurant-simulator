@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<manifest identifier="DREAM_RESTAURANT_SIMULATOR_V6" version="6.0"
+<manifest identifier="DREAM_RESTAURANT_SIMULATOR_V6" version="6.1"
  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -7,9 +7,9 @@
  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
  <organizations default="ORG_DREAM_RESTAURANT_V6">
   <organization identifier="ORG_DREAM_RESTAURANT_V6">
-   <title>Dream Restaurant Simulator · Culinary Safety Missions</title>
+   <title>Golden Service Quest · Professional English</title>
    <item identifier="ITEM_DREAM_RESTAURANT_V6" identifierref="RES_DREAM_RESTAURANT_V6" isvisible="true">
-    <title>Dream Restaurant Simulator · 8 Culinary Safety Missions</title>
+    <title>Golden Service Quest · Language Lab and 8 Restaurant Missions</title>
    </item>
   </organization>
  </organizations>
@@ -17,11 +17,13 @@
   <resource identifier="RES_DREAM_RESTAURANT_V6" type="webcontent" adlcp:scormtype="sco" href="index.html">
    <file href="index.html" />
    <file href="style.css" />
+   <file href="story-layer.css" />
+   <file href="story-layer.js" />
    <file href="app.js" />
    <file href="content/01-welcome/block-1-welcome-orientation.md" />
    <file href="content/02-safety-inspection/block-1-safety-inspection.md" />
    <file href="content/02-safety-inspection/block-2-burns-lifting-equipment-fire.md" />
-   <file href="content/02-safety-inspection/block-3-first-aid-reports-audit.md" />
+   <file href="content/02-safety-inspection/block-3-first-aid-emergency-audit.md" />
 
    <file href="content/03-sanitation-challenge/block-1-sanitation-challenge.md" />
    <file href="content/03-sanitation-challenge/english-lab-excellent.md" />
@@ -36,6 +38,8 @@
 
    <file href="content/08-final-safety-audit/block-1-restaurant-inspections.md" />
    <file href="assets/images/sheet-00.png" />
+   <file href="assets/images/sheet-01.png" />
+   <file href="assets/images/asset-00.jpg" />
   </resource>
  </resources>
 </manifest>

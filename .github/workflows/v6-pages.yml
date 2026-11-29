@@ -31,9 +31,13 @@ jobs:
           cp -R simulator/v6/. dist/
           cp -R simulator/assets dist/assets
           sed -i 's#../assets/#assets/#g' dist/style.css
+          sed -i 's#../assets/#assets/#g' dist/story-layer.css
           touch dist/.nojekyll
           test -s dist/index.html
+          test -s dist/story-layer.css
+          test -s dist/assets/images/sheet-01.png
           test -s dist/assets/images/sheet-00.png
+          test -s dist/assets/images/asset-00.jpg
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

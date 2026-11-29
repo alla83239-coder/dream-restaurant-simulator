@@ -20,7 +20,13 @@ The runtime communicates with an LMS through the SCORM 1.2 API and stores learne
 
 ## Content structure
 
-All mission text is loaded from `content/`. Keep the source mission files in sync with `missions/` when editing content. The parser recognizes Screen headings, numbered headings, and Stage headings. A mission must not be marked complete until its final screen is reached; interactive checkpoints may add their own completion gates.
+All mission text is loaded from `content/`. The Markdown under the repository root `missions/` is canonical; `content/` is its runtime mirror. Keep the two copies byte-for-byte synchronized. The validation workflow checks this. The parser recognizes Screen headings, numbered headings, and Stage headings. A mission must not be marked complete until its final screen is reached; interactive checkpoints may add their own completion gates.
+
+## Learner route
+
+The first visit asks for the learner's name and lets them choose one of five founding partners. The eight source missions remain one sequential route. Each mission begins with a short Language Lab (case vocabulary flashcards, a grammar note, term matching, and sentence ordering); after the learner attempts the activities, **Enter the restaurant** loads the mission scenario. Language Lab is also reachable from every mission screen. Errors are saved as review points and do not lock the scenario.
+
+The Language Lab micro-practice is written for the mission vocabulary and grammar focus. It does not replace source-aligned textbook listening or video activities; only add those when the corresponding media and scripts are verified.
 
 ## Current implementation boundary
 

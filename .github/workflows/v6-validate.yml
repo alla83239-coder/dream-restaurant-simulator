@@ -21,6 +21,10 @@ jobs:
           node-version: 22
       - name: Check JavaScript syntax
         run: node --check simulator/v6/app.js
+      - name: Check story layer syntax
+        run: node --check simulator/v6/story-layer.js
+      - name: Verify story layer files
+        run: test -s simulator/v6/story-layer.css && test -s simulator/v6/story-layer.js
       - name: Validate SCORM manifest XML
         run: python -c "import xml.etree.ElementTree as ET; ET.parse('simulator/v6/imsmanifest.xml')"
       - name: Verify mission content files
@@ -29,9 +33,11 @@ jobs:
           set -euo pipefail
           for f in \
             content/01-welcome/README.md \
+            content/01-welcome/block-1-welcome-orientation.md \
             content/02-safety-inspection/README.md \
+            content/02-safety-inspection/block-1-safety-inspection.md \
             content/02-safety-inspection/block-2-burns-lifting-equipment-fire.md \
-            content/02-safety-inspection/block-3-first-aid-reports-audit.md \
+            content/02-safety-inspection/block-3-first-aid-emergency-audit.md \
             content/03-sanitation-challenge/README.md \
             content/03-sanitation-challenge/block-1-sanitation-challenge.md \
             content/03-sanitation-challenge/english-lab-excellent.md \
@@ -47,5 +53,21 @@ jobs:
             content/08-final-safety-audit/block-1-restaurant-inspections.md; do
             test -s "simulator/v6/$f"
           done
+      - name: Verify scenario source and runtime copies match
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+
+          source = Path("missions")
+          runtime = Path("simulator/v6/content")
+          for path in source.rglob("*.md"):
+              if "_template" in path.parts:
+                  continue
+              mirror = runtime / path.relative_to(source)
+              assert mirror.is_file(), f"Missing runtime copy: {mirror}"
+              assert hashlib.sha256(path.read_bytes()).digest() == hashlib.sha256(mirror.read_bytes()).digest(), f"Scenario copy differs: {path}"
+          print("All mission Markdown files match the v6 runtime copy.")
+          PY
       - name: Check required runtime assets
-        run: test -s simulator/assets/images/sheet-00.png
+        run: test -s simulator/assets/images/sheet-00.png && test -s simulator/assets/images/sheet-01.png && test -s simulator/assets/images/asset-00.jpg

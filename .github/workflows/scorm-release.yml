@@ -26,8 +26,12 @@ jobs:
           cp -R simulator/assets dist/dream-restaurant-simulator/assets
           # The repository preview uses ../assets; the standalone package has assets beside index.html.
           sed -i 's#../assets/#assets/#g' dist/dream-restaurant-simulator/style.css
+          sed -i 's#../assets/#assets/#g' dist/dream-restaurant-simulator/story-layer.css
           test -f dist/dream-restaurant-simulator/index.html
+          test -f dist/dream-restaurant-simulator/story-layer.js
+          test -f dist/dream-restaurant-simulator/assets/images/sheet-01.png
           test -f dist/dream-restaurant-simulator/assets/images/sheet-00.png
+          test -f dist/dream-restaurant-simulator/assets/images/asset-00.jpg
           cd dist/dream-restaurant-simulator
           zip -qr ../../Dream_Restaurant_Simulator_SCORM12.zip .
           cd ../..
