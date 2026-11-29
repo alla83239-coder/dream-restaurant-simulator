@@ -8,7 +8,7 @@ Validation performed
 - Case 02–07 banks each contain a reading activity, listening activity, writing activity, coursebook grammar reference, vocabulary, and a matching activity; Case 03 includes a recipe-sequencing activity.
 - Correct answer positions are varied. Incorrect-answer feedback does not display the answer key.
 - Case-specific Language Lab progress and score are saved so an unfinished lab resumes after exit; retry clears that case’s saved matching and sequence selections.
-- Case 01’s six-tab Language Lab now has image-backed vocabulary flashcards, per-section Continue navigation and a two-screen reading activity; its case route and order-first-in-Case-03 rule remain.
+- Case 01’s six-tab Language Lab now has image-backed vocabulary flashcards and working Continue navigation from each section; its case route and order-first-in-Case-03 rule remain.
 
 Course map checked
 - Case 02: EXCELLENT! Module 3 + Module 6 safety pages; tracks 1.21 and 1.22.
@@ -21,8 +21,8 @@ Course map checked
 
 Case 01 Language Lab update — premium layout and navigation
 - Added categorized image flashcards for catering, hospitality and guest-service vocabulary. Translation reveal, review list, matching exercise and XP scoring remain available.
-- Added an always-available Continue action between sections; the flashcard screen now advances to Grammar without requiring the entire Lab to be complete. The restaurant route still unlocks after all five required activities are submitted.
-- Split Reading into a briefing screen and a comparison activity. The Lab uses a viewport-sized layout; the reading passage and matching task have separate screens.
+- Added an always-available Continue action between sections; the flashcard screen advances to Grammar without requiring the entire Lab to be complete. The restaurant route still unlocks after all five required activities are submitted.
+- Split Grammar into its infographic and practice screens, Reading into briefing and comparison screens, and Listening 1.02 into the guest-review form and True/False task. The Lab uses a viewport-sized layout with no page scrolling; the video is reduced and placed beside its note prompts.
 - Removed browser speech synthesis and learner-facing textbook/page labels. Source data and alignment remain in internal activity content.
 - Applied a coffee, chocolate, black, white and gold theme with a Montserrat/Open Sans font stack and bundled restaurant backgrounds. Founder role cards retain the existing portrait assets.
 - Static validation: JavaScript parses; navigation and reading actions are present; all flashcard category image paths exist in the repository; CSS braces balance and is loaded after the base stylesheet.
