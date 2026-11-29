@@ -1,30 +1,39 @@
-﻿name: Build and publish SCORM package
+name: Build and publish Dream Restaurant Simulator SCORM 1.2
 
 on:
   push:
     tags:
-      - "v*"
+      - "v6*"
 
 permissions:
   contents: write
 
 jobs:
   package:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Check out source
         uses: actions/checkout@v4
-      - name: Create SCORM 1.2 ZIP
-        shell: pwsh
+      - name: Assemble standalone SCORM package
+        shell: bash
         run: |
-          if (!(Test-Path "simulator/imsmanifest.xml")) { throw "SCORM manifest is missing" }
-          $out = "Golden_Service_Quest_5.3.0_SCORM12.zip"
-          Compress-Archive -Path "simulator/*" -DestinationPath $out -CompressionLevel Optimal
-          if (!(Test-Path $out)) { throw "SCORM archive was not created" }
+          set -euo pipefail
+          test -f simulator/v6/imsmanifest.xml
+          rm -rf dist/dream-restaurant-simulator
+          mkdir -p dist/dream-restaurant-simulator
+          cp -R simulator/v6/. dist/dream-restaurant-simulator/
+          cp -R simulator/assets dist/dream-restaurant-simulator/assets
+          # The repository preview uses ../assets; the standalone package has assets beside index.html.
+          sed -i 's#../assets/#assets/#g' dist/dream-restaurant-simulator/style.css
+          test -f dist/dream-restaurant-simulator/index.html
+          test -f dist/dream-restaurant-simulator/assets/images/sheet-00.png
+          cd dist/dream-restaurant-simulator
+          zip -qr ../../Dream_Restaurant_Simulator_SCORM12.zip .
+          cd ../..
+          unzip -t Dream_Restaurant_Simulator_SCORM12.zip
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: "Golden Service Quest 5.3.0"
+          name: "Dream Restaurant Simulator · SCORM 1.2"
           generate_release_notes: true
-          files: "Golden_Service_Quest_5.3.0_SCORM12.zip"
-
+          files: "Dream_Restaurant_Simulator_SCORM12.zip"
