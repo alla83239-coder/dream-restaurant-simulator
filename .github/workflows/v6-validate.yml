@@ -1,0 +1,51 @@
+name: Validate Dream Restaurant Simulator v6
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "simulator/v6/**"
+      - ".github/workflows/v6-validate.yml"
+  pull_request:
+    paths:
+      - "simulator/v6/**"
+      - ".github/workflows/v6-validate.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check simulator/v6/app.js
+      - name: Validate SCORM manifest XML
+        run: python -c "import xml.etree.ElementTree as ET; ET.parse('simulator/v6/imsmanifest.xml')"
+      - name: Verify mission content files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for f in \
+            content/01-welcome/README.md \
+            content/02-safety-inspection/README.md \
+            content/02-safety-inspection/block-2-burns-lifting-equipment-fire.md \
+            content/02-safety-inspection/block-3-first-aid-reports-audit.md \
+            content/03-sanitation-challenge/README.md \
+            content/03-sanitation-challenge/block-1-sanitation-challenge.md \
+            content/03-sanitation-challenge/english-lab-excellent.md \
+            content/04-safe-foodhandler/README.md \
+            content/04-safe-foodhandler/block-1-safe-foodhandler.md \
+            content/05-haccp-investigation/README.md \
+            content/05-haccp-investigation/block-1-haccp-system.md \
+            content/06-follow-the-food/README.md \
+            content/06-follow-the-food/block-1-flow-of-food.md \
+            content/07-emergency-response/README.md \
+            content/07-emergency-response/block-1-emergency-response.md \
+            content/08-final-safety-audit/README.md \
+            content/08-final-safety-audit/block-1-restaurant-inspections.md; do
+            test -s "simulator/v6/$f"
+          done
+      - name: Check required runtime assets
+        run: test -s simulator/assets/images/sheet-00.png
