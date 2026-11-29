@@ -269,3 +269,75 @@ body{background:#100a08;color:#fffaf2}
 #app .lab-hotel-form h3,#app .lab-hotel-form h4,#app .lab-hotel-form strong,
 #app .lab-hotel-form b,#app .lab-hotel-form small{color:#392820!important}
 #app .lab-hotel-form p,#app .lab-hotel-form label{color:#464b3f!important}
+
+
+/* Compact sub-screens keep learning tasks visible at normal zoom */
+#app .grammar-infographic{flex:1;min-height:0;max-height:none;overflow:hidden;margin:0;padding:0 10px 8px}
+#app .grammar-infographic-hero{grid-template-columns:100px 1fr;gap:9px;min-height:78px;margin:0 -10px 7px;padding:8px 12px}
+#app .grammar-infographic-art{min-height:58px}
+#app .grammar-infographic-art:before{width:50px;height:50px}
+#app .grammar-infographic-art:after{width:31px;height:31px}
+#app .grammar-infographic-art span{width:34px;height:34px;font-size:8px}
+#app .grammar-infographic-intro h3{font-size:14px;margin:3px 0}
+#app .grammar-infographic-intro p{font-size:9px;line-height:1.25;margin:2px 0}
+#app .grammar-key{font-size:8px}
+#app .grammar-poster-grid{min-height:0;flex:1;gap:6px}
+#app .grammar-poster-card{gap:4px;padding:7px;border-top-width:3px}
+#app .grammar-poster-title>span{width:25px;height:25px;flex-basis:25px;font-size:9px}
+#app .grammar-poster-title h4{font-size:11px}
+#app .grammar-poster-title small,#app .grammar-formula small,#app .grammar-example small{font-size:7px}
+#app .grammar-purpose{min-height:0;font-size:8px;line-height:1.25}
+#app .grammar-formula,#app .grammar-example,#app .grammar-caution{padding:5px;font-size:8px}
+#app .grammar-formula b{font-size:9px}
+#app .grammar-formula span,#app .grammar-example p,#app .grammar-caution span{font-size:8px;line-height:1.25}
+#app .grammar-example p{margin:2px 0 0}
+#app .grammar-next-card{margin-top:6px;max-height:28px;overflow:hidden}
+#app .grammar-next-card[open]{max-height:35vh;overflow:auto}
+#app .lab-grammar-overview .lab-section-heading{margin-bottom:4px}
+#app .lab-grammar-practice .lab-task-card{min-height:0;flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px}
+#app .lab-grammar-practice .lab-task-card h3{font-size:clamp(18px,2.3vw,27px);margin:7px 0 11px}
+#app .lab-grammar-review{align-self:flex-start;padding:5px 8px}
+#app .lab-grammar-practice .lab-rule-foot{margin:0}
+#app .lab-listening-page{height:100%;min-height:0;display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:4px;overflow:hidden}
+#app .lab-listening-page>.lab-panel{height:auto;min-height:0}
+#app .lab-listening-page .lab-section-heading{margin:0}
+#app .lab-listening-page .lab-section-heading h2{font-size:18px}
+#app .lab-listening-page .lab-section-heading p{font-size:10px}
+#app .lab-listening-page>.lab-panel .lab-task-actions{flex:0 0 auto}
+#app .lab-listening-page .lab-tf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 9px;align-content:start;min-height:0;overflow:hidden}
+#app .lab-listening-page .lab-tf-list h3{grid-column:1/-1}
+#app .lab-listening-page .lab-tf-row{grid-template-columns:minmax(0,1fr) auto;gap:4px;font-size:9px}
+#app .lab-listening-page .lab-tf-row>div{gap:2px}
+#app .lab-listening-page .lab-tf{padding:4px 6px;font-size:8px}
+#app .lab-listening-page .lab-review-form{min-height:0;overflow:hidden}
+#app .lab-listening-page .lab-choice-row{grid-template-columns:145px 1fr;padding:4px 0}
+#app .lab-listening-page .lab-choice-chip{padding:4px 7px;font-size:9px}
+#app .lab-listening-page .lab-rating-row{padding:3px 0}
+#app .lab-listening-page .lab-star{font-size:15px}
+#app .lab-listening-page .lab-hotel-fields{grid-template-columns:repeat(4,minmax(0,1fr))}
+#app .lab-listening-page .lab-hotel-fields label{font-size:9px}
+#app .lab-listening-page .lab-hotel-fields input{padding:5px;font-size:9px}
+#app .lab-video-panel .lab-video-content{min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px;align-items:center}
+#app .lab-video-media,#app .lab-video-notes{min-width:0}
+#app .lab-video-frame{width:min(100%,460px);max-height:none;aspect-ratio:16/9;margin:0 auto 5px}
+#app .lab-video-fallback{gap:5px;font-size:9px}
+#app .lab-video-fallback .btn{padding:4px 6px;font-size:9px}
+#app .lab-video-notes .lab-note-grid{grid-template-columns:1fr;gap:5px;margin:0}
+#app .lab-video-notes .lab-note-grid label{font-size:9px;gap:3px}
+#app .lab-video-notes .lab-note-grid textarea{min-height:39px;max-height:45px;padding:5px 7px;font-size:9px}
+#app .lab-video-notes .lab-task-actions{margin-top:6px;padding-top:6px}
+#app .lab-video-notes .lab-inline-status{font-size:9px}
+@media(max-height:800px){
+  #app .grammar-poster-card{padding:5px;gap:3px}
+  #app .grammar-purpose{font-size:7px}
+  #app .grammar-formula,#app .grammar-example,#app .grammar-caution{padding:4px}
+  #app .lab-video-frame{width:min(100%,390px)}
+  #app .lab-video-notes .lab-note-grid textarea{min-height:34px;max-height:38px}
+}
+@media(max-width:520px){
+  #app .lab-video-panel .lab-video-content{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:6px}
+  #app .lab-video-frame{width:100%}
+  #app .lab-video-fallback span{display:none}
+  #app .lab-video-notes .lab-note-grid textarea{min-height:32px;max-height:36px}
+  #app .lab-listening-page .lab-hotel-fields{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
