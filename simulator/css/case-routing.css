@@ -341,3 +341,11 @@ body{background:#100a08;color:#fffaf2}
   #app .lab-video-notes .lab-note-grid textarea{min-height:32px;max-height:36px}
   #app .lab-listening-page .lab-hotel-fields{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* Case-first visuals: a different local photo and activity map for every story case. */
+.case-route-photo{display:block;width:100%;height:clamp(112px,18vh,190px);object-fit:cover;object-position:center 48%;border:1px solid rgba(214,174,108,.72);border-radius:14px;margin:12px 0 18px;box-shadow:0 14px 32px rgba(0,0,0,.32)}
+.case-route-activities,.case-activity-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.case-route-activities .tag,.case-activity-tags .tag{font-size:10px;line-height:1.35;padding:6px 9px;color:#f5dfb5;background:rgba(77,52,27,.56);border:1px solid rgba(208,164,94,.42);border-radius:999px}
+.case-activity-tags{max-width:100%}
+.case-activity-tags .tag{font-size:9px;padding:4px 7px}
+@media(max-width:600px){.case-route-photo{height:140px}.case-route-activities .tag{font-size:9px}}

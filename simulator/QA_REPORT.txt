@@ -42,3 +42,13 @@ Case 08 integration — Final Safety Audit
 - Static validation: Case 08 JavaScript syntax passed; manifest XML parsed; every manifest-declared resource exists.
 - Case 08 data array contains 35 screens.
 - A live browser visual test and Moodle SCORM launch were not available in this build session; verify navigation, project persistence, mobile layout and LMS completion after import.
+
+
+Narrative, imagery and activity audit — 2026-11-29
+- Reviewed the full seven-case concept and all seven detailed scenario briefs, plus the repository’s mission index, the eight Module 1 mission specifications, coursebook alignment map, simulator case routes, owner/caller data and practical activity screens.
+- Reconciled the visible restaurant story to five friends: Mara Kovač (manager/guest experience), Luca Ferraro (procurement/finance), Elena Novak (head chef), Theo Banks (operations/events; takes the former Noah catering and delivery remit), and Sara Haddad (safety/compliance). Distinct bundled portraits are matched to the five characters; stable internal owner IDs preserve saved runs.
+- Aligned the academy, Language Lab case list and ordered route to the same seven business story cases. Case 08 remains a separate coursebook-based Restaurant Inspections capstone, not an eighth business story case.
+- Added a different bundled, content-matched photo to each practical case landing and changed the ambient case background with the active case: Case 1 restaurant interior (asset-10), Case 2 chilled delivery (asset-42), Case 3 guest/service collage (asset-58), Case 4 commercial range (asset-35), Case 5 fire-safety hood/extinguisher (asset-38), Case 6 event venue (asset-11), and Case 7 signature dish (asset-67). Exposed the practical activity types on the case cards and route overview.
+- Corrected the catering-order completion/instruction gate to Case 06 after reconciling the seven-case sequence; it no longer points at the Emergency case.
+- Activity labels were checked against existing interactions: draggable floor-plan zones, supplier receiving and storage, live reservations and order routing, kitchen tickets and recipe tasks, incident response, catering planning and orders, and critic service.
+- A live browser walkthrough and Moodle SCORM launch remain outstanding; this change does not claim those runtime checks.

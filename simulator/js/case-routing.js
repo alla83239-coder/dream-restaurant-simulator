@@ -11,7 +11,7 @@
   var previousCanAdvance = window.canAdvance;
 
   var CASE_INFO = {
-    1: { title: "Building the Restaurant", subtitle: "Choose the idea, shape the space and prepare to open.", story: "Six friends have pooled their experience and opening capital. Before a guest can arrive, the team must decide what the restaurant is, how the space works and who will bring the idea to life.", tasks: [
+    1: { title: "Building the Restaurant", subtitle: "Five friends. One idea. A restaurant of their own.", image: "assets/images/asset-10.jpg", story: "Mara, Luca, Elena, Theo and Sara have pooled their experience and opening capital. Before a guest can arrive, they must decide what the restaurant is, how the space works and who will bring the idea to life.", activities: ["Concept cards", "Floor-plan drag & drop", "Menu and budget", "Candidate hiring"], tasks: [
       { view: 2, label: "Choose the restaurant concept", short: "Concept" },
       { view: 3, label: "Select the venue", short: "Venue" },
       { view: 4, label: "Design and place the restaurant zones", short: "Floor plan" },
@@ -20,25 +20,25 @@
       { view: 7, label: "Place the ingredient order", short: "Suppliers" },
       { view: 8, label: "Recruit the restaurant team", short: "Team" }
     ] },
-    2: { title: "The Supply Chain", subtitle: "Receive the opening delivery and protect the stock.", story: "The supplier truck has arrived. Compare the delivery with the order, inspect the goods, record discrepancies and store accepted products safely.", tasks: [
+    2: { title: "The Supply Chain", subtitle: "A delivery is not accepted until it is checked.", image: "assets/images/asset-42.jpg", story: "Luca checks the opening delivery against the order. Compare the goods, inspect their condition, record discrepancies and store accepted products safely.", activities: ["Supplier comparison", "Delivery inspection", "Storage zoning", "Replacement order"], tasks: [
       { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving" }
     ] },
-    3: { title: "Orders & Guest Relations", subtitle: "Welcome guests and build the first table orders.", story: "The restaurant is ready to welcome guests. Manage booking details, seat each party thoughtfully and send their requests to the right service stations. Table bookings and dining orders begin here, not in the opening case.", tasks: [
+    3: { title: "Orders & Guest Relations", subtitle: "Welcome guests and build the first table orders.", image: "assets/images/asset-58.jpg", story: "Mara and the front-of-house team handle live bookings, guest needs and table orders. Seat each party thoughtfully and send requests to the right service stations.", activities: ["Live guest calls", "Table & server assignment", "Order routing", "Dietary handoff"], tasks: [
       { view: 9, label: "Manage reservations and seating", short: "Bookings" },
       { view: 10, label: "Take and route table orders", short: "Orders" }
     ] },
-    4: { title: "The Kitchen Under Pressure", subtitle: "Coordinate preparation, safety and the pass.", story: "The kitchen receives its first tickets. Assign responsibility, prepare orders, respond to incidents and practise the recipes behind the menu.", tasks: [
+    4: { title: "The Kitchen Under Pressure", subtitle: "The ticket rail is full. The team must stay precise.", image: "assets/images/asset-35.jpg", story: "Elena and the kitchen team receive live tickets. Assign every dish to a responsible cook, sequence preparation, meet pickup times and save successful recipes.", activities: ["Kitchen tickets", "Team responsibility", "Timed recipe simulator", "Recipe book"], tasks: [
       { view: 11, label: "Prepare and coordinate kitchen tickets", short: "Kitchen" },
       { view: 15, label: "Complete a recipe challenge", short: "Recipe Lab" }
     ] },
-    5: { title: "Emergency Situations", subtitle: "Protect guests, the team and the restaurant.", story: "A safety concern demands calm decisions and clear communication. Identify hazards, control immediate risks and record incidents so the team can prevent a repeat.", tasks: [
+    5: { title: "Emergency Situations", subtitle: "Protect guests, the team and the restaurant.", image: "assets/images/asset-38.jpg", story: "Sara leads a safety response. Identify hazards, control immediate risks and record incidents so the team can prevent a repeat.", activities: ["Hazard decisions", "Emergency response", "Corrective action", "Incident report"], tasks: [
       { view: 12, label: "Complete the safety and incident response", short: "Safety" }
     ] },
-    6: { title: "Catering & Delivery", subtitle: "Plan an event and deliver a complete guest experience.", story: "A client has placed a catering order. Interpret the brief, plan the menu and team, and prepare for transport, timing and dietary requirements.", tasks: [
+    6: { title: "Catering & Delivery", subtitle: "Plan an event and deliver a complete guest experience.", image: "assets/images/asset-11.jpg", story: "Theo combines event operations and delivery logistics. Interpret the client brief, plan the menu and team, and prepare for transport, timing and dietary requirements.", activities: ["Event brief", "Portion & margin planner", "Staffing & logistics", "Catering order"], tasks: [
       { view: 13, label: "Complete the event planning challenge", short: "Event brief" },
       { view: 15, label: "Accept and prepare a catering order", short: "Catering" }
     ] },
-    7: { title: "The Restaurant Critic", subtitle: "Bring the whole restaurant together for one final service.", story: "A respected critic is in the room. Demonstrate the restaurant’s identity, coordinate the team and respond to the final service decisions.", tasks: [
+    7: { title: "The Restaurant Critic", subtitle: "Bring the whole restaurant together for one final service.", image: "assets/images/asset-67.jpg", story: "Mara brings the five friends together for a final service. Demonstrate the restaurant’s identity, coordinate the stations and recover from an unexpected guest request.", activities: ["Integrated service", "Cross-case consequences", "Critic scenarios", "Final report"], tasks: [
       { view: 20, label: "Complete the final critic mission", short: "Final service" }
     ] }
   };
@@ -64,6 +64,12 @@
   }
 
   function currentCase() { return Number(S.academy && S.academy.activeCase) || 0; }
+  function applyCaseBackdrop() {
+    var info = CASE_INFO[currentCase()];
+    var backdrop = document.querySelector(".app-shell") || app;
+    if (info && S.view !== 18 && S.view !== 24) backdrop.style.setProperty("--run-bg", "url('" + info.image + "')");
+    else backdrop.style.removeProperty("--run-bg");
+  }
   function routeFor(id) { return CASE_INFO[id] && CASE_INFO[id].tasks || []; }
   function floorPlanCount() {
     var values = Object.values(S.design.layout || {});
@@ -78,7 +84,6 @@
   function taskComplete(id, task) {
     if (!task) return false;
     if (task.workspace === "receiving") return !!(S.supplier && S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored");
-    if (id === 5 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 6 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 7 && task.view === 20) return !!(S.academy && S.academy.criticComplete);
     if (id === 1 && task.view === 4) return !!(S.design.style && S.design.furniture && floorPlanComplete());
@@ -190,7 +195,7 @@
     if (!task) return "Complete the current case task before continuing.";
     if (task.workspace === "receiving") return "Inspect all delivery items and confirm storage.";
     if (task.view === 4) return "Place all four required restaurant zones on the floor plan.";
-    if (task.view === 15 && currentCase() === 5) return "Accept one catering order from the Catering section.";
+    if (task.view === 15 && currentCase() === 6) return "Accept one catering order from the Catering section.";
     return advanceRequirement(task.view) || "Complete the task shown on this screen.";
   }
   function renderLanding(id) {
@@ -207,7 +212,7 @@
       : complete
         ? '<button class="btn primary case-route-start" data-action="case-review" data-id="' + id + '">Open case report →</button>'
         : '<button class="btn primary case-route-start" data-action="gsq-case-begin">Continue Case ' + String(id).padStart(2, "0") + ' →</button>';
-    app.innerHTML = '<header class="academy-topbar"><button class="academy-brand" data-action="academy-hub"><span class="brand-mark">✦</span><span>GOLDEN SERVICE QUEST<small>CASE-BASED PROFESSIONAL ENGLISH</small></span></button><div class="academy-topstats"><span>PLAYER <b>' + esc(S.name || "Guest") + '</b></span><span>CASE <b>' + String(id).padStart(2, "0") + ' / 06</b></span><span>CASH <b>' + money((Number(S.funds) || 0) - (Number(S.spent) || 0)) + '</b></span><button class="btn ghost small" data-action="academy-hub">All cases</button></div></header><main class="case-route-landing"><button class="back-link" data-action="academy-hub">← CASE ACADEMY</button><section class="case-route-hero"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · ORDERED MISSION</span><h1>' + esc(info.title) + '</h1><h2>' + esc(info.subtitle) + '</h2><p>' + esc(info.story) + '</p><div class="case-route-progress"><span>' + (lang ? (complete ? "CASE TASKS COMPLETE" : "LANGUAGE LAB COMPLETE · RESTAURANT MISSION NEXT") : "FIRST · PROFESSIONAL ENGLISH LANGUAGE LAB") + '</span><b>' + progress + '%</b></div><div class="progress-mini"><span style="width:' + progress + '%"></span></div>' + mainAction + '</div><aside class="case-route-order"><span class="eyebrow">THIS CASE HAS ONE ROUTE</span><ol>' + list + '</ol></aside></section><div class="case-route-note">Each case starts in its Language Lab. Practical screens belong only to the case that introduces them; your saved restaurant and budget continue across cases.</div><div class="case-route-actions"><button class="btn ghost" data-action="academy-hub">Back to all cases</button>' + (lang ? '<button class="btn ghost" data-action="case-launch" data-target="language" data-case="' + id + '">Review Language Lab</button>' : '') + '</div></main>';
+    app.innerHTML = '<header class="academy-topbar"><button class="academy-brand" data-action="academy-hub"><span class="brand-mark">✦</span><span>GOLDEN SERVICE QUEST<small>CASE-BASED PROFESSIONAL ENGLISH</small></span></button><div class="academy-topstats"><span>PLAYER <b>' + esc(S.name || "Guest") + '</b></span><span>CASE <b>' + String(id).padStart(2, "0") + ' / 07</b></span><span>CASH <b>' + money((Number(S.funds) || 0) - (Number(S.spent) || 0)) + '</b></span><button class="btn ghost small" data-action="academy-hub">All cases</button></div></header><main class="case-route-landing"><button class="back-link" data-action="academy-hub">← CASE ACADEMY</button><section class="case-route-hero"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · ORDERED MISSION</span><img class="case-route-photo" src="' + esc(info.image) + '" alt="' + esc(info.title + ' restaurant scene') + '" loading="lazy"><h1>' + esc(info.title) + '</h1><h2>' + esc(info.subtitle) + '</h2><p>' + esc(info.story) + '</p><div class="case-route-activities">' + info.activities.map(function (item) { return '<span class="tag">' + esc(item) + '</span>'; }).join("") + '</div><div class="case-route-progress"><span>' + (lang ? (complete ? "CASE TASKS COMPLETE" : "LANGUAGE LAB COMPLETE · RESTAURANT MISSION NEXT") : "FIRST · PROFESSIONAL ENGLISH LANGUAGE LAB") + '</span><b>' + progress + '%</b></div><div class="progress-mini"><span style="width:' + progress + '%"></span></div>' + mainAction + '</div><aside class="case-route-order"><span class="eyebrow">THIS CASE HAS ONE ROUTE</span><ol>' + list + '</ol></aside></section><div class="case-route-note">Each case starts in its Language Lab. Practical screens belong only to the case that introduces them; your saved restaurant and budget continue across cases.</div><div class="case-route-actions"><button class="btn ghost" data-action="academy-hub">Back to all cases</button>' + (lang ? '<button class="btn ghost" data-action="case-launch" data-target="language" data-case="' + id + '">Review Language Lab</button>' : '') + '</div></main>';
   }
   function renderRouteHeader() {
     var id = currentCase(), tasks = routeFor(id), index = Number(S.academy.caseRouteIndex[id]), task = tasks[index];
@@ -373,6 +378,7 @@
   window.render = function () {
     ensureRouteState();
     var id = currentCase();
+    applyCaseBackdrop();
     if (id && S.view !== 18 && S.view !== 24) app.classList.add("case-route-active");
     else app.classList.remove("case-route-active");
     if (id && id < 3 && S.view !== 18 && S.view !== 24) app.classList.add("case-route-pre-service");
@@ -385,6 +391,7 @@
       return;
     }
     previousRender();
+    applyCaseBackdrop();
     if (id && CASE_INFO[id] && S.view >= 1 && S.view <= 17) {
       renderRouteHeader();
       if (id === 1 && S.view === 4) renderFloorPlan();

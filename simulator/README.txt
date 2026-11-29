@@ -4,7 +4,9 @@ Professional English Language Lab · SCORM 1.2
 Launch index.html for a local preview or import this ZIP into an LMS as a SCORM 1.2 package.
 
 Course flow
-- Golden Service Quest is one restaurant story told through eight sequential cases. Cases 01–07 begin with their Professional English Language Lab and continue into practical restaurant work. Case 08 is the final project-based Restaurant Inspections audit.
+- Golden Service Quest is one restaurant story told through seven connected business cases; each starts with its case-specific Professional English Language Lab and continues into its practical restaurant mission. The coursebook-based Case 08 Restaurant Inspections project remains a separate source-based capstone after the story route.
+- Five friends open one restaurant together: Mara Kovač (manager/guest experience), Luca Ferraro (procurement/finance), Elena Novak (head chef), Theo Banks (operations/events, including catering and delivery), and Sara Haddad (safety/compliance). Their five locally bundled portrait photos are distinct and gender-matched.
+- Each story case has its own local photo and visible practical activity map: floor-plan placement and hiring; supplier receiving; live bookings and order routing; kitchen tickets and recipe simulation; emergency response; catering planning; and integrated critic service.
 - Case 01’s six-tab Language Lab and its restaurant-opening sequence are retained. Cases 02–07 now have coursebook-aligned reading, grammar, vocabulary, listening and writing work before the practical mission.
 - Language Lab progress and scores are saved per case. Learners can leave and resume the active case. Wrong answers are recorded without showing answer keys and do not block progress.
 - Matching and recipe-sequencing activities award XP. Open writing is checked against task criteria and word-count guidance; it can be submitted and continued even when revision is needed.
