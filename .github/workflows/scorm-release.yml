@@ -2,6 +2,7 @@ name: Build and publish Dream Restaurant Simulator SCORM 1.2
 
 on:
   push:
+    branches: [main]
     tags:
       - "v6*"
 
@@ -31,7 +32,14 @@ jobs:
           zip -qr ../../Dream_Restaurant_Simulator_SCORM12.zip .
           cd ../..
           unzip -t Dream_Restaurant_Simulator_SCORM12.zip
+      - name: Upload SCORM package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dream_Restaurant_Simulator_SCORM12
+          path: Dream_Restaurant_Simulator_SCORM12.zip
+          if-no-files-found: error
       - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v6')
         uses: softprops/action-gh-release@v2
         with:
           name: "Dream Restaurant Simulator · SCORM 1.2"
