@@ -1,7 +1,7 @@
 # Golden Service Quest — Master Production Plan
-Version: 1.0
+Version: 1.1
 Date: 2026-11-29
-Status: Approved direction; production blueprint
+Status: Corrected source alignment; production blueprint
 
 ## Product definition
 
@@ -39,26 +39,60 @@ Post-game Franchise becomes available after the final case. It reuses the player
 
 ## Case specifications
 
-### Case 1 — Building the Restaurant · Mara
-**Source alignment:** EXCELLENT! Module 1, Accommodation + Catering, pp. 8–24.
-**Story trigger:** Six friends have rented a central premises. Mara must understand hospitality, assemble the team and run the first shift.
+### Case 1 — The Foodservice Industry · Mara
+**Primary textbook source:** Culinary Essentials, Unit 2 — The Foodservice Industry (the source pack includes Chapter 2.1 Career Options, Chapter 2.2 Foodservice Trends, Chapter 2.3 Entrepreneurship Opportunities, plus the associated Customer Service and Dining Experience chapters).
+**Practical project source:** `Business_Plan_Project_Template_CE.pdf` (20 pages), located in the Desktop folder `Для GOLDEN/Culinary Essentials`. This is the working structure for the restaurant business-plan simulation.
+**Story trigger:** The six friends are considering launching a foodservice business. Before committing their savings, they must understand the industry, identify a real customer opportunity, choose a business model and build a defensible business plan. Mara coordinates the founding team; the other five characters contribute their professional expertise.
 
-**Language Lab**
-- Reading: The hospitality industry (p. 8); Commercial versus non-profit catering (p. 14), including the Commercial/Welfare table activity (p. 15).
-- Listening: tracks 1.02 (hotel review, 8 True/False statements), 1.04 (InterContinental Paris check-in form), 1.06 (restaurant booking dialogue, 6 lines).
-- Grammar: Present Simple vs Present Continuous; Zero Conditional.
-- Video: Jamie's Italian London — Opening a Restaurant; comprehension about purpose, preparation and challenges.
-- Writing: supplier email assembled by drag-and-drop in the source-defined six-part order.
-- Vocabulary: hospitality, catering, welfare, accommodation, board types, reception, franchise, outlet, chain and the other terms listed in the case source.
+**Language Lab — Foodservice Industry**
+- Chapter 2.1 / Career Options: foodservice at a glance; service and production opportunities; kitchen brigade; management and related opportunities; professional pathways, education, training and certification. Implement the user's detailed screen plan in `Chapter 2.docx`: career-category brainstorm; reading guide; bookmarks and reader questions; Content and Academic Vocabulary cards with translation, transcription, definition and contextual examples; interactive kitchen-brigade wheel with job photos and role descriptions; professional-chef terminology table; management-career photo ring; career/reward reflection and source-based review tasks.
+- Chapter 2.2 / Foodservice Trends: hospitality industry; customer and community changes; social, cultural, demographic and economic factors; commercial and noncommercial operations; restaurant formats and other foodservice settings; food forecasting. Implement the requested Venn diagram, trend analysis responses, restaurant-format visual map, job-opportunity chart and review tasks.
+- Chapter 2.3 / Entrepreneurship Opportunities: small-business opportunities; food-production and foodservice businesses; independent, chain and franchise ownership; foodservice management/consulting; business-plan development; zoning, licensing, insurance and record keeping; advantages, disadvantages and business risks. Implement the source vocabulary and pro/con chart.
+- Customer Service and The Dining Experience: connect these source chapters to customer profiles, service expectations and the total guest experience. Preserve their exact source content and exercise structure when mapping their files; do not substitute EXCELLENT! Accommodation + Catering content.
+- Grammar, listening, video and writing: assign only the exact EXCELLENT! source materials and tracks that are verified for this case. Do not retain the previous unsupported assumption that Accommodation + Catering Module 1 is the Case 1 source.
 
-**Practical simulation**
-1. Choose one of four concepts: Fine dining, Neighbourhood bistro, Fast-casual or Brunch café.
-2. Arrange eight functional zones on a 10×8 floor-plan grid: kitchen, cold area, dishwashing, storage, service, bar, dining room and WC. Validate adjacency and circulation rules from the case source.
-3. Select cooker, refrigerator, dishwasher and POS against price, quality and breakdown risk.
-4. Hire one candidate for each role: Head Chef, Head Waiter, Host and Bartender. Show candidate experience, skills and salary; calculate three months' advance.
-5. Run the first shift: allergy-aware booking, gluten-free risotto question, cold starter and delayed drink complaint.
+**Business Plan simulation — based on the 20-page CE template**
+The player builds one persistent restaurant business plan through practical decisions and authored simulation interfaces. The plan follows the template's actual sections:
+1. Cover and company identity: company name, address/contact/web details, owners, plan date, copy number and confidentiality statement.
+2. Executive Summary: introduction, current situation/opportunity, management qualifications, funding sought and closing/investor return statement.
+3. Management Team Plan: key executives, duties, salaries, experience/skills/traits; advisors; service providers.
+4. Company Description: motivations, entrepreneurial opportunity, business history/status where applicable, business concept.
+5. Product or Service Plan: products/services, unique selling proposition, competitive products/services, product-development milestones.
+6. Vision and Mission Statements: separate vision and mission.
+7. Industry Overview: projected sector sales/profits, competitive set, external environment, product life cycle and barriers to entry.
+8. Market Analysis: demographic profile, psychographic profile, customer behaviours and target-market opportunity.
+9. Competitive Analysis: direct/indirect competitors, value propositions, strengths/weaknesses, sustainable competitive advantage.
+10. Marketing Plan: total product experience, place, promotion strategy and plan, pricing.
+11. Operational Plan: location criteria, facilities/equipment, product-development process, inbound/outbound logistics, order fulfilment and customer-service policies.
+12. Organizational Plan: job descriptions and org chart, HR policies, legal structure and insurance.
+13. Financial Plan: sources/uses of funds, cash flow, income statement, balance sheet, break-even analysis, financial measures, development/manufacturing costs, sales revenue, COGS, capital equipment, salaries/wages, marketing/operating/other expenses and assumptions.
+14. Growth Plan: growth strategy and resource/operational effects.
+15. Contingency Plan: risks and mitigation actions.
+16. Supporting Documents: evidence such as market research, competitor analysis, floor plans, equipment specifications, inventory/logistics systems, agreements and financial analysis.
 
-**Carry forward:** concept, floor plan, equipment quality, staff skills, budget/loan, first-shift score and grants. These affect suppliers, menu, service speed, equipment failures and final critic rating.
+**Practical gameplay loop**
+1. Industry reconnaissance: classify foodservice formats and business models; analyse trends and customer needs from the source material.
+2. Opportunity selection: choose a target customer group and identify a need the proposed restaurant can serve. Record demographic and psychographic rationale.
+3. Concept workshop: choose and justify the business concept, products/services, guest experience and unique selling proposition. Do not force a preselected list of concepts unless supported by the source or a documented game design decision.
+4. Market and competitor investigation: compare direct and indirect competitors, their value propositions, strengths and weaknesses; determine a sustainable competitive advantage.
+5. Team formation: assign the six founders' responsibilities; build a management structure and identify required roles, advisors and service providers using the career material.
+6. Location and operations planning: evaluate location criteria, facilities, equipment, production/service process, logistics and customer-service policy.
+7. Marketing and pricing: define place, promotion channels, promotion plan, pricing rationale and total product experience.
+8. Financial planning: allocate start-up funds, estimate revenue, COGS, wages and operating expenses; build cash-flow and break-even views from explicit scenario data supplied by the game. Distinguish scenario assumptions from textbook facts.
+9. Risk and launch decision: assess barriers, legal/regulatory issues, insurance, operational risks and contingency actions; submit the business plan to a simulated investor/advisory panel.
+10. Review and revision: receive feedback against transparent criteria, revise weak sections and lock the approved plan as the campaign baseline.
+
+**Interaction mechanics**
+- Editable business-plan workspace with sections, progress indicator, save/bookmark/question tools and evidence attachments.
+- Interactive market map and competitor comparison; source-based trend Venn diagram.
+- Drag-and-drop team/org chart and role assignment.
+- Concept/product/service cards; location and facility planning.
+- Pricing and financial calculators with visible formulas and editable assumptions.
+- Risk register with likelihood/impact and mitigation allocation.
+- Investor pitch/board review as a branching scenario; choices influence the starting capital, reputation and operational constraints in later cases.
+- Use touch/keyboard alternatives for drag-and-drop. Do not expose answer keys before submission.
+
+**Carry forward:** chosen business model and concept; mission/vision; target market; value proposition; competitors; location criteria; management roles; operational assumptions; marketing/pricing; start-up capital and funding structure; financial assumptions; risk register; investor decision and business-plan score. These become the campaign's canonical restaurant profile and directly constrain Cases 2–7.
 
 ### Case 2 — The Supply Chain · Luca
 **Source alignment:** EXCELLENT! Module 3, Foods and Preparation, pp. 51–78; selected Module 6 HACCP material, pp. 125–128.
