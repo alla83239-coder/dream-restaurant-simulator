@@ -80,3 +80,9 @@ This route is an existing implementation baseline, not a substitute for checking
 - Compare `language-labs-expanded.js` question banks and operation hooks semantically, not only by file size.
 - Audit all seven legacy case gates against the shared state and operations lifecycle, especially order feedback/closure, shift and incident lifecycle, receiving and storage.
 - Build a source-to-screen manifest for all six modules before extending v6 beyond its current Module 1 scope.
+
+## Additional legacy Language Lab finding
+
+A direct read of the current repository's `simulator/js/language-lab-case1.js` shows that it is not a like-for-like continuation of the archived Case 1 reading module. It defines a six-case academy route with hospitality/hotel/service material (including hotel booking, hotel facilities, reservation language and delivery-service correspondence) and its own vocabulary/grammar bank. The archived `dream-restaurant-case1.js` instead embeds the four Module 2 source PDFs listed above and the Career Options / Foodservice Trends / Entrepreneurship / Reviews & Applications sequence.
+
+This is a material curriculum/content divergence, not a harmless filename change. Do not merge the two files by renaming or copying. The intended relationship between this later six-case academy and the archived seven-case restaurant route needs to be resolved against the complete source materials and approved project direction before replacing learner-facing content. The shared restaurant operations/state layers can still be recovered independently.
