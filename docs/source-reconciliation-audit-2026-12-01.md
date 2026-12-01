@@ -1,0 +1,82 @@
+# Source reconciliation audit — 2026-12-01
+
+## Purpose and evidence
+
+This note reconciles the user-designated archive `Golden_Service_Quest_LanguageLab_INTEGRATED_FIXED_2026-11-08.zip` with the current repository. The archive is the functional reference for the pre-v6 Golden Service Quest build. It is not a replacement for the newer repository implementation.
+
+Inspected directly in the archive:
+- `reference/PCD_SOURCE_INDEX.md` — index of 122 original PDF source documents across six Culinary Essentials modules.
+- `QA_REPORT.txt` and `QA_REBUILD.txt` — implementation scope and explicit QA limitations.
+- `js/case-routing.js` — original seven-case routing and task sequence.
+- `js/dream-restaurant-case1.js`, `js/language-labs-expanded.js`, and `js/case1-lab-bridge.js`.
+- PDF filenames and directory structure for all six source modules.
+
+## Confirmed source map
+
+| Culinary Essentials source module | Main source topics | Case relevance in source index |
+|---|---|---|
+| Module 1 — Culinary Safety | Sanitation, safe foodhandler, HACCP, flow of food | 02, 05 |
+| Module 2 — The Foodservice Industry | Career options, trends, entrepreneurship, employability, service basics, dining room | 01, 04, 06, 07 |
+| Module 3 — Quality Foodservice Practices | Management, people/facilities, marketing, standards, employment laws | 01, 04, 05, 07 |
+| Module 4 — Professional Kitchen | Commercial kitchen, equipment, knives, nutrition, menu planning, standardized recipes, measurement, food cost | 01, 02, 03, 06 |
+| Module 5 — Culinary Applications | Cooking techniques, seasonings, meat, fish, poultry, vegetables, grains, sauces, soups, garde manger | 03, 04, 06, 07 |
+| Module 6 — Baking and Pastry Applications | Formulas, ingredients, yeast dough, quick breads, cookies, cakes, pies and desserts | 03, 06, 07 |
+
+The source index explicitly describes these as navigation aids to the original PDFs, not replacements for the source chapters.
+
+## Case 1 source package — verified
+
+The archive's Case 1 reading source module embeds four source PDFs:
+- Chapter 2.1. Career options
+- Chapter 2.2. Foodservice Trends
+- Chapter 2.3. Entrepreneurship Opportunities
+- Chapters 2.1–2.3 Reviews and Applications
+
+The archive QA records the following implementation:
+- 11 sequential Career Options reading screens.
+- 6 Foodservice Trends screens.
+- 6 Entrepreneurship screens.
+- 3 source pages for Reviews & Applications and 20 interactive application tasks.
+- Study Guides 1-1 through 1-4.
+- Career/team photo wheels, management and related-career wheels, vocabulary support, education/training scheme, trends organizer, restaurant-job opportunities diagram, establishment cards, structured writing checks, bookmarks and reading-question notes.
+- Marketing and Business Plan screens, dictionary, grammar, achievements and existing case routing were retained.
+
+The rebuild QA records 29 source-page reading screens from four PDFs, sequential Previous/Continue navigation and a progress indicator. It also explicitly states that browser end-to-end and Moodle SCORM launch/resume/grade reporting were not verified.
+
+## Original seven-case route — verified in archive
+
+The archive's `js/case-routing.js` defines:
+1. Building the Restaurant — concept, venue, interactive floor plan, opening budget, starter menu, opening ingredient order, recruitment, marketing and business plan.
+2. The Supply Chain — inspect, accept/reject, record discrepancies and store delivery using FIFO.
+3. Menu & Recipe Development — menu, food cost, technical cards, recipe testing and adaptation.
+4. Restaurant Opening — reservations, seating, orders, kitchen coordination/pass and complaint recovery.
+5. Emergency Situations — HACCP inspection, crisis response and corrective-action records.
+6. Catering & Delivery — event planning for 80 guests, menu adaptation, portions, transport, timing and temperature.
+7. The Restaurant Critic — final service and review shaped by decisions in earlier cases.
+
+This route is an existing implementation baseline, not a substitute for checking each task's actual function bodies and state effects.
+
+## Current repository boundary — verified
+
+- The legacy application remains under `simulator/`; its current JS directory includes `case-routing.js`, `operations.js`, `language-lab-case1.js`, `language-labs-expanded.js`, and the shared state/persistence/manager layers.
+- The archive's `js/dream-restaurant-case1.js` and `js/case1-lab-bridge.js` do not exist under those exact names in the current repository. The current legacy application has a separate `language-lab-case1.js` implementation. Therefore, a blind file copy would be unsafe.
+- `simulator/v6/` is a separate application. Its current content directory contains eight Module 1 safety missions: Welcome, Safety Inspection, Sanitation Challenge, Safe Foodhandler, HACCP Investigation, Follow the Food, Emergency Response and Final Safety Audit.
+- The v6 content README explicitly says its mission sequence is a working Module 1 proposal that must be reconciled with original Module 1 sources. It does not claim to contain the six-module/seven-case curriculum.
+- The v6 README says runtime content is mirrored from root `missions/`, with byte-for-byte synchronization checked by CI. Preserve that boundary when changing v6 content.
+- The existing v6 mission approval recorded on 2026-11-29 authorizes implementation of the then-existing draft/proposed scripts; it does not waive source fidelity or technical QA.
+
+## Recovery and integration decisions
+
+1. Preserve the archive as a source/reference baseline. Do not overwrite current legacy files wholesale.
+2. Preserve the current v6 application and its eight Module 1 missions. Do not silently relabel those missions as the seven-case restaurant-business curriculum.
+3. For the legacy app, continue semantic comparison of matching modules and merge only isolated compatible behaviors. The recent changes to `operations.js` and `case-routing.js` remain in place.
+4. For v6, the next content-design pass must explicitly connect each mission to the original six-module PDF index and distinguish Culinary Essentials, EXCELLENT! and Restaurant Simulator layers. Do not write replacement textbook content from general knowledge.
+5. Any source chapter not yet transcribed or mapped must remain an explicit gap. The source index alone does not provide chapter text.
+6. Browser interaction and Moodle SCORM launch/resume/grade reporting remain unverified until tested in those environments.
+
+## Next verification targets
+
+- Compare current `language-lab-case1.js` against the archived Case 1 data and verify the four source-PDF reading streams and 20 Reviews & Applications tasks are retained.
+- Compare `language-labs-expanded.js` question banks and operation hooks semantically, not only by file size.
+- Audit all seven legacy case gates against the shared state and operations lifecycle, especially order feedback/closure, shift and incident lifecycle, receiving and storage.
+- Build a source-to-screen manifest for all six modules before extending v6 beyond its current Module 1 scope.
