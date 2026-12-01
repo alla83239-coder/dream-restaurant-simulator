@@ -6,22 +6,15 @@
   var baseRender = window.render;
   var baseHandle = window.handleAction;
   var PLAN_SECTIONS = [
-    ["executive","Executive Summary","Summarise the project and its key arguments."],
-    ["management","Management Team Plan","Present the qualifications and responsibilities of the management team."],
-    ["company","Company Description","Describe the company, concept, goals and objectives."],
-    ["product","Product and Service Plan","Describe the features and benefits of products and services."],
-    ["vision","Vision and Mission Statement","State the guiding principles and long-term direction."],
-    ["industry","Industry Overview","Address basic trends and growth in similar or complementary businesses."],
-    ["market","Market Analysis","Present market research and a demographic profile of the target market."],
-    ["competition","Competitive Analysis","Show the project’s advantages over competitors."],
-    ["marketing","Marketing Analysis","Explain how the company will market, promote and sell its products or services."],
-    ["operations","Operational Plan","Describe the processes that take place in the business."],
-    ["organization","Organizational Plan","Explain the legal structure, record keeping, legal and insurance issues."],
-    ["financial","Financial Plan","Present finances, forecasts and the reasoning behind them."],
-    ["growth","Growth Plan","Explain how the business will expand in the future."],
-    ["contingency","Contingency Plan","Suggest plans to minimise business risks."]
-  ];
-  function practicalState() {
+    ["executive","Executive Summary","Present the restaurant project, its purpose and the key decisions in this proposal."],
+    ["concept","Business Concept and Format","Describe the foodservice concept, its format, distinctive features and value proposition."],
+    ["market","Market Opportunity and Target Guests","Describe the opportunity and the guest group the concept is designed to serve."],
+    ["venue","Premises and Location","Explain the premises choice, location, lease assumptions and suitability for the concept."],
+    ["design","Premises Design and Layout","Describe the interior design, guest areas and planned use of the space."],
+    ["resources","Start-up Resources and Budget","Explain the allocation for rent, raw materials, equipment, utensils, salaries, utilities and contingency."],
+    ["funding","Funding and Grant Proposal","State the required development funding, intended use and rationale for the request."],
+    ["outcomes","Implementation and Expected Outcomes","Outline the planned start-up steps and realistic outcomes. Separate estimates from guaranteed results."]
+  ];  function practicalState() {
     S.academy = S.academy || {};
     S.academy.dreamPractical = S.academy.dreamPractical || { marketing: {}, plan: {} };
     var q = S.academy.dreamPractical;
