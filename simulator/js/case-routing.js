@@ -11,34 +11,38 @@
   var previousCanAdvance = window.canAdvance;
 
   var CASE_INFO = {
-    1: { title: "Building the Restaurant", subtitle: "Choose the idea, shape the space and prepare to open.", story: "Six friends have pooled their experience and opening capital. Before a guest can arrive, the team must decide what the restaurant is, how the space works and who will bring the idea to life.", tasks: [
+    1: { title: "Building the Restaurant", subtitle: "Mara · Restaurant Manager", story: "Six friends are opening their restaurant. Mara leads the foundation: concept, venue, floor plan, opening budget and recruitment.", tasks: [
       { view: 2, label: "Choose the restaurant concept", short: "Concept" },
       { view: 3, label: "Select the venue", short: "Venue" },
-      { view: 4, label: "Design and place the restaurant zones", short: "Floor plan" },
+      { view: 4, label: "Build the interactive floor plan", short: "Floor plan" },
       { view: 5, label: "Approve the opening budget", short: "Budget" },
-      { view: 6, label: "Build the opening menu", short: "Menu" },
-      { view: 7, label: "Place the ingredient order", short: "Suppliers" },
-      { view: 8, label: "Recruit the restaurant team", short: "Team" }
+      { view: 6, label: "Build the opening menu", short: "Starter menu" },
+      { view: 7, label: "Place the opening ingredient order", short: "Opening order" },
+      { view: 8, label: "Recruit the restaurant team", short: "Team" },
+      { view: 25, label: "Build the restaurant marketing campaign", short: "Marketing" },
+      { view: 26, label: "Write and submit the business plan", short: "Business plan" }
     ] },
-    2: { title: "The Supply Chain", subtitle: "Receive the opening delivery and protect the stock.", story: "The supplier truck has arrived. Compare the delivery with the order, inspect the goods, record discrepancies and store accepted products safely.", tasks: [
+    2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Luca leads the supplier relationship through delivery: inspect goods, record discrepancies, reject unsafe items and store accepted stock using FIFO.", tasks: [
       { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving" }
     ] },
-    3: { title: "Orders & Guest Relations", subtitle: "Welcome guests and build the first table orders.", story: "The restaurant is ready to welcome guests. Manage booking details, seat each party thoughtfully and send their requests to the right service stations. Table bookings and dining orders begin here, not in the opening case.", tasks: [
-      { view: 9, label: "Manage reservations and seating", short: "Bookings" },
-      { view: 10, label: "Take and route table orders", short: "Orders" }
+    3: { title: "Menu & Recipe Development", subtitle: "Elena · Head Chef", story: "Elena builds the menu, writes technical cards, calculates food cost, checks allergens and adapts recipes to guest requirements.", tasks: [
+      { view: 6, label: "Build the menu and calculate food cost", short: "Menu design" },
+      { view: 15, label: "Complete the recipe test and adaptation", short: "Recipe lab" }
     ] },
-    4: { title: "The Kitchen Under Pressure", subtitle: "Coordinate preparation, safety and the pass.", story: "The kitchen receives its first tickets. Assign responsibility, prepare orders, respond to incidents and practise the recipes behind the menu.", tasks: [
-      { view: 11, label: "Prepare and coordinate kitchen tickets", short: "Kitchen" },
-      { view: 15, label: "Complete a recipe challenge", short: "Recipe Lab" }
+    4: { title: "Restaurant Opening", subtitle: "Theo · Operations Manager", story: "Theo leads mise en place, team briefing, reservations, live orders, kitchen coordination/pass and complaint recovery.", tasks: [
+      { view: 9, label: "Prepare reservations and seat guests", short: "Guest welcome" },
+      { view: 10, label: "Take and route guest orders", short: "Orders" },
+      { view: 11, label: "Coordinate the kitchen and pass", short: "Kitchen pass" },
+      { view: 14, label: "Resolve a guest complaint", short: "Service recovery" }
     ] },
-    5: { title: "Emergency Situations", subtitle: "Protect guests, the team and the restaurant.", story: "A safety concern demands calm decisions and clear communication. Identify hazards, control immediate risks and record incidents so the team can prevent a repeat.", tasks: [
+    5: { title: "Emergency Situations", subtitle: "Sara · Safety & Compliance", story: "Sara leads the HACCP inspection and crisis response, protecting guests and documenting corrective actions.", tasks: [
       { view: 12, label: "Complete the safety and incident response", short: "Safety" }
     ] },
-    6: { title: "Catering & Delivery", subtitle: "Plan an event and deliver a complete guest experience.", story: "A client has placed a catering order. Interpret the brief, plan the menu and team, and prepare for transport, timing and dietary requirements.", tasks: [
+    6: { title: "Catering & Delivery", subtitle: "Noah · Events & Delivery", story: "Noah plans an 80-guest event, adapts the menu, calculates portions and controls transport, timing and temperature.", tasks: [
       { view: 13, label: "Complete the event planning challenge", short: "Event brief" },
-      { view: 15, label: "Accept and prepare a catering order", short: "Catering" }
+      { view: 15, label: "Accept and prepare the catering order", short: "Catering" }
     ] },
-    7: { title: "The Restaurant Critic", subtitle: "Bring the whole restaurant together for one final service.", story: "A respected critic is in the room. Demonstrate the restaurant’s identity, coordinate the team and respond to the final service decisions.", tasks: [
+    7: { title: "The Restaurant Critic", subtitle: "Mara · Final Mission", story: "The critic arrives incognito. All decisions from the previous cases shape the final service and restaurant review.", tasks: [
       { view: 20, label: "Complete the final critic mission", short: "Final service" }
     ] }
   };
