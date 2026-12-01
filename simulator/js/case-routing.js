@@ -11,16 +11,13 @@
   var previousCanAdvance = window.canAdvance;
 
   var CASE_INFO = {
-    1: { title: "Building the Restaurant", subtitle: "Mara · Restaurant Manager", story: "Six friends are opening their restaurant. Mara leads the foundation: concept, venue, floor plan, opening budget and recruitment.", tasks: [
-      { view: 2, label: "Choose the restaurant concept", short: "Concept" },
-      { view: 3, label: "Select the venue", short: "Venue" },
-      { view: 4, label: "Build the interactive floor plan", short: "Floor plan" },
-      { view: 5, label: "Approve the opening budget", short: "Budget" },
-      { view: 6, label: "Build the opening menu", short: "Starter menu" },
-      { view: 7, label: "Place the opening ingredient order", short: "Opening order" },
-      { view: 8, label: "Recruit the restaurant team", short: "Team" },
-      { view: 25, label: "Build the restaurant marketing campaign", short: "Marketing" },
-      { view: 26, label: "Write and submit the business plan", short: "Business plan" }
+    1: { title: "The Foodservice Industry", subtitle: "Mara · Founder & Project Lead", story: "The founders must turn an idea into a viable foodservice business. This mission is limited to concept development, premises, interior design, start-up budget allocation and a grant proposal. Kitchen production, purchasing operations, staffing and restaurant service belong to later missions.", tasks: [
+      { view: 2, label: "Define the foodservice concept", short: "Concept" },
+      { view: 3, label: "Evaluate and select premises", short: "Premises" },
+      { view: 4, label: "Design the restaurant space", short: "Design" },
+      { view: 27, label: "Allocate the start-up budget", short: "Budget plan" },
+      { view: 28, label: "Present the concept for a development grant", short: "Grant pitch" },
+      { view: 26, label: "Prepare the business plan", short: "Business plan" }
     ] },
     2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Luca leads the supplier relationship through delivery: inspect goods, record discrepancies, reject unsafe items and store accepted stock using FIFO.", tasks: [
       { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving" }
@@ -86,6 +83,8 @@
     if (id === 6 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 7 && task.view === 20) return !!(S.academy && S.academy.criticComplete);
     if (id === 1 && task.view === 4) return !!(S.design.style && S.design.furniture && floorPlanComplete());
+    if (id === 1 && task.view === 27) return !!(S.academy && S.academy.industryBudget && S.academy.industryBudget.approved);
+    if (id === 1 && task.view === 28) return !!(S.academy && S.academy.grantPitch && S.academy.grantPitch.submitted);
     if (id === 1 && task.view === 25) return !!(S.academy && S.academy.dreamPractical && S.academy.dreamPractical.marketingComplete);
     if (id === 1 && task.view === 26) return !!(S.academy && S.academy.dreamPractical && S.academy.dreamPractical.businessPlanComplete);
     return typeof previousCanAdvance === "function" ? previousCanAdvance(task.view) : true;
@@ -93,9 +92,9 @@
 
   function caseChecksReady(id) {
     if (id === 1) {
-      var staff = S.staff || {};
-      var menu = Array.isArray(S.menu) ? S.menu : [];
-      return !!(S.owner && S.name && S.concept && S.venue && S.design.style && S.design.furniture && floorPlanComplete() && S.budgetApproved && menu.length >= 8 && S.supplier.placed && Object.keys(staff).length >= POSITIONS.length && S.academy.dreamPractical && S.academy.dreamPractical.marketingComplete && S.academy.dreamPractical.businessPlanComplete);
+      var plan = S.academy && S.academy.industryBudget;
+      var pitch = S.academy && S.academy.grantPitch;
+      return !!(S.name && S.concept && S.venue && S.design.style && S.design.furniture && floorPlanComplete() && plan && plan.approved && pitch && pitch.submitted && S.academy.dreamPractical && S.academy.dreamPractical.businessPlanComplete);
     }
     if (id === 2) return !!(S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored");
     if (id === 3) return (Array.isArray(S.menu) && S.menu.length >= 8) && !!(S.cook && S.cook.done && S.cook.done.length > 0);
@@ -195,7 +194,7 @@
   function requirementFor(task) {
     if (!task) return "Complete the current case task before continuing.";
     if (task.workspace === "receiving") return "Inspect all delivery items and confirm storage.";
-    if (task.view === 4) return "Place all four required restaurant zones on the floor plan.";
+    if (task.view === 4) return "Complete the restaurant space design and place all four required zones.";\n    if (task.view === 27) return "Allocate the full start-up budget across all required cost categories without exceeding available capital.";\n    if (task.view === 28) return "Complete and submit the development grant presentation.";
     if (task.view === 15 && currentCase() === 5) return "Accept one catering order from the Catering section.";
     return advanceRequirement(task.view) || "Complete the task shown on this screen.";
   }
@@ -358,7 +357,7 @@
 
   var oldCase1Version = Number(S.academy && S.academy.caseRoutingVersion) || 0;
   ensureRouteState();
-  if (oldCase1Version < 3) {
+  if (oldCase1Version < 4) {
     var oldCaseOneWasComplete = !!(S.academy.caseRouteComplete && S.academy.caseRouteComplete[1] && caseChecksReady(1));
     S.academy.caseDone = oldCaseOneWasComplete ? [1] : [];
     S.academy.caseRouteComplete = oldCaseOneWasComplete ? { 1: true } : {};
@@ -370,7 +369,7 @@
     delete S.academy.languagePassed[6];
     S.academy.criticComplete = false;
     S.academy.activeCase = oldCaseOneWasComplete ? 2 : 1;
-    S.academy.caseRoutingVersion = 3;
+    S.academy.caseRoutingVersion = 4;
     if (S.name && S.owner) S.view = 19;
     S.academy.caseRouteMigrationPending = true;
     save();
@@ -391,7 +390,7 @@
       return;
     }
     previousRender();
-    if (id && CASE_INFO[id] && S.view >= 1 && S.view <= 17) {
+    if (id && CASE_INFO[id] && (S.view >= 1 && S.view <= 17 || id === 1 && (S.view === 27 || S.view === 28))) {
       renderRouteHeader();
       if (id === 1 && S.view === 4) renderFloorPlan();
       app.classList.add("case-route-active");
