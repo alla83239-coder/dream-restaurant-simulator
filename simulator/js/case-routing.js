@@ -194,7 +194,9 @@
   function requirementFor(task) {
     if (!task) return "Complete the current case task before continuing.";
     if (task.workspace === "receiving") return "Inspect all delivery items and confirm storage.";
-    if (task.view === 4) return "Complete the restaurant space design and place all four required zones.";\n    if (task.view === 27) return "Allocate the full start-up budget across all required cost categories without exceeding available capital.";\n    if (task.view === 28) return "Complete and submit the development grant presentation.";
+    if (task.view === 4) return "Complete the restaurant space design and place all four required zones.";
+    if (task.view === 27) return "Allocate the full start-up budget across all required cost categories without exceeding available capital.";
+    if (task.view === 28) return "Complete and submit the development grant presentation.";
     if (task.view === 15 && currentCase() === 5) return "Accept one catering order from the Catering section.";
     return advanceRequirement(task.view) || "Complete the task shown on this screen.";
   }
