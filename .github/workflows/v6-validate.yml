@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "simulator/v6/**"
+      - "simulator/js/**"
       - ".github/workflows/v6-validate.yml"
   pull_request:
     paths:
@@ -21,6 +22,11 @@ jobs:
           node-version: 22
       - name: Check JavaScript syntax
         run: node --check simulator/v6/app.js
+      - name: Check legacy restaurant operations syntax
+        run: |
+          for f in simulator/js/case-routing.js simulator/js/operations.js simulator/js/language-lab-case1.js simulator/js/language-labs-expanded.js simulator/js/state.js simulator/js/persistence.js; do
+            node --check "$f"
+          done
       - name: Check story layer syntax
         run: node --check simulator/v6/story-layer.js
       - name: Verify story layer files
