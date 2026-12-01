@@ -76,6 +76,14 @@ window.handleAction=function(button){
  if(button&&button.dataset){
   var act=button.dataset.action,m=model();
   if(act==="gsq-case-workspace"){S.view=19;save();window.render();return true;}
+  if(act==="gsq-case-next" && Number(S.view)===27){
+   if(!m.budget.approved){toast("Approve the start-up budget before continuing.","error");return true;}
+   S.view=28;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[1]=4;save();window.render();return true;
+  }
+  if(act==="gsq-case-next" && Number(S.view)===28){
+   if(!m.pitch.submitted){toast("Submit the complete grant presentation before continuing.","error");return true;}
+   S.view=26;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[1]=5;save();window.render();return true;
+  }
   if(act==="industry-budget-approve"){
    app.querySelectorAll("[data-industry-budget]").forEach(function(el){m.budget.allocations[el.dataset.industryBudget]=el.value===""?"":Number(el.value);});
    var total=CATS.reduce(function(n,x){return n+Math.max(0,Number(m.budget.allocations[x[0]])||0);},0);
