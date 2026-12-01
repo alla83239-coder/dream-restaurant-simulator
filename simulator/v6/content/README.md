@@ -49,4 +49,4 @@ Use numbered folders to preserve the intended order, for example `01-welcome`, `
 | 07 — Emergency at the Restaurant | `07-emergency-response/README.md` | Source-mapped scripted draft; safety review required |
 | 08 — The Final Safety Audit | `08-final-safety-audit/README.md` | Culminating project script; original assignment preserved |
 
-The current scripted drafts are not yet approved for implementation. They require source-image verification, media alignment, editorial review of food-safety values, jurisdictional review where relevant, and QA sign-off. Mission 03's scanned supplementary PDF and all unverified audio mappings remain open dependencies.
+The user approved all existing Module 1 materials that were marked Draft, Proposed, Not approved, Pending approval, For review, or scripted draft on 2026-11-29. This approval authorizes implementation of those existing materials; it does not waive source-fidelity checks, image/media verification, editorial review of food-safety values, jurisdictional review where relevant, or technical QA. Mission 03's scanned supplementary PDF and all unverified audio mappings remain open dependencies.
