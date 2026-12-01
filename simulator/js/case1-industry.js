@@ -22,6 +22,7 @@ function model(){
 function cash(){return Math.max(0,Number(S.funds)||120000);}
 function moneyFmt(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(n||0);}
 function progressStrip(step){var labels=["Concept","Premises","Design","Budget","Grant pitch","Business plan"];var items=labels.map(function(label,index){var state=index<step?"done":index===step?"active":"";return "<li class=\""+state+"\">"+(index+1)+" - "+label+"</li>";}).join("");var percent=Math.round((step+1)/6*100);return "<div class=\"industry-progress\"><div><b>CASE 01 - THE FOODSERVICE INDUSTRY</b><span>STATION "+(step+1)+" OF 6</span></div><div class=\"industry-progress-track\"><i style=\"width:"+percent+"%\"></i></div><ol>"+items+"</ol></div>";}
+function budgetScreen(){
  var m=model(),a=m.budget.allocations,total=CATS.reduce((n,x)=>n+Math.max(0,Number(a[x[0]])||0),0),left=cash()-total;
  var rows=CATS.map(function(x){return '<label class="industry-budget-row"><span><b>'+x[1]+'</b><small>'+x[2]+'</small></span><input type="number" min="0" step="100" data-industry-budget="'+x[0]+'" value="'+(a[x[0]]==null?"":String(a[x[0]]))+'" placeholder="0 €"></label>';}).join("");
  var valid=CATS.every(function(x){return Number(a[x[0]])>0;})&&total<=cash();
