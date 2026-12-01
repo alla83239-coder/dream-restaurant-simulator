@@ -69,3 +69,22 @@ Its README explicitly describes the current route as eight connected safety-focu
 
 ## Next implementation target
 The next safe code change is to add the archive as a preserved, independently launchable baseline under a new repository path, then run static checks against it. Do not port individual archive modules into v6 until the shared-state and renderer boundaries are mapped.
+
+
+## Repository cross-check (follow-up)
+The repository root `simulator/` is not empty and is not an unrelated legacy shell: it already contains a substantial earlier generation of the same archive application. Its `js/` directory includes most of the archive modules, including `operations.js`, `case-routing.js`, `language-labs-expanded.js`, `state.js`, `persistence.js`, `progression.js`, and the study/management/UI modules. This is the best existing integration base and should be upgraded in place rather than copying the full archive into a duplicate directory.
+
+The repository copy is not byte-identical to the 8 November archive. Confirmed differences by filename/size include:
+- Archive-only files not present in the repository `simulator/js/` listing: `dream-restaurant-case1.js`, `entry-flow.js`, `case1-lab-bridge.js`, `pcd-library-data.js`.
+- Repository-only file: `case08-project.js`.
+- Several shared files differ in size, including `academy.js` (archive 55,401 bytes vs repo 41,714), `case-routing.js` (32,250 vs 31,021), `language-lab-case1.js` (102,110 vs 74,968), `operations.js` (99,392 vs 95,033), `ui.js` (94,404 vs 93,908), and `bootstrap.js` (13,149 vs 13,126). These are not necessarily all simple upgrades; they require source diff and dependency review.
+- The archive has 183 assets (159 JPG, 2 PNG, 19 MP3, 3 extensionless). The repository already has an `simulator/assets/` tree split into `audio/` and `images/`; asset filename/path/hash matching still needs a dedicated inventory comparison before any asset copy.
+- The archive has `dreamrest.html`; the repository legacy app uses `simulator/index.html`. Entry-point and script-order differences must be checked before integrating the archive's new modules.
+
+### Updated implementation decision
+Do **not** create a second copy of the archive application. The next implementation step is a controlled upgrade of the existing root `simulator/` application from the 8 November archive:
+1. Compare the archive and repository copies of every shared JS/CSS/HTML/manifest file.
+2. Identify dependencies and load order for the archive-only modules.
+3. Reconcile `case08-project.js` with the archive's seven-case routing before deciding whether it is an additive eighth project or an obsolete/experimental branch.
+4. Compare asset filenames and references, copying only missing or changed assets while retaining established repository paths where safe.
+5. Apply the upgrade as a staged commit and run static checks; keep v6 untouched until the upgraded legacy app passes browser and SCORM QA.
