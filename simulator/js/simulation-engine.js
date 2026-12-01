@@ -9,12 +9,9 @@
     "1:0":{label:"Restaurant concept approved",why:"A clear concept aligns the offer, target guest and operating model.",d:{reputation:3,finance:2,teamwork:1}},
     "1:1":{label:"Venue selected",why:"Location and premises shape accessibility, capacity and fixed costs.",d:{finance:-2,service:2,reputation:1}},
     "1:2":{label:"Floor plan validated",why:"Separated, connected work zones reduce unnecessary movement and service friction.",d:{service:3,safety:2,teamwork:2}},
-    "1:3":{label:"Opening budget approved",why:"A controlled opening budget protects liquidity before revenue stabilises.",d:{finance:3,teamwork:1}},
-    "1:4":{label:"Starter menu built",why:"A balanced menu links guest value with production capacity and ingredient use.",d:{quality:3,finance:2}},
-    "1:5":{label:"Opening order placed",why:"The first purchasing decision affects availability, cash and waste exposure.",d:{finance:-1,safety:1,quality:1}},
-    "1:6":{label:"Team recruited",why:"Role coverage and capability determine workload distribution and consistency.",d:{teamwork:4,service:2}},
-    "1:7":{label:"Marketing campaign prepared",why:"A coherent promise and evidence can strengthen guest expectations and reputation.",d:{reputation:2,finance:1}},
-    "1:8":{label:"Business plan submitted",why:"A joined-up plan connects market, operations, people and financial assumptions.",d:{finance:3,reputation:2,teamwork:1}},
+    "1:3":{label:"Start-up budget allocated",why:"Balancing rent, materials, equipment, utensils, payroll, utilities and contingency makes the proposal financially coherent.",d:{finance:4}},
+    "1:4":{label:"Development grant proposal submitted",why:"A clear concept, premises rationale and transparent use of funds strengthen the funding case.",d:{finance:2,reputation:3}},
+    "1:5":{label:"Foodservice business plan completed",why:"The business plan consolidates the concept, premises, design, resource plan and funding request.",d:{finance:3,reputation:2}},
     "2:0":{label:"Delivery inspected and stored",why:"Acceptance checks and correct storage protect food safety, stock value and traceability.",d:{safety:5,quality:3,finance:1}},
     "3:0":{label:"Menu and food cost reviewed",why:"Recipe-level costing supports viable prices without losing sight of guest value.",d:{finance:3,quality:2}},
     "3:1":{label:"Recipe tested and adapted",why:"A tested method improves repeatability and makes adaptation evidence-based.",d:{quality:5,safety:2,teamwork:1}},
@@ -61,7 +58,7 @@
   }
   window.render=function(){
     var r=baseRender.apply(this,arguments);
-    if(Number(S.view)===19 && S.academy&&S.academy.activeCase){
+    if(Number(S.view)===19 && S.academy&&S.academy.activeCase && Number(S.academy.activeCase)!==1){
       var host=app.querySelector(".case-route-landing .case-route-note");
       if(host&&!app.querySelector(".sim-performance"))host.insertAdjacentHTML("beforebegin",metricsMarkup());
     }
