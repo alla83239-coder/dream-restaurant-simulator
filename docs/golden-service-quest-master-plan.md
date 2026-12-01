@@ -1,18 +1,44 @@
 # Golden Service Quest — Master Production Plan
-Version: 1.1
+Version: 1.2
 Date: 2026-11-29
 Status: Corrected source alignment; production blueprint
 
 ## Product definition
 
-Golden Service Quest is a seven-case restaurant-management simulation integrated with professional English learning. Six friends open and operate one restaurant. Each case is a phase in the restaurant's life. Every case contains:
-1. Story and character briefing.
-2. Language Lab based on the assigned EXCELLENT! (Catering and Cooking) materials.
-3. A practical restaurant simulation with case-specific interactions.
-4. A scenario with consequential decisions.
-5. Results, reflection, rewards and persistent effects on later cases.
+Golden Service Quest is a seven-case, end-to-end restaurant-management simulation integrated with professional English learning. Six friends establish, open and operate one restaurant. Each case is a phase in the restaurant's life. The learning design has three deliberately distinct but connected layers:
 
-The seven cases are a single connected campaign, not independent lessons. Decisions and operational data persist across the campaign. The player sees feedback and performance indicators, but correct answers are not revealed before submission.
+1. **Culinary Essentials — professional knowledge and skill formation.** This is the theoretical and professional foundation: concepts, principles, procedures, terminology, standards, diagrams, tables, worked examples and guided skill practice. The source text and its instructional structure must be preserved.
+2. **EXCELLENT! (Catering and Cooking) — language practice.** This is the English-language practice layer: source-aligned vocabulary, reading, listening, grammar, speaking and writing tasks. EXCELLENT! must not replace Culinary Essentials as the source of culinary theory, and Culinary Essentials must not be treated as the language-practice workbook.
+3. **Restaurant Simulator — integrated professional and language application.** Learners apply what they have understood and practised by operating the restaurant through realistic, interactive workstations and management systems. Language is used in context: reading orders and specifications, communicating with suppliers and guests, assigning work, handling complaints, documenting incidents and presenting decisions.
+
+Each case connects all three layers in this order: learn the professional content in Culinary Essentials; practise the relevant English in EXCELLENT!; then perform the work in the restaurant simulator. Story scenes connect the layers but do not replace them.
+
+The simulator must prioritise **actions and operational decisions**, not long passages followed by quizzes. It should include, as relevant to the case:
+- Interactive restaurant floor plan: place and resize rooms/zones, arrange equipment and furniture, manage adjacency, guest/staff circulation, workflow and capacity.
+- Interior design and atmosphere: choose finishes, lighting, furniture, table layout, décor and accessibility features against concept, budget and guest profile.
+- Procurement: calculate ingredient demand, compare suppliers and offers, build purchase orders, receive deliveries, inspect quality/temperature/documents, manage stock and FIFO.
+- Restaurant management: define responsibilities and reporting lines, assign shifts and stations, coordinate front-of-house and kitchen, monitor service and operational KPIs.
+- Menu and order operations: develop menus, manage dish specifications and prices, receive and prioritise orders, coordinate tickets and timing, communicate modifications and allergens, handle complaints and recovery.
+- Recipe and production management: use technological/recipe cards with ingredients, quantities, yield, equipment, process, timing, critical points, allergens, portions and plating standards.
+- Hands-on culinary workstations: knife skills and vegetable cuts; meat and fish identification, portioning and fabrication; dough mixing, kneading, proofing and shaping; cooking methods; mise en place; plating and pass checks. Each workstation must use appropriate stepwise interactions, tools, visual feedback and quality criteria—not merely ask learners to select a text answer.
+- Service and guest interaction: reservations, seating, order taking, guest communication, service sequence, complaints, payment and feedback.
+- Safety and incident response: hygiene, cross-contamination prevention, temperature control, allergens, equipment hazards, emergencies and inspection routines.
+
+Mechanics should be selected to fit the professional task: drag-and-drop placement, grid-based planning, object manipulation, sequencing, timed workflow, branching dialogue, resource allocation, order/ticket boards, stock tables, calculators, visual inspection/hotspots, process simulators and role-based decisions. Provide keyboard/touch alternatives and meaningful feedback. Do not invent professional rules or numeric standards: source-derived rules must be traceable to Culinary Essentials or another explicitly approved source; scenario-only values must be labelled as simulation assumptions.
+
+The seven cases are a single connected campaign, not independent lessons. Decisions and operational data persist across the campaign. The restaurant profile, floor plan, equipment, staffing, suppliers, inventory, recipes, menu, guest satisfaction, finances, safety record and reputation become shared state used by later cases. The player sees feedback and performance indicators, but correct answers are not revealed before submission.
+
+## Learning architecture and source hierarchy
+
+| Layer | Primary source | Purpose | Typical learner output |
+|---|---|---|---|
+| Professional foundation | Culinary Essentials | Build culinary/foodservice knowledge and procedural understanding | Knowledge notes, completed diagrams/tables, demonstrated foundational skills |
+| Language practice | EXCELLENT! (Catering and Cooking) | Practise English needed in hospitality and foodservice | Vocabulary mastery, listening/reading comprehension, grammar in context, spoken/written communication |
+| Applied simulation | Golden Service Quest | Transfer professional and language skills into realistic restaurant work | Operating decisions, completed workflows, business artefacts, service outcomes and performance data |
+
+**Non-negotiable sequencing:** Culinary Essentials → EXCELLENT! → practical simulator. The exact units/chapters and EXCELLENT! modules are mapped case by case from the supplied source files. Do not assume that similarly named topics are equivalent, and do not assign an EXCELLENT! unit merely because it appears convenient. Every source asset, exercise, audio track and video must be verified before it is linked.
+
+**Simulation quality standard:** a practical module is complete only when the learner performs a meaningful task in an interactive environment, receives task-specific feedback, and produces data or an artefact that affects the restaurant. A quiz about a task is not a substitute for simulating the task.
 
 ## Cast
 
