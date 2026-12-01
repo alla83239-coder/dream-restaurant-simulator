@@ -1,11 +1,10 @@
-name: Publish Dream Restaurant Simulator preview
+name: Publish Golden Service Quest preview
 
 on:
   push:
     branches: [main]
     paths:
-      - "simulator/v6/**"
-      - "simulator/assets/**"
+      - "simulator/**"
       - ".github/workflows/v6-pages.yml"
   workflow_dispatch:
 
@@ -23,21 +22,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Assemble browser preview
+      - name: Assemble complete simulator preview
         shell: bash
         run: |
           set -euo pipefail
+          rm -rf dist
           mkdir -p dist
-          cp -R simulator/v6/. dist/
-          cp -R simulator/assets dist/assets
-          sed -i 's#../assets/#assets/#g' dist/style.css
-          sed -i 's#../assets/#assets/#g' dist/story-layer.css
+          # Publish the full legacy Golden Service Quest application at the site root.
+          # Keep v6 as a separate subdirectory; do not overwrite either build.
+          cp -R simulator/. dist/
           touch dist/.nojekyll
           test -s dist/index.html
-          test -s dist/story-layer.css
-          test -s dist/assets/images/sheet-01.png
+          test -s dist/js/dream-practical-case1.js
+          test -s dist/css/practical-case1.css
+          test -s dist/v6/index.html
+          test -s dist/v6/app.js
           test -s dist/assets/images/sheet-00.png
+          test -s dist/assets/images/sheet-01.png
           test -s dist/assets/images/asset-00.jpg
+          test -s dist/assets/audio/module-1-track-02.mp3
+          echo "Published root: legacy Golden Service Quest"
+          echo "Published /v6/: separate v6 learning environment"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
