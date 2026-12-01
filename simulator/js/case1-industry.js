@@ -58,6 +58,7 @@ window.render=function(){
 window.handleAction=function(button){
  if(button&&button.dataset){
   var act=button.dataset.action,m=model();
+  if(act==="gsq-case-workspace"){S.view=19;save();window.render();return true;}
   if(act==="industry-budget-approve"){
    app.querySelectorAll("[data-industry-budget]").forEach(function(el){m.budget.allocations[el.dataset.industryBudget]=el.value===""?"":Number(el.value);});
    var total=CATS.reduce(function(n,x){return n+Math.max(0,Number(m.budget.allocations[x[0]])||0);},0);
