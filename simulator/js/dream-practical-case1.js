@@ -59,7 +59,7 @@
     var el = event.target;
     if (!el || !el.dataset) return;
     var q = practicalState();
-    if (el.dataset.dreamMarketing) { q.marketing[el.dataset.dreamMarketing] = el.value; save(); }
+    if (el.dataset.dreamMarketing) { q.marketing[el.dataset.dreamMarketing] = el.value; q.marketingComplete = false; save(); }
     if (el.dataset.dreamPlan) { q.plan[el.dataset.dreamPlan] = el.value; q.businessPlanComplete = false; save(); }
   });
   window.render = function () {
