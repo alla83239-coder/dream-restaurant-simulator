@@ -125,13 +125,24 @@ function frame(content){
  return '<div class="gsq-desktop"><header class="gsq-desktop-bar"><div class="gsq-desktop-brand"><span class="gsq-desktop-mark">✦</span><span>GOLDEN SERVICE QUEST<small>RESTAURANT OPERATING SYSTEM</small></span></div><div class="gsq-desktop-context"><span>CASE '+String(id).padStart(2,"0")+' / 07</span><b>'+esc(LABELS[id])+'</b></div><div class="gsq-desktop-user"><span>'+esc(S.name||"Player")+'</span><b>'+esc(cash)+'</b><button data-action="gsq-desktop-home" title="Mission workspace">⌂</button></div></header><div class="gsq-desktop-body"><aside class="gsq-desktop-dock"><div class="gsq-dock-caption">WORKSPACE</div>'+icons+'<div class="gsq-dock-spacer"></div><button class="gsq-app-icon utility" data-action="gsq-desktop-home"><span>⌂</span><b>Mission</b></button></aside><main class="gsq-desktop-window"><div class="gsq-window-chrome"><span class="gsq-window-dots"><i></i><i></i><i></i></span><span>'+esc(LABELS[id])+' · '+active+' applications available</span><span class="gsq-window-status">● SAVED VIA LMS</span></div><div class="gsq-window-content">'+content+'</div></main></div><footer class="gsq-desktop-taskbar"><span>● RESTAURANT SYSTEM ONLINE</span><span>'+new Date().toLocaleDateString("en-GB")+'</span></footer></div>';
 }
 window.render=function(){
- if(current()===1 && [2,3,4,19,21,22,26,27,28].indexOf(Number(S.view))<0){
-  S.view=19;
-  save();
+ var caseId=current(),view=Number(S.view);
+ if(caseId===1 && [2,3,4,19,21,22,26,27,28].indexOf(view)<0){
+  S.view=19;save();view=19;
  }
- baseRender();
- if(current()===1 && Number(S.view)===22){
-  app.innerHTML=renderCase1Report();
+ /* Case 01 report is a terminal screen for this mission. Do not pass it
+    through legacy render wrappers: case-routing can otherwise redirect it
+    back into a practical task before the report is painted. */
+ if(caseId===1 && view===22){
+  if(!case1Ready()){
+   S.academy.caseRouteComplete=S.academy.caseRouteComplete||{};
+   S.academy.caseRouteComplete[1]=false;
+   S.view=19;save();
+   baseRender();
+  }else{
+   app.innerHTML=renderCase1Report();
+  }
+ }else{
+  baseRender();
  }
  if(current() && S.view!==18 && S.view!==24){
   var legacyDashboard=app.querySelector(".dashboard");
@@ -162,7 +173,15 @@ window.handleAction=function(button){
   if(button.dataset.action==="case-review" && Number(button.dataset.id)===1){
    return openCase1Report();
   }
-  if(button.dataset.action==="case1-report-back"){S.view=26;save();window.render();window.scrollTo(0,0);return true;}
+  if(button.dataset.action==="case1-report-back"){S.academy.activeCase=1;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[1]=5;S.view=26;save();window.render();window.scrollTo(0,0);return true;}
+  if(button.dataset.action==="case-complete" && Number(button.dataset.id)===1){
+   if(!case1Ready()){toast("Complete all six Case 01 objectives before closing this mission.","error");S.view=19;save();window.render();return true;}
+   S.academy.caseRouteComplete=S.academy.caseRouteComplete||{};S.academy.caseRouteComplete[1]=true;
+   S.academy.caseDone=Array.isArray(S.academy.caseDone)?S.academy.caseDone:[];
+   if(S.academy.caseDone.indexOf(1)<0)S.academy.caseDone.push(1);
+   S.academy.activeCase=2;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[2]=0;
+   S.view=19;save();window.render();window.scrollTo(0,0);return true;
+  }
  }
  return baseHandle(button);
 };
