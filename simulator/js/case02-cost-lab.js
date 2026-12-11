@@ -54,7 +54,7 @@
   }
   function check(){
     var tests=[
-      ['unitCost',near(num('unitCost'),0.0275,0.0006),'Unit cost: $22 ÷ 800 oz = $0.0275 per ounce.'],
+      ['unitCost',(near(num('unitCost'),0.0275,0.0006)||near(num('unitCost'),0.03,0.0006)),'Unit cost: $22 ÷ 800 oz = $0.0275 per ounce, rounded up to $0.03 as in the chapter.'],
       ['rawYieldWeight',near(num('rawYieldWeight'),8,0.01),'Yield weight: 11 oz − 3 oz = 8 oz.'],
       ['rawYieldPercent',near(num('rawYieldPercent'),72.727,0.6),'Yield percentage: 8 ÷ 11 × 100 = 72.7% (about 73%).'],
       ['asServedWeight',near(num('asServedWeight'),17.25,0.01),'Total weight as served: 46 × 6 oz = 276 oz; 276 ÷ 16 = 17.25 lb.'],
