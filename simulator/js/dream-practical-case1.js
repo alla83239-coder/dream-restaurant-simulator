@@ -20,11 +20,16 @@
     var q = S.academy.dreamPractical;
     q.marketing = q.marketing || {};
     q.plan = q.plan || {};
+    /* Clear the generic lead paragraph if an older build accidentally stored it as every section's answer. */
+    var boilerplate = "Bring every decision together. Your concept, market, location, team, design and marketing campaign must form one coherent business proposal.";
+    Object.keys(q.plan).forEach(function (key) {
+      if (typeof q.plan[key] === "string" && q.plan[key].trim() === boilerplate) q.plan[key] = "";
+    });
     return q;
   }
   function wordCount(value) {
     var text = String(value || "").trim();
-    return text ? text.split(/\\s+/).length : 0;
+    return text ? text.split(/\s+/).length : 0;
   }
   function shell(content) {
     var cash = (Number(S.funds) || 0) - (Number(S.spent) || 0);
@@ -46,14 +51,31 @@
     }).join("");
     var total = PLAN_SECTIONS.reduce(function (n, x) { return n + wordCount(p[x[0]]); }, 0);
     var completed = PLAN_SECTIONS.filter(function (x) { return wordCount(p[x[0]]) >= 20; }).length;
-    return shell('<main class="dream-shell"><div class="dream-main"><button class="back-link" data-action="gsq-case-workspace">← CASE 01 WORKSPACE</button><span class="eyebrow">CASE 01 · FINAL PRODUCT</span><h1>The Business Plan</h1><p class="lede">Bring every decision together. Your concept, market, location, team, design and marketing campaign must form one coherent business proposal.</p><div class="dream-plan-summary"><div><span class="eyebrow">DOCUMENT PROGRESS</span><b>' + completed + ' / ' + PLAN_SECTIONS.length + ' sections</b></div><div><span class="eyebrow">TOTAL LENGTH</span><b>' + total + ' words</b></div><button class="btn ghost" data-action="dream-export-plan">Export draft ↓</button></div><div class="dream-plan-grid">' + sections + '</div><div class="dream-bottom"><div><b>Submission standard</b><small>Complete all 14 sections with at least 20 words each. Review accuracy and consistency before submission.</small></div><button class="btn primary" data-action="dream-submit-plan" ' + (completed === PLAN_SECTIONS.length ? "" : "disabled") + '>Submit Business Plan →</button></div>' + (q.businessPlanComplete ? '<div class="dream-feedback good">Business plan submitted and saved. The final product is linked to the decisions recorded in Case 01.</div>' : "") + '<div class="dream-bottom"><div><b>Case 01 route</b><small>Marketing campaign · Business plan · Case review</small></div><button class="btn primary" data-action="gsq-case-next" ' + (q.businessPlanComplete ? "" : "disabled") + '>Complete Case 01 →</button></div></div></main>');
+    return shell('<main class="dream-shell"><div class="dream-main"><button class="back-link" data-action="gsq-case-workspace">← CASE 01 WORKSPACE</button><span class="eyebrow">CASE 01 · FINAL PRODUCT</span><h1>The Business Plan</h1><p class="lede">Bring every decision together. Your concept, market, location, team, design and marketing campaign must form one coherent business proposal.</p><div class="dream-plan-summary"><div><span class="eyebrow">DOCUMENT PROGRESS</span><b>' + completed + ' / ' + PLAN_SECTIONS.length + ' sections</b></div><div><span class="eyebrow">TOTAL LENGTH</span><b>' + total + ' words</b></div><button class="btn ghost" data-action="dream-export-plan">Export draft ↓</button></div><div class="dream-plan-grid">' + sections + '</div><div class="dream-bottom"><div><b>Submission standard</b><small>Complete all 8 sections with at least 20 words each. Review accuracy and consistency before submission.</small></div><button class="btn primary" data-action="dream-submit-plan" ' + (completed === PLAN_SECTIONS.length ? "" : "disabled") + '>Submit Business Plan →</button></div>' + (q.businessPlanComplete ? '<div class="dream-feedback good">Business plan submitted and saved. The final product is linked to the decisions recorded in Case 01.</div>' : "") + '<div class="dream-bottom"><div><b>Case 01 route</b><small>Marketing campaign · Business plan · Case review</small></div><button class="btn primary" data-action="gsq-case-next" ' + (q.businessPlanComplete ? "" : "disabled") + '>Complete Case 01 →</button></div></div></main>');
+  }
+  function updatePlanProgress() {
+    var q = practicalState(), p = q.plan;
+    var total = PLAN_SECTIONS.reduce(function (n, x) { return n + wordCount(p[x[0]]); }, 0);
+    var completed = PLAN_SECTIONS.filter(function (x) { return wordCount(p[x[0]]) >= 20; }).length;
+    var summary = app.querySelector(".dream-plan-summary");
+    if (summary) {
+      var metrics = summary.querySelectorAll("div b");
+      if (metrics[0]) metrics[0].textContent = completed + " / " + PLAN_SECTIONS.length + " sections";
+      if (metrics[1]) metrics[1].textContent = total + " words";
+    }
+    app.querySelectorAll("[data-dream-plan]").forEach(function (field) {
+      var count = field.parentElement.querySelector("em");
+      if (count) count.textContent = wordCount(field.value) + " words";
+    });
+    var submit = app.querySelector('[data-action="dream-submit-plan"]');
+    if (submit) submit.disabled = completed !== PLAN_SECTIONS.length;
   }
   app.addEventListener("input", function (event) {
     var el = event.target;
     if (!el || !el.dataset) return;
     var q = practicalState();
     if (el.dataset.dreamMarketing) { q.marketing[el.dataset.dreamMarketing] = el.value; q.marketingComplete = false; save(); }
-    if (el.dataset.dreamPlan) { q.plan[el.dataset.dreamPlan] = el.value; q.businessPlanComplete = false; save(); }
+    if (el.dataset.dreamPlan) { q.plan[el.dataset.dreamPlan] = el.value; q.businessPlanComplete = false; save(); updatePlanProgress(); }
   });
   window.render = function () {
     if (Number(S.view) === 25) { app.innerHTML = marketingScreen(); return; }
