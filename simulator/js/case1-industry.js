@@ -25,7 +25,7 @@ function model(){
  S.academy.grantPitch.answers=p;
  return {budget:S.academy.industryBudget,pitch:S.academy.grantPitch};
 }
-function cash(){return Math.max(0,Number(S.funds)||120000);}
+function cash(){var value=Number(S.funds);return Number.isFinite(value)?Math.max(0,value):120000;}
 function moneyFmt(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(n||0);}
 function progressStrip(step){var labels=["Concept","Premises","Design","Budget","Grant pitch","Business plan"];var items=labels.map(function(label,index){var state=index<step?"done":index===step?"active":"";return "<li class=\""+state+"\">"+(index+1)+" - "+label+"</li>";}).join("");var percent=Math.round((step+1)/6*100);return "<div class=\"industry-progress\"><div><b>CASE 01 - THE FOODSERVICE INDUSTRY</b><span>STATION "+(step+1)+" OF 6</span></div><div class=\"industry-progress-track\"><i style=\"width:"+percent+"%\"></i></div><ol>"+items+"</ol></div>";}
 function budgetScreen(){
