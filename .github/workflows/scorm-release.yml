@@ -36,6 +36,28 @@ jobs:
           zip -qr ../../Dream_Restaurant_Simulator_SCORM12.zip .
           cd ../..
           unzip -t Dream_Restaurant_Simulator_SCORM12.zip
+      - name: Assemble root Golden Service Quest SCORM package
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f simulator/imsmanifest.xml
+          rm -rf dist/golden-service-quest
+          mkdir -p dist/golden-service-quest
+          cp -R simulator/. dist/golden-service-quest/
+          test -s dist/golden-service-quest/index.html
+          test -s dist/golden-service-quest/imsmanifest.xml
+          test -s dist/golden-service-quest/js/case1-industry.js
+          test -s dist/golden-service-quest/js/dream-practical-case1.js
+          cd dist/golden-service-quest
+          zip -qr ../../Golden_Service_Quest_Restaurant_SCORM12.zip .
+          cd ../..
+          unzip -t Golden_Service_Quest_Restaurant_SCORM12.zip
+      - name: Upload root restaurant simulator SCORM package
+        uses: actions/upload-artifact@v4
+        with:
+          name: Golden_Service_Quest_Restaurant_SCORM12
+          path: Golden_Service_Quest_Restaurant_SCORM12.zip
+          if-no-files-found: error
       - name: Upload SCORM package artifact
         uses: actions/upload-artifact@v4
         with:
@@ -48,4 +70,4 @@ jobs:
         with:
           name: "Dream Restaurant Simulator · SCORM 1.2"
           generate_release_notes: true
-          files: "Dream_Restaurant_Simulator_SCORM12.zip"
+          files: "Dream_Restaurant_Simulator_SCORM12.zip\n          Golden_Service_Quest_Restaurant_SCORM12.zip"
