@@ -66,3 +66,27 @@ The v6 source manifest references assets shared from `simulator/assets/`, while 
 - Full source-to-screen and media audit: pending.
 
 A green GitHub Actions run is therefore a static/build pass, not a declaration that the complete learner experience has passed end-to-end QA.
+
+
+## Follow-up audit — sequential case closure and recruitment leak
+
+A learner reported that, after submitting the Case 1 business plan, the next flow exposed recruitment and selecting a candidate returned the learner to the Case 1 results. The cause was a split between the new route controller and the older Academy chapter checklist: the new Case 1 route correctly ended at the business plan, but the older Case 1 closure checklist still required opening menu, supplier order and all staff positions. That legacy checklist contradicted the revised Case 1 scope and could route the learner into later operations.
+
+**Corrections committed:**
+- Replaced all seven Academy closure checklists so they match the ordered route requirements rather than the obsolete legacy Case 1 requirements.
+- Removed hiring from Case 1 closure requirements. Case 1 now closes after concept, premises, design/floor plan, start-up budget, grant presentation and business plan (plus its English checkpoint).
+- Added an explicit recruitment task to the beginning of Case 4 — Restaurant Opening. Recruitment is now a named, ordered task before reservations and live service.
+- Added a Case 4 completion gate requiring all restaurant positions to be filled.
+- Added a non-destructive route migration that shifts saved Case 4 task indexes to account for the new recruitment station without resetting completed progress.
+- Blocked hiring controls while Case 1 is active.
+
+### Ordered practical route after correction
+1. Case 1 — The Foodservice Industry: concept → premises → design → start-up budget → development grant presentation → business plan.
+2. Case 2 — The Supply Chain: place supplier order → inspect delivery → accept/reject discrepancies → store stock.
+3. Case 3 — Menu & Recipe Development: menu and costing → recipe test/adaptation.
+4. Case 4 — Restaurant Opening: recruit team → reservations/guest seating → order taking → kitchen pass → complaint recovery.
+5. Case 5 — Emergency Situations: safety and incident response.
+6. Case 6 — Catering & Delivery: event brief → catering order and preparation.
+7. Case 7 — The Restaurant Critic: final critic assessment.
+
+Static validation and SCORM build for the latest route changes are running. Browser end-to-end and Moodle verification remain pending; do not mark the reported candidate-selection sequence as browser-tested until it is exercised in the deployed preview.
