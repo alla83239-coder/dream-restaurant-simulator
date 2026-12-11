@@ -66,21 +66,16 @@
       ['productionNeeds',near(num('productionNeeds'),35,0.001),'Production needs are 35 units.'],
       ['stockOnHand',near(num('stockOnHand'),12,0.001),'Stock on hand is 12 units.'],
       ['orderAmount',near(num('orderAmount'),43,0.001),'Order amount: 20 + 35 − 12 = 43 units.'],
-      ['roastApWeight',near(num('roastApWeight'),22.5,0.02),'Roast beef: 27 × 9 oz = 243 oz AS; ÷ 0.75 = 324 oz before cooking loss; ÷ 0.90 = 360 oz AP = 22.5 lb.'],
-      ['roastDailyCost',near(num('roastDailyCost'),101.25,0.02),'Daily roast-beef cost: 22.5 lb × $4.50 = $101.25.'],
-      ['roastMonthlyCost',near(num('roastMonthlyCost'),2430,0.1),'Monthly roast-beef cost: $101.25 × 24 service nights = $2,430.'],
-      ['eggUnitCost',near(num('eggUnitCost'),25.5/360,0.001),'Egg unit cost: 30 dozen = 360 eggs; $25.50 ÷ 360 = $0.0708 per egg.'],
-      ['piePortionCost',near(num('piePortionCost'),4.67/8,0.001),'Pecan pie cost per portion: $4.67 ÷ 8 = $0.58375.'],
     ];
     var failed=tests.filter(function(x){return !x[1]}),box=document.getElementById('case02-cost-feedback');
     if(!failed.length){
       state().completed=true;state().checkedAt=new Date().toISOString();save();
-      if(box)box.innerHTML='<div class="notice good"><strong>All 18 calculations are correct.</strong> The lab is complete and saved in this restaurant run.</div>';
+      if(box)box.innerHTML='<div class="notice good"><strong>All 13 calculations are correct.</strong> The lab is complete and saved in this restaurant run.</div>';
       toast('Cost & Purchasing Control Lab passed.','good');
     }else{
       state().completed=false;save();
-      if(box)box.innerHTML='<div class="notice danger"><strong>The lab is not complete yet.</strong><ul>'+failed.map(function(x){return '<li>'+x[2]+'</li>'}).join('')+'</ul>Review the calculations and checklist, then try again.</div>';
-      toast('Review the calculations and specification checklist.','error');
+      if(box)box.innerHTML='<div class="notice danger"><strong>The lab is not complete yet.</strong><ul>'+failed.map(function(x){return '<li>'+x[2]+'</li>'}).join('')+'</ul>Review the calculations, then try again.</div>';
+      toast('Review the calculations.','error');
     }
     updateStatus();
     syncNavigation();
