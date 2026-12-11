@@ -15,3 +15,22 @@
 .case02-review-type{font-size:.68rem;letter-spacing:.12em;opacity:.65}
 .case02-review-task>p{margin:0;line-height:1.7;white-space:normal}
 @media(max-width:720px){.case02-review-task-head{align-items:flex-start;flex-wrap:wrap}.case02-review-task-head .btn{margin-left:52px}}
+
+.case02-review-interactive{display:grid;gap:14px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line,#777)}
+.case02-review-section-head h3{margin:5px 0;color:var(--text,#eee)}
+.case02-review-section-head p{opacity:.78}
+.case02-review-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.case02-review-field{display:block;min-width:0}
+.case02-review-field>span{display:block;font-size:12px;font-weight:650;margin-bottom:6px}
+.case02-review-field>div{display:flex;align-items:center;gap:7px}
+.case02-review-field input{width:100%;min-width:0;padding:10px;border:1px solid var(--line,#777);border-radius:8px;background:var(--surface,#fff);color:var(--text,#222)}
+.case02-review-field small{font-size:11px;opacity:.7;white-space:nowrap}
+.case02-review-feedback{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:rgba(190,150,75,.09);font-size:13px;line-height:1.55}
+.case02-review-feedback.good{background:rgba(70,140,100,.13);border:1px solid rgba(70,140,100,.45)}
+.case02-yield-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.case02-yield-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border:1px solid var(--line,#777);border-radius:10px}
+.case02-yield-row>b{grid-column:1/-1}
+.case02-yield-row .case02-review-field>span{font-size:11px}
+.case02-procedure-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.case02-procedure-checks label{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid var(--line,#777);border-radius:9px;font-size:13px}
+@media(max-width:720px){.case02-review-fields,.case02-yield-grid,.case02-procedure-checks{grid-template-columns:1fr}.case02-yield-row{grid-template-columns:1fr 1fr}}
