@@ -113,7 +113,7 @@ window.handleAction=function(button){
    if(!m.pitch.submitted)toast("Complete each part of the grant presentation before submitting.","error");
    save();window.render();return true;
   }
-  if(Number(S.academy&&S.academy.activeCase)===1&&["manager","goto","phone","manager-tab","open-modal","case-open"].includes(act)){
+  if(Number(S.academy&&S.academy.activeCase)===1&&["manager","goto","phone","manager-tab","open-modal","case-open","open-hiring","hire","staff-role","staff-dept"].includes(act)){
    toast("This mission is limited to the Foodservice Industry project. Other restaurant operations unlock in later missions.","error");return true;
   }
  }
