@@ -70,4 +70,6 @@ jobs:
         with:
           name: "Dream Restaurant Simulator · SCORM 1.2"
           generate_release_notes: true
-          files: "Dream_Restaurant_Simulator_SCORM12.zip\n          Golden_Service_Quest_Restaurant_SCORM12.zip"
+          files: |
+            Dream_Restaurant_Simulator_SCORM12.zip
+            Golden_Service_Quest_Restaurant_SCORM12.zip
