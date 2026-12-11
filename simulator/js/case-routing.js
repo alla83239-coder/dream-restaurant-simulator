@@ -39,7 +39,7 @@
     ] },
     6: { title: "Catering & Delivery", subtitle: "Noah · Events & Delivery", story: "Noah plans the event brief, guest requirements, menu and quantities, then accepts and coordinates the catering order for safe, timely delivery.", tasks: [
       { view: 13, label: "Plan the event and resolve the catering brief", short: "Event brief" },
-      { workspace: "catering", label: "Accept and coordinate the catering order", short: "Catering order" }
+      { view: 15, label: "Accept and coordinate the catering order", short: "Catering order" }
     ] },
     7: { title: "The Restaurant Critic", subtitle: "Mara · Final Mission", story: "The critic arrives incognito. All decisions from the previous cases shape the final service and restaurant review.", tasks: [
       { view: 20, label: "Complete the final critic mission", short: "Final service" }
