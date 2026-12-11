@@ -81,16 +81,23 @@ window.render=function(){
  }
  return baseRender.apply(this,arguments);
 };
+function markRouteTask(index){
+ S.academy=S.academy||{};S.academy.caseTaskDone=S.academy.caseTaskDone||{};
+ var done=S.academy.caseTaskDone[1]=S.academy.caseTaskDone[1]||[],key=String(index);
+ if(!done.includes(key)){done.push(key);if(typeof award==="function")award(5);}
+}
 window.handleAction=function(button){
  if(button&&button.dataset){
   var act=button.dataset.action,m=model();
   if(act==="gsq-case-workspace"){S.view=19;save();window.render();return true;}
   if(act==="gsq-case-next" && Number(S.view)===27){
    if(!m.budget.approved){toast("Approve the start-up budget before continuing.","error");return true;}
+   markRouteTask(3);
    S.view=28;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[1]=4;save();window.render();return true;
   }
   if(act==="gsq-case-next" && Number(S.view)===28){
    if(!m.pitch.submitted){toast("Submit the complete grant presentation before continuing.","error");return true;}
+   markRouteTask(4);
    S.view=26;S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};S.academy.caseRouteIndex[1]=5;save();window.render();return true;
   }
   if(act==="industry-budget-approve"){
