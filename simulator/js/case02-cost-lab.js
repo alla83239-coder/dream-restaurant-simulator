@@ -26,11 +26,21 @@
       '<div class="notice">Chapter 14 distinguishes AP price, unit cost, EP, AS portion, yield percentage, shrinkage, Q factor and cost per portion. Round money to two decimal places and percentages to the nearest whole number where appropriate.</div>'+
       '<div class="card-actions"><button class="btn primary" data-action="case02-cost-check">Check calculations</button><button class="btn ghost" data-action="case02-cost-reset">Reset answers</button><span class="source-note">'+(done?'Passed · saved in this restaurant run':'You can revise your answers and check again.')+'</span></div><div id="case02-cost-feedback" aria-live="polite"></div></section>';
   }
+  function syncNavigation(){
+    if(!S||S.view!==7)return;
+    var next=document.querySelector('#stage .navigation [data-action="next"]');
+    if(!next||!S.supplier||!S.supplier.placed)return;
+    next.disabled=!state().completed;
+    var nav=next.closest('.navigation'),note=nav&&nav.nextElementSibling;
+    if(state().completed){if(note&&note.classList.contains('source-note')&&/Cost & Purchasing Control Lab/.test(note.textContent))note.remove();}
+    else if(!note||!note.classList.contains('source-note')){var p=document.createElement('p');p.className='source-note';p.style.cssText='text-align:right;margin:8px 0 0';p.textContent='Complete the Chapter 14 Cost & Purchasing Control Lab before continuing.';nav.insertAdjacentElement('afterend',p);}
+  }
   function inject(){
     if(!S||S.view!==7)return;
     var stage=document.querySelector('#stage'),nav=stage&&stage.querySelector('.navigation');
     if(!stage||!nav||stage.querySelector('#case02-cost-lab'))return;
     nav.insertAdjacentHTML('beforebegin',panel());
+    syncNavigation();
   }
   var oldRenderProcurement=window.renderProcurement;
   if(typeof oldRenderProcurement==='function')window.renderProcurement=function(){oldRenderProcurement.apply(this,arguments);inject()};
@@ -70,15 +80,16 @@
       toast('Review the calculations and specification checklist.','error');
     }
     updateStatus();
+    syncNavigation();
   }
   function reset(){state().answers={};state().specFlags={};state().completed=false;state().checkedAt=null;save();render()}
   document.addEventListener('input',function(e){
     var el=e.target;
-    if(el&&el.dataset&&el.dataset.case02Cost){state().answers[el.dataset.case02Cost]=el.value;state().completed=false;updateStatus();save()}
+    if(el&&el.dataset&&el.dataset.case02Cost){state().answers[el.dataset.case02Cost]=el.value;state().completed=false;updateStatus();syncNavigation();save()}
   });
   document.addEventListener('change',function(e){
     var el=e.target;
-    if(el&&el.dataset&&el.dataset.case02Spec){state().specFlags[el.dataset.case02Spec]=!!el.checked;state().completed=false;updateStatus();save()}
+    if(el&&el.dataset&&el.dataset.case02Spec){state().specFlags[el.dataset.case02Spec]=!!el.checked;state().completed=false;updateStatus();syncNavigation();save()}
   });
   var previousHandle=window.handleAction;
   if(typeof previousHandle==='function')window.handleAction=function(b){
