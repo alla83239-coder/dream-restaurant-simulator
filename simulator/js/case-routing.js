@@ -328,13 +328,18 @@
       var meta = window.GSQ_LANGUAGE_META && window.GSQ_LANGUAGE_META[id] || {};
       var glossary = Array.isArray(meta.glossary) ? meta.glossary : [];
       body = glossary.length ? '<div class="case-tools-list">' + glossary.map(function (item) {
-        var term = typeof item === "string" ? item : item.term || item.word || "";
-        var meaning = typeof item === "string" ? "" : item.definition || item.meaning || "";
+        var term = Array.isArray(item) ? item[0] : typeof item === "string" ? item : item.term || item.word || "";
+        var meaning = Array.isArray(item) ? item[1] : typeof item === "string" ? "" : item.definition || item.meaning || "";
         return '<article><b>' + esc(term) + '</b><p>' + esc(meaning) + '</p></article>';
       }).join("") + '</div>' : '<p>The vocabulary list for this case will appear here when its Language Lab glossary is loaded.</p>';
     } else if (panelId === "grammar") {
       var grammar = (window.GSQ_LANGUAGE_META && window.GSQ_LANGUAGE_META[id] || {}).grammar || {};
-      body = grammar.title ? '<h3>' + esc(grammar.title) + '</h3><p>' + esc(grammar.content || grammar.description || grammar.text || "Use this reference while completing the case Language Lab.") + '</p>' : '<p>The grammar reference for this case will appear here when its Language Lab reference is loaded.</p>';
+      body = grammar.title ? '<h3>' + esc(grammar.title) + '</h3>' +
+        (grammar.rule ? '<article><b>Use</b><p>' + esc(grammar.rule) + '</p></article>' : '') +
+        (grammar.form ? '<article><b>Form</b><p>' + esc(grammar.form) + '</p></article>' : '') +
+        (grammar.example ? '<article><b>Example</b><p>' + esc(grammar.example) + '</p></article>' : '') +
+        (grammar.error ? '<article><b>Common error</b><p>' + esc(grammar.error) + '</p></article>' : '') :
+        '<p>The grammar reference for this case will appear here when its Language Lab reference is loaded.</p>';
     } else {
       body = '<p>Professional Library · Case ' + String(id).padStart(2, "0") + '</p><p>Use the Language Lab reading, case source chapters and practical reference materials for this mission.</p><div class="case-tools-list"><article><b>Current mission</b><p>' + esc((CASE_INFO[id] || {}).title || "Restaurant Case Academy") + '</p></article><article><b>Study checkpoint</b><p>' + ((S.academy.languagePassed || {})[id] ? "Completed" : "Pending") + '</p></article></div>';
     }
