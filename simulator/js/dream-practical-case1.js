@@ -20,11 +20,7 @@
     var q = S.academy.dreamPractical;
     q.marketing = q.marketing || {};
     q.plan = q.plan || {};
-    /* Clear the generic lead paragraph if an older build accidentally stored it as every section's answer. */
-    var boilerplate = "Bring every decision together. Your concept, market, location, team, design and marketing campaign must form one coherent business proposal.";
-    Object.keys(q.plan).forEach(function (key) {
-      if (typeof q.plan[key] === "string" && q.plan[key].trim() === boilerplate) q.plan[key] = "";
-    });
+    /* Never rewrite learner-entered text here. The same wording as a placeholder is still a valid test input. */
     return q;
   }
   function wordCount(value) {
