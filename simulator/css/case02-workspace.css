@@ -34,3 +34,6 @@
 .case02-procedure-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
 .case02-procedure-checks label{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid var(--line,#777);border-radius:9px;font-size:13px}
 @media(max-width:720px){.case02-review-fields,.case02-yield-grid,.case02-procedure-checks{grid-template-columns:1fr}.case02-yield-row{grid-template-columns:1fr 1fr}}
+
+.case02-review-field textarea{display:block;width:100%;box-sizing:border-box;margin-top:7px;padding:11px;border:1px solid var(--line,#777);border-radius:9px;background:var(--surface,#fff);color:var(--text,#222);font:inherit;line-height:1.5;resize:vertical}
+.case02-review-task>.case02-review-field{margin:14px 0}
