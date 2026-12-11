@@ -23,8 +23,6 @@
       card('4. Cost a recipe and portion','Ingredient total is $6.86. Apply a 5% Q factor. The recipe yields 10 portions. Calculate Q factor, total recipe cost and cost per portion.',field('qFactor','Q factor','$','0.343')+field('recipeTotal','Total recipe cost','$','7.20')+field('portionCost','Cost per portion','$','0.72'),'14.1')+
       card('5. Calculate the periodic order','Use the Chapter 14 formula: parstock + production needs − stock on hand = order amount. Parstock is 20 units, production needs are 35 units and stock on hand is 12 units.',field('parstock','Parstock','units','20')+field('productionNeeds','Production needs','units','35')+field('stockOnHand','Stock on hand','units','12')+field('orderAmount','Order amount','units','43'),'14.2')+
       card('6. Reverse-calculate a roast-beef purchase','Chapter 14 Review: 27 portions × 9 oz AS; 25% cooking loss; trim loss is 10% of AP weight; AP price $4.50/lb. Calculate AP weight, daily cost and monthly cost for 24 service nights.',field('roastApWeight','AP weight','lb','22.5')+field('roastDailyCost','Daily food cost','$','101.25')+field('roastMonthlyCost','Monthly food cost','$','2430'),'Review')+
-      card('6. Reverse-calculate a roast-beef purchase','Chapter 14 Review: 27 portions × 9 oz AS; 25% cooking loss; trim loss is 10% of AP weight; AP price $4.50/lb. Calculate AP weight, daily cost and monthly cost for 24 service nights.',field('roastApWeight','AP weight','lb','22.5')+field('roastDailyCost','Daily food cost','$','101.25')+field('roastMonthlyCost','Monthly food cost','$','2430'),'Review')+
-      card('7. Financial literacy: eggs and pecan pie','A case of 30 dozen eggs costs $25.50. A pecan pie recipe costs $4.67 and yields 8 servings. Calculate unit cost per egg and cost per pie portion.',field('eggUnitCost','Cost per egg','$','0.0708')+field('piePortionCost','Cost per portion','$','0.58375'),'Review')+
       '<div class="notice">Chapter 14 distinguishes AP price, unit cost, EP, AS portion, yield percentage, shrinkage, Q factor and cost per portion. Round money to two decimal places and percentages to the nearest whole number where appropriate.</div>'+
       '<div class="card-actions"><button class="btn primary" data-action="case02-cost-check">Check calculations</button><button class="btn ghost" data-action="case02-cost-reset">Reset answers</button><span class="source-note">'+(done?'Passed · saved in this restaurant run':'You can revise your answers and check again.')+'</span></div><div id="case02-cost-feedback" aria-live="polite"></div></section>';
   }
@@ -40,7 +38,7 @@
   function inject(){
     if(!S||S.view!==7)return;
     var stage=document.querySelector('#stage'),nav=stage&&stage.querySelector('.navigation');
-    if(!stage||!nav||stage.querySelector('#case02-cost-lab'))return;
+    if(!stage||!nav||stage.querySelector('#case02-cost-lab')||stage.querySelector('.case02-workspace'))return;
     nav.insertAdjacentHTML('beforebegin',panel());
     syncNavigation();
   }
@@ -69,11 +67,6 @@
       ['productionNeeds',near(num('productionNeeds'),35,0.001),'Production needs are 35 units.'],
       ['stockOnHand',near(num('stockOnHand'),12,0.001),'Stock on hand is 12 units.'],
       ['orderAmount',near(num('orderAmount'),43,0.001),'Order amount: 20 + 35 − 12 = 43 units.'],
-      ['roastApWeight',near(num('roastApWeight'),22.5,0.02),'Roast beef: 27 × 9 oz = 243 oz AS; ÷ 0.75 = 324 oz before cooking loss; ÷ 0.90 = 360 oz AP = 22.5 lb.'],
-      ['roastDailyCost',near(num('roastDailyCost'),101.25,0.02),'Daily roast-beef cost: 22.5 lb × $4.50 = $101.25.'],
-      ['roastMonthlyCost',near(num('roastMonthlyCost'),2430,0.1),'Monthly roast-beef cost: $101.25 × 24 service nights = $2,430.'],
-      ['eggUnitCost',near(num('eggUnitCost'),25.5/360,0.001),'Egg unit cost: 30 dozen = 360 eggs; $25.50 ÷ 360 = $0.0708 per egg (about $0.07).'],
-      ['piePortionCost',near(num('piePortionCost'),4.67/8,0.001),'Pecan pie cost per portion: $4.67 ÷ 8 = $0.58375 (about $0.58).']
     ];
     var specKeys=['supplier','package','form','limits'],missingSpecs=specKeys.filter(function(k){return !state().specFlags[k]});
     var failed=tests.filter(function(x){return !x[1]}),box=document.getElementById('case02-cost-feedback');
