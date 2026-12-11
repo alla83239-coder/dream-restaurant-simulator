@@ -12,6 +12,9 @@ on:
   pull_request:
     paths:
       - "simulator/v6/**"
+      - "simulator/js/**"
+      - "simulator/css/**"
+      - "simulator/imsmanifest.xml"
       - ".github/workflows/v6-validate.yml"
 
 jobs:
