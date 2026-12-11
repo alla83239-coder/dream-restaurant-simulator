@@ -338,7 +338,7 @@
     } else {
       body = '<p>Professional Library · Case ' + String(id).padStart(2, "0") + '</p><p>Use the Language Lab reading, case source chapters and practical reference materials for this mission.</p><div class="case-tools-list"><article><b>Current mission</b><p>' + esc((CASE_INFO[id] || {}).title || "Restaurant Case Academy") + '</p></article><article><b>Study checkpoint</b><p>' + ((S.academy.languagePassed || {})[id] ? "Completed" : "Pending") + '</p></article></div>';
     }
-    return '<div class="modal-backdrop case-tools-backdrop"><section class="modal-card case-tools-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · LEARNING SUPPORT</span><h2>' + esc(title) + '</h2></div><button class="btn ghost small" data-action="close-modal" aria-label="Close">✕</button></div><div class="modal-content">' + body + '</div><div class="modal-actions"><button class="btn primary" data-action="close-modal">Close</button></div></section></div>';
+    return '<div class="modal-backdrop case-tools-backdrop"><section class="modal case-tools-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · LEARNING SUPPORT</span><h2>' + esc(title) + '</h2></div><button class="btn ghost small" data-action="close-modal" aria-label="Close">✕</button></div><div class="modal-content">' + body + '</div><div class="modal-actions"><button class="btn primary" data-action="close-modal">Close</button></div></section></div>';
   }
 
   function afterInteraction(action) {
