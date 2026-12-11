@@ -19,8 +19,9 @@
       { view: 28, label: "Present the concept for a development grant", short: "Grant pitch" },
       { view: 26, label: "Prepare the business plan", short: "Business plan" }
     ] },
-    2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Luca leads the supplier relationship through delivery: inspect goods, record discrepancies, reject unsafe items and store accepted stock using FIFO.", tasks: [
-      { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving" }
+    2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Luca manages purchasing specifications, order quantities, supplier selection, delivery inspection, discrepancy handling and stock storage.", tasks: [
+      { view: 7, label: "Plan purchasing and place the supplier order", short: "Purchasing" },
+      { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving & storage" }
     ] },
     3: { title: "Menu & Recipe Development", subtitle: "Elena · Head Chef", story: "Elena builds the menu, writes technical cards, calculates food cost, checks allergens and adapts recipes to guest requirements.", tasks: [
       { view: 6, label: "Build the menu and calculate food cost", short: "Menu design" },
@@ -36,9 +37,9 @@
     5: { title: "Emergency Situations", subtitle: "Sara · Safety & Compliance", story: "Sara leads the HACCP inspection and crisis response, protecting guests and documenting corrective actions.", tasks: [
       { view: 12, label: "Complete the safety and incident response", short: "Safety" }
     ] },
-    6: { title: "Catering & Delivery", subtitle: "Noah · Events & Delivery", story: "Noah plans an 80-guest event, adapts the menu, calculates portions and controls transport, timing and temperature.", tasks: [
-      { view: 13, label: "Complete the event planning challenge", short: "Event brief" },
-      { view: 15, label: "Accept and prepare the catering order", short: "Catering" }
+    6: { title: "Catering & Delivery", subtitle: "Noah · Events & Delivery", story: "Noah plans the event brief, guest requirements, menu and quantities, then accepts and coordinates the catering order for safe, timely delivery.", tasks: [
+      { view: 13, label: "Plan the event and resolve the catering brief", short: "Event brief" },
+      { workspace: "catering", label: "Accept and coordinate the catering order", short: "Catering order" }
     ] },
     7: { title: "The Restaurant Critic", subtitle: "Mara · Final Mission", story: "The critic arrives incognito. All decisions from the previous cases shape the final service and restaurant review.", tasks: [
       { view: 20, label: "Complete the final critic mission", short: "Final service" }
@@ -80,6 +81,7 @@
   function taskComplete(id, task) {
     if (!task) return false;
     if (task.workspace === "receiving") return !!(S.supplier && S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored");
+    if (task.workspace === "catering") return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 5 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 6 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 7 && task.view === 20) return !!(S.academy && S.academy.criticComplete);
@@ -123,10 +125,10 @@
     S.academy.caseRouteStarted[id] = true;
     S.academy.caseRouteIndex[id] = index;
     if (currentModal) { currentModal = null; overlays.innerHTML = ""; }
-    if (task.workspace === "receiving") {
+    if (task.workspace === "receiving" || task.workspace === "catering") {
       S.view = 19;
       save();
-      if (typeof opsOpenWorkspace === "function") opsOpenWorkspace("receiving");
+      if (typeof opsOpenWorkspace === "function") opsOpenWorkspace(task.workspace === "receiving" ? "receiving" : "orders");
       return;
     }
     S.view = task.view;
@@ -196,6 +198,7 @@
   function requirementFor(task) {
     if (!task) return "Complete the current case task before continuing.";
     if (task.workspace === "receiving") return "Inspect all delivery items and confirm storage.";
+    if (task.workspace === "catering") return "Create and accept a catering order before continuing.";
     if (task.view === 4) return "Complete the restaurant space design and place all four required zones.";
     if (task.view === 27) return "Allocate the full start-up budget across all required cost categories without exceeding available capital.";
     if (task.view === 28) return "Complete and submit the development grant presentation.";
@@ -386,7 +389,7 @@
       return true;
     }
     if (action === "case-complete" && !routeIsComplete(Number(arguments[1].dataset.id) || currentCase())) { toast("Complete this case’s ordered mission before closing it.", "error"); return true; }
-    if (action === "close-modal" && currentCase() === 2 && currentModal === "ops-receiving" && !taskComplete(2, routeFor(2)[0])) { toast("Complete the delivery inspection before leaving this case task.", "error"); return true; }
+    if (action === "close-modal" && currentCase() === 2 && currentModal === "ops-receiving" && !taskComplete(2, routeFor(2)[1])) { toast("Complete the delivery inspection before leaving this case task.", "error"); return true; }
     return false;
   }
 
@@ -471,7 +474,7 @@
       if (currentCase() === 2 && currentModal === "ops-receiving") {
         var host = overlays.querySelector(".ops-workspace-modal .modal-content");
         if (host && !host.querySelector(".case-route-modal-footer")) {
-          var ready = taskComplete(2, routeFor(2)[0]);
+          var ready = taskComplete(2, routeFor(2)[1]);
           host.insertAdjacentHTML("beforeend", '<div class="case-route-modal-footer"><div><b>CASE 02 · SUPPLY CHAIN</b><span>' + (ready ? "Delivery stored · task complete" : "Inspect the delivery and confirm storage to continue") + '</span></div><button class="btn primary" data-action="gsq-case-next" ' + (ready ? "" : "disabled") + '>Continue to Case 02 report →</button></div>');
         }
       }
