@@ -34,7 +34,7 @@ function case1Assessment(){
  var planWords=planKeys.reduce(function(n,k){var v=String(plan[k]||"").trim();return n+(v?v.split(/\\s+/).length:0);},0);
  var layout=(S.design&&S.design.layout)||{}, accuracy=[["rear","kitchen"],["service","bar"],["guest","lounge"],["front","coffee"]].filter(function(x){return layout[x[0]]===x[1];}).length;
  var score=0;
- if(S.name&&S.owner&&S.concept)score+=15;
+ if(S.name&&S.concept)score+=15;
  if(S.venue)score+=15;
  score+=15*(accuracy/4);
  if(budget.approved)score+=15;
@@ -45,7 +45,7 @@ function case1Assessment(){
 }
 function case1Ready(){
  var a=S.academy||{}, budget=a.industryBudget||{}, pitch=a.grantPitch||{}, practical=a.dreamPractical||{};
- return !!(S.name&&S.owner&&S.concept&&S.venue&&S.design&&S.design.style&&S.design.furniture&&typeof window.gsqFloorPlanComplete==="function"&&window.gsqFloorPlanComplete()&&budget.approved&&pitch.submitted&&practical.businessPlanComplete);
+ return !!(S.name&&S.concept&&S.venue&&S.design&&S.design.style&&S.design.furniture&&typeof window.gsqFloorPlanComplete==="function"&&window.gsqFloorPlanComplete()&&budget.approved&&pitch.submitted&&practical.businessPlanComplete);
 }
 function openCase1Report(){
  S.academy=S.academy||{};
@@ -83,7 +83,7 @@ function renderCase1Report(){
  var result=S.academy.case1GrantAward||awardCase1Grant();
  var a=S.academy||{},budget=a.industryBudget||{},pitch=a.grantPitch||{},practical=a.dreamPractical||{};
  var checks=[
-  ["Restaurant concept and founder",!!(S.name&&S.owner&&S.concept)],
+  ["Restaurant concept",!!(S.name&&S.concept)],
   ["Premises selected",!!S.venue],
   ["Interior design and floor plan",!!(S.design&&S.design.style&&S.design.furniture&&typeof window.gsqFloorPlanComplete==="function"&&window.gsqFloorPlanComplete())],
   ["Start-up budget approved",!!budget.approved],
