@@ -376,8 +376,19 @@
     if (action === "case-review") {
       var id = Number(arguments[1] && arguments[1].dataset.id) || currentCase() || 1;
       S.academy.activeCase = id;
-      if (!routeIsComplete(id)) { beginCase(id); return true; }
-      return false;
+      if (!CASE_INFO[id]) return true;
+      if (!caseChecksReady(id)) {
+        S.academy.caseRouteComplete[id] = false;
+        beginCase(id);
+        return true;
+      }
+      S.academy.caseRouteComplete[id] = true;
+      S.view = 22;
+      if (currentModal) { currentModal = null; overlays.innerHTML = ""; }
+      save();
+      window.render();
+      window.scrollTo(0, 0);
+      return true;
     }
     if (action === "case-launch") {
       var button = arguments[1], id = Number(button.dataset.case) || currentCase();
@@ -405,7 +416,11 @@
       }
       return true;
     }
-    if (action === "case-complete" && !routeIsComplete(Number(arguments[1].dataset.id) || currentCase())) { toast("Complete this case’s ordered mission before closing it.", "error"); return true; }
+    if (action === "case-complete") {
+      var closingId = Number(arguments[1] && arguments[1].dataset.id) || currentCase();
+      if (!routeIsComplete(closingId)) { toast("Complete this case’s ordered mission before closing it.", "error"); return true; }
+      return false;
+    }
     if (action === "close-modal" && currentCase() === 2 && currentModal === "ops-receiving" && !taskComplete(2, routeFor(2)[1])) { toast("Complete the delivery inspection before leaving this case task.", "error"); return true; }
     return false;
   }
