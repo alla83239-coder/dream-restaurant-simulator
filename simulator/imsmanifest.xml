@@ -14,6 +14,7 @@
   <file href="css/language-lab-case1.css" />
   <file href="css/case-routing.css" />
   <file href="css/practical-case1.css" />
+  <file href="css/desktop-shell.css" />
   <file href="js/assets.js" />
   <file href="js/data.js" />
   <file href="js/menu-expansion.js" />
@@ -36,6 +37,7 @@
   <file href="js/case1-industry.js" />
   <file href="js/simulation-engine.js" />
   <file href="js/startup-render.js" />
+  <file href="js/desktop-shell.js" />
   <file href="js/case-routing.js" />
   <file href="js/case08-project.js" />
   <file href="assets/audio/module-1-track-02.mp3" />
