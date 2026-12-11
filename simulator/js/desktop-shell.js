@@ -43,6 +43,25 @@ function case1Assessment(){
  score=Math.max(0,Math.min(100,Math.round(score)));
  return {score:score,budgetTotal:budgetTotal,grant:Math.round(budgetTotal*.20*score/100),accuracy:accuracy,pitchChars:pitchChars,planWords:planWords};
 }
+function case1Ready(){
+ var a=S.academy||{}, budget=a.industryBudget||{}, pitch=a.grantPitch||{}, practical=a.dreamPractical||{};
+ return !!(S.name&&S.owner&&S.concept&&S.venue&&S.design&&S.design.style&&S.design.furniture&&typeof window.gsqFloorPlanComplete==="function"&&window.gsqFloorPlanComplete()&&budget.approved&&pitch.submitted&&practical.businessPlanComplete);
+}
+function openCase1Report(){
+ S.academy=S.academy||{};
+ S.academy.activeCase=1;
+ S.academy.caseRouteIndex=S.academy.caseRouteIndex||{};
+ S.academy.caseRouteIndex[1]=5;
+ if(!case1Ready()){
+  toast("Case 01 is not ready yet. Complete the concept, premises, floor plan, approved budget, grant proposal and submitted Business Plan.","error");
+  S.view=19;save();window.render();return true;
+ }
+ S.academy.caseRouteComplete=S.academy.caseRouteComplete||{};
+ S.academy.caseRouteComplete[1]=true;
+ awardCase1Grant();
+ S.view=22;save();window.render();window.scrollTo(0,0);
+ return true;
+}
 function awardCase1Grant(){
  S.academy=S.academy||{};
  if(S.academy.case1GrantAward)return S.academy.case1GrantAward;
@@ -136,15 +155,12 @@ window.handleAction=function(button){
  if(button&&button.dataset){
   if(button.dataset.action==="gsq-desktop-open")return openApp(button);
   if(button.dataset.action==="gsq-desktop-home"){S.view=19;save();window.render();window.scrollTo(0,0);return true;}
-  if(button.dataset.action==="gsq-case-next" && current()===1 && Number(S.view)===26){
-   var practical=(S.academy&&S.academy.dreamPractical)||{};
-   if(!practical.businessPlanComplete){toast("Submit the complete Business Plan before finishing Case 01.","error");return true;}
-   var checks=typeof window.gsqFloorPlanComplete==="function"&&window.gsqFloorPlanComplete()&&S.name&&S.owner&&S.concept&&S.venue&&S.design&&S.design.style&&S.design.furniture&&S.academy.industryBudget&&S.academy.industryBudget.approved&&S.academy.grantPitch&&S.academy.grantPitch.submitted;
-   if(!checks){toast("Complete all Case 01 objectives before opening the Case Report.","error");return true;}
-   S.academy.caseRouteComplete=S.academy.caseRouteComplete||{};
-   S.academy.caseRouteComplete[1]=true;
-   awardCase1Grant();
-   S.view=22;save();window.render();window.scrollTo(0,0);return true;
+  if(button.dataset.action==="gsq-case-next" && Number(S.view)===26){
+   if(current()!==1){S.academy=S.academy||{};S.academy.activeCase=1;}
+   return openCase1Report();
+  }
+  if(button.dataset.action==="case-review" && Number(button.dataset.id)===1){
+   return openCase1Report();
   }
   if(button.dataset.action==="case1-report-back"){S.view=26;save();window.render();window.scrollTo(0,0);return true;}
  }
