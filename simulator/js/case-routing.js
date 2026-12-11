@@ -80,6 +80,7 @@
 
   function taskComplete(id, task) {
     if (!task) return false;
+    if (id === 2 && task.view === 7) return !!(S.academy && S.academy.case02CostLab && S.academy.case02CostLab.completed && S.supplier && S.supplier.placed);
     if (task.workspace === "receiving") return !!(S.supplier && S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored" && !(S.operations.topupList || []).length && !(S.operations.pendingTopup || []).length);
     if (task.workspace === "catering") return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 5 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
@@ -100,7 +101,7 @@
       var pitch = S.academy && S.academy.grantPitch;
       return !!(S.name && S.concept && S.venue && S.design.style && S.design.furniture && floorPlanComplete() && plan && plan.approved && pitch && pitch.submitted && S.academy.dreamPractical && S.academy.dreamPractical.businessPlanComplete);
     }
-    if (id === 2) return !!(S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored" && !(S.operations.topupList || []).length && !(S.operations.pendingTopup || []).length);
+    if (id === 2) return !!(S.supplier.placed && S.academy && S.academy.case02CostLab && S.academy.case02CostLab.completed && S.operations && S.operations.received && S.operations.received.status === "stored" && !(S.operations.topupList || []).length && !(S.operations.pendingTopup || []).length);
     if (id === 3) return (Array.isArray(S.menu) && S.menu.length >= 8) && !!(S.cook && S.cook.done && S.cook.done.length > 0);
     if (id === 4) return Object.keys(S.staff || {}).length >= POSITIONS.length && (S.reservations || []).some(function (r) { return r.status === "assigned" || r.status === "seated"; }) && (S.orders || []).length > 0 && (S.orders || []).some(function (x) { return ["ready", "served", "feedback", "closed"].includes(x.status); });
     if (id === 5) return Object.keys(S.incidents || {}).length >= 2 || (S.operations && S.operations.incidentLog || []).length >= 2;
