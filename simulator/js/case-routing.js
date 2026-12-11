@@ -307,7 +307,44 @@
     app.addEventListener("drop", function (event) { var slot = event.target.closest(".floor-plan-slot"); if (!slot || !event.dataTransfer) return; var raw = event.dataTransfer.getData("text/plain") || ""; if (!raw.startsWith("gsq-zone:")) return; event.preventDefault(); slot.classList.remove("drag-over"); assignZone(slot.dataset.slot, raw.slice(9)); });
   }
 
+  function panelMarkup(panelId) {
+    var id = currentCase(), title = {
+      vocabulary: "Vocabulary",
+      grammar: "Grammar Reference",
+      progress: "My Progress",
+      professional: "Professional Library"
+    }[panelId] || "Case tools";
+    var body = "";
+    if (panelId === "progress") {
+      var tasks = routeFor(id);
+      body = '<div class="case-tools-progress">' + tasks.map(function (task, i) {
+        var done = taskComplete(id, task);
+        return '<div class="case-tools-row ' + (done ? 'done' : '') + '"><b>' + (i + 1) + '. ' + esc(task.label) + '</b><span>' + (done ? 'Completed' : 'Not completed') + '</span></div>';
+      }).join("") + '</div><p>Professional English checkpoint: ' + ((S.academy.languagePassed || {})[id] ? 'Passed' : 'Not passed') + '</p>';
+    } else if (panelId === "vocabulary") {
+      var meta = window.GSQ_LANGUAGE_META && window.GSQ_LANGUAGE_META[id] || {};
+      var glossary = Array.isArray(meta.glossary) ? meta.glossary : [];
+      body = glossary.length ? '<div class="case-tools-list">' + glossary.map(function (item) {
+        var term = typeof item === "string" ? item : item.term || item.word || "";
+        var meaning = typeof item === "string" ? "" : item.definition || item.meaning || "";
+        return '<article><b>' + esc(term) + '</b><p>' + esc(meaning) + '</p></article>';
+      }).join("") + '</div>' : '<p>The vocabulary list for this case will appear here when its Language Lab glossary is loaded.</p>';
+    } else if (panelId === "grammar") {
+      var grammar = (window.GSQ_LANGUAGE_META && window.GSQ_LANGUAGE_META[id] || {}).grammar || {};
+      body = grammar.title ? '<h3>' + esc(grammar.title) + '</h3><p>' + esc(grammar.content || grammar.description || grammar.text || "Use this reference while completing the case Language Lab.") + '</p>' : '<p>The grammar reference for this case will appear here when its Language Lab reference is loaded.</p>';
+    } else {
+      body = '<p>Professional Library · Case ' + String(id).padStart(2, "0") + '</p><p>Use the Language Lab reading, case source chapters and practical reference materials for this mission.</p><div class="case-tools-list"><article><b>Current mission</b><p>' + esc((CASE_INFO[id] || {}).title || "Restaurant Case Academy") + '</p></article><article><b>Study checkpoint</b><p>' + ((S.academy.languagePassed || {})[id] ? "Completed" : "Pending") + '</p></article></div>';
+    }
+    return '<div class="modal-backdrop case-tools-backdrop"><section class="modal-card case-tools-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · LEARNING SUPPORT</span><h2>' + esc(title) + '</h2></div><button class="btn ghost small" data-action="close-modal" aria-label="Close">✕</button></div><div class="modal-content">' + body + '</div><div class="modal-actions"><button class="btn primary" data-action="close-modal">Close</button></div></section></div>';
+  }
+
   function afterInteraction(action) {
+    if (action === "gsq-panel") {
+      var panelId = arguments[1] && arguments[1].dataset.id || "professional";
+      currentModal = "gsq-panel";
+      overlays.innerHTML = panelMarkup(panelId);
+      return true;
+    }
     if (action === "gsq-case-begin") { beginCase(currentCase()); return true; }
     if (action === "gsq-start-practical") { beginCase(currentCase() || 1); return true; }
     if (action === "case-open") {
