@@ -26,7 +26,18 @@ var LABELS={1:"Founder workspace",2:"Supply chain office",3:"Menu development",4
 function esc(v){return String(v==null?"":v).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function current(){return Number(S.academy&&S.academy.activeCase)||0}
 function currentIndex(){return Number(S.academy&&S.academy.caseRouteIndex&&S.academy.caseRouteIndex[current()])||0}
-function route(){return window.gsqCaseRoute?window.gsqCaseRoute(current()):[]}
+function route(){
+ var routes={
+ 1:[{view:2},{view:3},{view:4},{view:27},{view:28},{view:26}],
+ 2:[{view:7},{workspace:"receiving"}],
+ 3:[{view:6},{view:15}],
+ 4:[{view:8},{view:9},{view:10},{view:11},{view:14}],
+ 5:[{view:12}],
+ 6:[{view:13},{view:15}],
+ 7:[{view:20}]
+ };
+ return routes[current()]||[];
+}
 function appsFor(id){return CATALOG[id]||[]}
 function appState(item,id){
  var tasks=route(),idx=tasks.findIndex(function(t){return t.view===item[3]||(item[3]==="receiving"&&t.workspace==="receiving")});
