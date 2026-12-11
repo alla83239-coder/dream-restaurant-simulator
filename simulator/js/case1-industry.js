@@ -52,8 +52,17 @@ function grantScreen(){
 app.addEventListener("input",function(e){
  var el=e.target;if(!el||!el.dataset)return;var m=model();
  if(el.dataset.industryBudget){m.budget.allocations[el.dataset.industryBudget]=el.value===""?"":Number(el.value);m.budget.approved=false;save();updateBudgetSummary();}
- if(el.dataset.industryPitch){m.pitch.answers[el.dataset.industryPitch]=el.value;m.pitch.submitted=false;save();}
+ if(el.dataset.industryPitch){m.pitch.answers[el.dataset.industryPitch]=el.value;m.pitch.submitted=false;save();updatePitchActions();}
 });
+function updatePitchActions(){
+ var complete=PITCH.every(function(x){return validPitchAnswer(model().pitch.answers[x[0]]);});
+ var submit=app.querySelector('[data-action="industry-grant-submit"]');
+ var next=app.querySelector('.industry-bottom [data-action="gsq-case-next"]');
+ if(submit)submit.disabled=!complete;
+ if(next)next.disabled=!model().pitch.submitted;
+ var note=app.querySelector(".industry-pitch-actions span");
+ if(note)note.textContent=complete?"All presentation sections are drafted. Review your figures before submitting.":"Complete each section with a clear, specific explanation.";
+}
 function updateBudgetSummary(){
  var root=app.querySelector(".industry-budget-layout");if(!root)return;
  var allocations=model().budget.allocations,total=CATS.reduce(function(n,x){return n+Math.max(0,Number(allocations[x[0]])||0);},0),left=cash()-total;
