@@ -19,9 +19,9 @@
       { view: 28, label: "Present the concept for a development grant", short: "Grant pitch" },
       { view: 26, label: "Prepare the business plan", short: "Business plan" }
     ] },
-    2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Luca manages purchasing specifications, order quantities, supplier selection, delivery inspection, discrepancy handling and stock storage.", tasks: [
-      { view: 7, label: "Plan purchasing and place the supplier order", short: "Purchasing" },
-      { workspace: "receiving", label: "Inspect, accept and store the delivery", short: "Receiving & storage" }
+    2: { title: "The Supply Chain", subtitle: "Luca · Head of Procurement", story: "Turn projected needs and stock on hand into a controlled order. Compare suppliers, verify the purchase order against the invoice and shipment, inspect goods, record discrepancies, update inventory, then label, date, store and rotate accepted stock using FIFO.", tasks: [
+      { view: 7, label: "Purchasing plan · specifications, stock and supplier order", short: "Purchasing plan" },
+      { workspace: "receiving", label: "Receiving control · inspect, reconcile, store and rotate stock", short: "Receiving & FIFO" }
     ] },
     3: { title: "Menu & Recipe Development", subtitle: "Elena · Head Chef", story: "Elena builds the menu, writes technical cards, calculates food cost, checks allergens and adapts recipes to guest requirements.", tasks: [
       { view: 6, label: "Build the menu and calculate food cost", short: "Menu design" },
