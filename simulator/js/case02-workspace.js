@@ -5,7 +5,7 @@
   "use strict";
   var baseRender=window.render, baseHandle=window.handleAction;
   function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-  function state(){S.academy=S.academy||{};S.academy.case02Workflow=S.academy.case02Workflow||{tab:"brief",specs:{},quoteReviewed:{},negotiationApproved:false,approved:false,events:[]};var w=S.academy.case02Workflow;w.specs=w.specs||{};w.quoteReviewed=w.quoteReviewed||{};w.events=w.events||[];return w}
+  function state(){S.academy=S.academy||{};S.academy.case02Workflow=S.academy.case02Workflow||{tab:"brief",specs:{},quoteReviewed:{},negotiationApproved:false,approved:false,events:[]};var w=S.academy.case02Workflow;w.specs=w.specs||{};w.quoteReviewed=w.quoteReviewed||{};w.events=w.events||[];if(!w.studyInitialized){w.tab="study";w.studyInitialized=true}return w}
   function active(){return Number(S.academy&&S.academy.activeCase)===2&&Number(S.view)===7}
   function log(message){var w=state();w.events=w.events||[];w.events.unshift({at:new Date().toISOString(),message:message});w.events=w.events.slice(0,12);save()}
   function workflowProgress(){var w=state(),n=0;if(w.specs.supplier&&w.specs.pack&&w.specs.form&&w.specs.quality)n++;if(S.supplier&&Object.keys(S.supplier.chosen||{}).length)n++;if(S.supplier&&S.supplier.placed)n++;if(S.operations&&S.operations.received&&S.operations.received.status==="stored"&&!(S.operations.topupList||[]).length&&!(S.operations.pendingTopup||[]).length)n++;return n}
