@@ -22,16 +22,23 @@
   function caseDone(id){ensure();return S.academy.caseDone.includes(id);}
   function caseUnlocked(id){if(id===1)return true;return caseDone(id-1);}
   function caseChecklist(id){
-    const o=S.operations||{},reservations=Array.isArray(S.reservations)?S.reservations:[],orders=Array.isArray(S.orders)?S.orders:[],cookDone=Array.isArray(S.cook?.done)?S.cook.done:[],staff=S.staff||{},menu=Array.isArray(S.menu)?S.menu:[],zones=S.design?.zones||{};
-    const legacyIncidents=Object.keys(S.incidents||{}).length,liveIncidents=Array.isArray(o.incidentLog)?o.incidentLog.length:0,legacyChallenges=(S.challenge?.done||[]).length,liveChallenges=Array.isArray(o.challengeLog)?o.challengeLog.length:0;
-    if(id===1)return [
-      ['Restaurant name and founder selected',!!S.name&&!!S.owner],['Concept and venue selected',!!S.concept&&!!S.venue],['Interior style and furniture selected',!!S.design?.style&&!!S.design?.furniture],['Kitchen, bar, lounge and coffee bar placed on the floor plan',typeof window.gsqFloorPlanComplete==='function'&&window.gsqFloorPlanComplete()],['Opening budget approved',!!S.budgetApproved],['Opening menu contains at least 8 dishes',menu.length>=8],['Opening supplier order placed',!!S.supplier?.placed],['All team positions filled',Object.keys(staff).length>=POSITIONS.length]
-    ];
-    if(id===2)return [['Opening supplier order placed',!!S.supplier?.placed],['Delivery inspected and accepted goods stored',o.received?.status==='stored']];
-    if(id===3)return [['At least one reservation assigned or seated',reservations.some(r=>['assigned','seated'].includes(r.status))],['At least one table order created',orders.length>0]];
-    if(id===4)return [['At least one kitchen order prepared or served',orders.some(x=>['ready','served','feedback','closed'].includes(x.status))],['At least one recipe completed',cookDone.length>0]];
+    const o=S.operations||{},reservations=Array.isArray(S.reservations)?S.reservations:[],orders=Array.isArray(S.orders)?S.orders:[],cookDone=Array.isArray(S.cook?.done)?S.cook.done:[],staff=S.staff||{},menu=Array.isArray(S.menu)?S.menu:[],challenges=(S.challenge?.done||[]).length,liveChallenges=Array.isArray(o.challengeLog)?o.challengeLog.length:0,legacyIncidents=Object.keys(S.incidents||{}).length,liveIncidents=Array.isArray(o.incidentLog)?o.incidentLog.length:0;
+    if(id===1){
+      const budget=S.academy.industryBudget||{},pitch=S.academy.grantPitch||{},plan=S.academy.dreamPractical||{};
+      return [
+        ['Restaurant name and founder selected',!!S.name&&!!S.owner],
+        ['Foodservice concept and premises selected',!!S.concept&&!!S.venue],
+        ['Interior style, furniture and floor plan completed',!!S.design?.style&&!!S.design?.furniture&&typeof window.gsqFloorPlanComplete==='function'&&window.gsqFloorPlanComplete()],
+        ['Start-up budget approved',!!budget.approved],
+        ['Development grant presentation submitted',!!pitch.submitted],
+        ['Business plan submitted',!!plan.businessPlanComplete]
+      ];
+    }
+    if(id===2)return [['Supplier order placed',!!S.supplier?.placed],['Delivery inspected, accepted and stored',o.received?.status==='stored']];
+    if(id===3)return [['Menu contains at least eight dishes',menu.length>=8],['At least one recipe test completed',cookDone.length>0]];
+    if(id===4)return [['All restaurant positions filled',Object.keys(staff).length>=POSITIONS.length],['At least one reservation assigned or seated',reservations.some(r=>['assigned','seated'].includes(r.status))],['At least one table order created',orders.length>0],['At least one kitchen order prepared or served',orders.some(x=>['ready','served','feedback','closed'].includes(x.status))]];
     if(id===5)return [['At least two safety or incident scenarios resolved',legacyIncidents>=2||liveIncidents>=2]];
-    if(id===6)return [['At least one event/service challenge completed',legacyChallenges>0||liveChallenges>0],['At least one catering order accepted',orders.some(x=>!!x.catering)]];
+    if(id===6)return [['At least one event/service challenge completed',challenges>0||liveChallenges>0],['At least one catering order accepted',orders.some(x=>!!x.catering)]];
     if(id===7)return [['Final Restaurant Critic mission completed',!!S.academy.criticComplete]];
     return [];
   }
