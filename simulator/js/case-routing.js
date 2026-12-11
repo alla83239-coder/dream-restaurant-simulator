@@ -26,7 +26,8 @@
       { view: 6, label: "Build the menu and calculate food cost", short: "Menu design" },
       { view: 15, label: "Complete the recipe test and adaptation", short: "Recipe lab" }
     ] },
-    4: { title: "Restaurant Opening", subtitle: "Theo · Operations Manager", story: "Theo leads mise en place, team briefing, reservations, live orders, kitchen coordination/pass and complaint recovery.", tasks: [
+    4: { title: "Restaurant Opening", subtitle: "Theo · Operations Manager", story: "Theo leads recruitment and team briefing, mise en place, reservations, live orders, kitchen coordination/pass and complaint recovery.", tasks: [
+      { view: 8, label: "Recruit and appoint the restaurant team", short: "Staffing" },
       { view: 9, label: "Prepare reservations and seat guests", short: "Guest welcome" },
       { view: 10, label: "Take and route guest orders", short: "Orders" },
       { view: 11, label: "Coordinate the kitchen and pass", short: "Kitchen pass" },
@@ -87,6 +88,7 @@
     if (id === 1 && task.view === 28) return !!(S.academy && S.academy.grantPitch && S.academy.grantPitch.submitted);
     if (id === 1 && task.view === 25) return !!(S.academy && S.academy.dreamPractical && S.academy.dreamPractical.marketingComplete);
     if (id === 1 && task.view === 26) return !!(S.academy && S.academy.dreamPractical && S.academy.dreamPractical.businessPlanComplete);
+    if (id === 4 && task.view === 8) return Object.keys(S.staff || {}).length >= POSITIONS.length;
     return typeof previousCanAdvance === "function" ? previousCanAdvance(task.view) : true;
   }
 
@@ -98,7 +100,7 @@
     }
     if (id === 2) return !!(S.supplier.placed && S.operations && S.operations.received && S.operations.received.status === "stored");
     if (id === 3) return (Array.isArray(S.menu) && S.menu.length >= 8) && !!(S.cook && S.cook.done && S.cook.done.length > 0);
-    if (id === 4) return (S.reservations || []).some(function (r) { return r.status === "assigned" || r.status === "seated"; }) && (S.orders || []).length > 0 && (S.orders || []).some(function (x) { return ["ready", "served", "feedback", "closed"].includes(x.status); });
+    if (id === 4) return Object.keys(S.staff || {}).length >= POSITIONS.length && (S.reservations || []).some(function (r) { return r.status === "assigned" || r.status === "seated"; }) && (S.orders || []).length > 0 && (S.orders || []).some(function (x) { return ["ready", "served", "feedback", "closed"].includes(x.status); });
     if (id === 5) return Object.keys(S.incidents || {}).length >= 2 || (S.operations && S.operations.incidentLog || []).length >= 2;
     if (id === 6) return (S.challenge && S.challenge.done || []).length > 0 && (S.orders || []).some(function (x) { return !!x.catering; });
     if (id === 7) return !!(S.academy && S.academy.criticComplete);
