@@ -48,8 +48,11 @@ jobs:
               missing = []
               for item in root.findall(".//m:resource/m:file", ns):
                   href = item.attrib.get("href", "")
-                  if href and not (manifest.parent / href).is_file():
-                      missing.append(href)
+                  if href:
+                      local = manifest.parent / href
+                      shared_asset = manifest.parent.parent / href if manifest.parent.name == "v6" and href.startswith("assets/") else local
+                      if not local.is_file() and not shared_asset.is_file():
+                          missing.append(href)
               assert not missing, f"{manifest}: missing resources: {missing}"
               print(f"{manifest}: XML valid; all declared resources exist.")
           PY
