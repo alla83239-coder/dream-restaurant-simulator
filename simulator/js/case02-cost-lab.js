@@ -91,6 +91,7 @@
     var el=e.target;
     if(el&&el.dataset&&el.dataset.case02Spec){state().specFlags[el.dataset.case02Spec]=!!el.checked;state().completed=false;updateStatus();syncNavigation();save()}
   });
+  window.gsqRenderCase02CostLab=panel;
   var previousHandle=window.handleAction;
   if(typeof previousHandle==='function')window.handleAction=function(b){
     var a=b&&b.dataset&&b.dataset.action;
