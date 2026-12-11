@@ -341,7 +341,19 @@
         (grammar.error ? '<article><b>Common error</b><p>' + esc(grammar.error) + '</p></article>' : '') :
         '<p>The grammar reference for this case will appear here when its Language Lab reference is loaded.</p>';
     } else {
-      body = '<p>Professional Library · Case ' + String(id).padStart(2, "0") + '</p><p>Use the Language Lab reading, case source chapters and practical reference materials for this mission.</p><div class="case-tools-list"><article><b>Current mission</b><p>' + esc((CASE_INFO[id] || {}).title || "Restaurant Case Academy") + '</p></article><article><b>Study checkpoint</b><p>' + ((S.academy.languagePassed || {})[id] ? "Completed" : "Pending") + '</p></article></div>';
+      var libraryByCase = {
+        1: ["Module 2 · Unit 2.1 · Career Options", "Module 2 · Unit 2.1 · Foodservice Trends", "Module 2 · Unit 2.1 · Entrepreneurship Opportunities", "Chapters 2.1–2.3 · Reviews and Applications", "Business Plan Project Template"],
+        2: ["Module 4 · Unit 4.6.2 · Manage Food Cost Factors", "Module 1 · Unit 2.3 · The Flow of Food", "Module 3 · Unit 3.1 · Foodservice Management"],
+        3: ["Module 4 · Unit 4.4 · Creating Menus", "Module 4 · Unit 4.5 · Using Standardized Recipes", "Module 4 · Unit 4.6.1 · Calculate Food Costs", "Module 4 · Unit 4.3 · Culinary Nutrition", "Culinary Recipe Cards", "Culinary Math Skills"],
+        4: ["Module 2 · Unit 2.2 · Becoming a Culinary Professional", "Module 2 · Unit 2.3 · Customer Service", "Module 2 · Unit 2.4 · The Dining Experience", "Module 3 · Unit 3.1.2 · Managing People and Facilities", "Module 4 · Unit 4.1 · Equipment and Technology"],
+        5: ["Module 1 · Unit 1.1 · Sanitation Principles and Challenges", "Module 1 · Unit 2.1 · The Safe Foodhandler", "Module 1 · Unit 2.2 · The HACCP System", "Module 1 · Unit 2.3 · The Flow of Food", "Module 3 · Unit 3.2 · Standards, Regulations and Laws"],
+        6: ["Culinary Catering Activities", "Module 4 · Career Spotlight · Banquets and Catering", "Module 4 · Unit 4.1.3 · Holding and Service Equipment", "Module 5 · Culinary Applications", "Module 6 · Baking and Pastry Applications"],
+        7: ["Module 2 · Unit 2.3 · Customer Service", "Module 2 · Unit 2.4 · The Dining Experience", "Module 3 · Quality Foodservice Practices", "Relevant Reviews and Applications · Modules 1–6"]
+      };
+      body = '<p>Source-aligned study materials for this mission.</p><div class="case-tools-list">' +
+        (libraryByCase[id] || []).map(function (source) { return '<article><b>' + esc(source) + '</b></article>'; }).join("") +
+        '<article><b>Current mission</b><p>' + esc((CASE_INFO[id] || {}).title || "Restaurant Case Academy") + '</p></article>' +
+        '<article><b>Study checkpoint</b><p>' + ((S.academy.languagePassed || {})[id] ? "Completed" : "Pending") + '</p></article></div>';
     }
     return '<div class="modal-backdrop case-tools-backdrop"><section class="modal case-tools-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><div class="modal-head"><div><span class="eyebrow">CASE ' + String(id).padStart(2, "0") + ' · LEARNING SUPPORT</span><h2>' + esc(title) + '</h2></div><button class="btn ghost small" data-action="close-modal" aria-label="Close">✕</button></div><div class="modal-content">' + body + '</div><div class="modal-actions"><button class="btn primary" data-action="close-modal">Close</button></div></section></div>';
   }
