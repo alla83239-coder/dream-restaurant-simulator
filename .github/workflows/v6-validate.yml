@@ -6,6 +6,8 @@ on:
     paths:
       - "simulator/v6/**"
       - "simulator/js/**"
+      - "simulator/css/**"
+      - "simulator/imsmanifest.xml"
       - ".github/workflows/v6-validate.yml"
   pull_request:
     paths:
@@ -22,17 +24,32 @@ jobs:
           node-version: 22
       - name: Check JavaScript syntax
         run: node --check simulator/v6/app.js
-      - name: Check legacy restaurant operations syntax
+      - name: Check every JavaScript module in both applications
         run: |
-          for f in simulator/js/case-routing.js simulator/js/operations.js simulator/js/language-lab-case1.js simulator/js/language-labs-expanded.js simulator/js/dream-practical-case1.js simulator/js/case1-industry.js simulator/js/simulation-engine.js simulator/js/startup-render.js simulator/js/state.js simulator/js/persistence.js; do
+          set -euo pipefail
+          find simulator/js simulator/v6 -type f -name '*.js' -print0 | while IFS= read -r -d '' f; do
             node --check "$f"
           done
       - name: Check story layer syntax
         run: node --check simulator/v6/story-layer.js
       - name: Verify story layer files
         run: test -s simulator/v6/story-layer.css && test -s simulator/v6/story-layer.js
-      - name: Validate SCORM manifest XML
-        run: python -c "import xml.etree.ElementTree as ET; ET.parse('simulator/v6/imsmanifest.xml')"
+      - name: Validate both SCORM manifests and every declared resource
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for manifest in (Path("simulator/imsmanifest.xml"), Path("simulator/v6/imsmanifest.xml")):
+              root = ET.parse(manifest).getroot()
+              ns = {"m": "http://www.imsproject.org/xsd/imscp_rootv1p1p2"}
+              missing = []
+              for item in root.findall(".//m:resource/m:file", ns):
+                  href = item.attrib.get("href", "")
+                  if href and not (manifest.parent / href).is_file():
+                      missing.append(href)
+              assert not missing, f"{manifest}: missing resources: {missing}"
+              print(f"{manifest}: XML valid; all declared resources exist.")
+          PY
       - name: Verify mission content files
         shell: bash
         run: |
