@@ -379,6 +379,20 @@
     save();
   }
 
+  /* Case 4 gained an explicit recruitment station. Shift saved route indexes
+     without clearing completed work from the learner's existing session. */
+  var routeVersion = Number(S.academy && S.academy.caseRoutingVersion) || 0;
+  if (routeVersion < 5) {
+    var oldIndex = Number(S.academy.caseRouteIndex && S.academy.caseRouteIndex[4]);
+    if (Number.isInteger(oldIndex) && oldIndex >= 0) S.academy.caseRouteIndex[4] = oldIndex + 1;
+    var oldDone = S.academy.caseTaskDone && S.academy.caseTaskDone[4];
+    if (Array.isArray(oldDone)) S.academy.caseTaskDone[4] = oldDone.map(function (value) {
+      var index = Number(value); return Number.isInteger(index) ? String(index + 1) : value;
+    });
+    S.academy.caseRoutingVersion = 5;
+    save();
+  }
+
   window.render = function () {
     ensureRouteState();
     var id = currentCase();
