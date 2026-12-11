@@ -58,6 +58,12 @@ function frame(content){
 }
 window.render=function(){
  baseRender();
+ if(current() && S.view!==18 && S.view!==24){
+  var legacyDashboard=app.querySelector(".dashboard");
+  if(legacyDashboard) legacyDashboard.remove();
+  var legacyRibbon=app.querySelector(".academy-return-ribbon");
+  if(legacyRibbon) legacyRibbon.remove();
+ }
  if(!app.querySelector(".gsq-desktop")) app.innerHTML=frame(app.innerHTML);
 };
 function openApp(button){
