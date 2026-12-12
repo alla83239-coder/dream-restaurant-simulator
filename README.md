@@ -21,5 +21,6 @@ Golden Service Quest 5.3.0 — семь кейсов кампании; в Module
 ## Техническая модель v2
 - [Approved Architecture v2](docs/approved-architecture-v2.md) — утверждённая целевая архитектура.
 - [Canonical State & Event Model v1](docs/canonical-state-event-model-v1.md) — единое состояние кампании, жизненный цикл заказа/тикетов, события, инварианты и приёмочные тесты сквозного сценария.
+- [Runtime Red-Team Baseline](docs/runtime-v2-red-team-baseline.md) — фактические расхождения текущего runtime с целевой архитектурой и безопасный план миграции.
 
 Оба документа описывают целевую модель. Они не означают, что текущий runtime уже реализует её.
