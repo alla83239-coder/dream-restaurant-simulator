@@ -37,7 +37,7 @@
 | Source | Confirmed content / role | Status |
 |---|---|---|
 | CE Module 1, Unit 2.3: The Flow of Food | Safe flow of food across receiving, storage, preparation, holding and service. | Source title confirmed; exact Case 2 page/task mapping pending |
-| CE Module 4, Unit 4.6.2: Manage Food Cost Factors | Food-cost factors and operational controls. | Source title confirmed; PDF text inspection pending |
+| CE Module 4, Unit 4.6.2: Manage Food Cost Factors | Purchasing specifications, unit cost, AP/EP, trim/yield tests, portion control, inventory and stock rotation, vendor relationships, receiving and storage controls. Chapter 14 Review and Applications (3 pp., textbook pp. 365–367) asks learners to build inventory procedures, calculate roast-beef daily/monthly cost using trim and cook loss, develop purchasing/receiving/storage/inventory checklists, negotiate as vendor/purchaser, calculate unit and portion costs, and conduct a multi-product yield test with menu creation. | PDF text-inspected; exact tasks captured |
 | CE Module 3 management material | Earlier detailed map cites management/operating controls, but the module index does not assign Module 3 to Case 2. | Unresolved; do not attribute until exact task is verified |
 | EXCELLENT! Dossier 3W1 | Borough Market, product origin, quality, market range and traders. | Worksheet topic inspected; supports provenance/quality vocabulary, not a complete purchasing workflow |
 | EXCELLENT! Dossier 5W1; Dossier 5W3 | Fairtrade/food miles; factors affecting commodity price fluctuations. Dossier 5W3 is historical context, not current price data. | Worksheet topics inspected; current market data must not be inferred |
@@ -49,10 +49,10 @@
 | CE Module 4, Unit 4.4.1: The Menu | Menu purpose; influence on customer type, equipment, staffing and supplies; target customers, price, food type, equipment, worker skills, geography/culture and eating trends; menu types including fixed, cycle, du jour, à la carte, semi-à-la-carte, table d’hôte, prix fixe and meal-based menus. | PDF text-inspected |
 | CE Module 4, Unit 4.4.2: Menu Planning and Design | Menu-planning principles, menu styles/design and menu categories. | Source title confirmed; detailed text inspection pending |
 | CE Module 4, Unit 4.4.3: Menu Pricing Items | Pricing menu items. | Source title confirmed; detailed text inspection pending |
-| CE Module 4, Unit 4.5.1: Standardized Recipe Basics; Unit 4.5.2: Recipe Measurement and Conversion | Standardized recipes, consistent quantity/quality/portion, recipe components and conversion. | Source titles confirmed; detailed text inspection pending |
-| CE Module 4, Unit 4.6.1: Calculate Food Costs | Food-cost calculation. | Source title confirmed; detailed text inspection pending |
+| CE Module 4, Unit 4.5.1: Standardized Recipe Basics; Unit 4.5.2: Recipe Measurement and Conversion | Standardized recipes, consistent quantity/quality/portion, recipe components and conversion. The Unit 4.5 Review and Applications (3 pp., textbook Chapter 13, pp. 343–345) asks learners to explain standardization, measurement choices and conversion factors; retest a recipe; convert yield/portion size; standardize a non-standard recipe; prepare a two-day breakfast shopping list for 50 guests; calculate sandwich cost per portion; and scale/bake cornbread. | PDF text-inspected; exact tasks captured |
+| CE Module 4, Unit 4.6.1: Calculate Food Costs | Food-cost calculation, unit cost, EP/AP, yield and cost per portion. | Source title confirmed; chapter content inspection pending |
 | CE Module 4, Unit 4.3: Culinary Nutrition | Nutrition basics, meal-planning guidelines and preserving nutritional value. | Source titles confirmed; detailed text inspection pending |
-| CE `Culinary_Recipe_Cards.pdf`; `Culinary_Math_Skills.pdf` | Practical recipe and calculation support. | Inventory-confirmed; contents need indexing |
+| CE `Culinary_Recipe_Cards.pdf`; `Culinary_Math_Skills.pdf` | 152-page recipe-card collection (catalog on pp. 3–4; recipes begin p. 5): breakfast/eggs, salads, sandwiches, stocks/sauces/soups, appetizers, fish, poultry, meat, pasta/grains, vegetables, breads, quick breads, cookies, cakes, pastries and desserts. Cards provide yield, serving size, ingredients, method, cooking technique, HACCP/hazardous-food notes and chef notes (verified on sample cards; not all 150 cards individually inspected). 30-page math pack contains 24 activities: change, labels, weight/volume conversions, recipe conversion, scales, fractions, convection temperature/time, costing forms, scoops/ladles, invoice costing, quick-service/casual-dining costing, 50-person cold-platter buffet costing and recipe-specific costing for casserole, slaw, cookies, brownies and coffee cake. | Catalog and selected recipe cards text-inspected; math activities text-inspected |
 | CE Module 5, Unit 5.1 and Units 5.3–5.11 | Cooking methods and product knowledge should inform recipe feasibility and menu design; detailed practice belongs in the relevant production tasks, not as a substitute for Case 3 recipe standardization. | Source titles confirmed; chapter-level allocation pending |
 | CE Module 6, Units 6.1–6.4 | Baking formulas, ingredients, yeast dough, quick breads, cookies, cakes, specialty desserts and pies can be designed and costed as menu items here; full production practice is applied later in Case 6. | Source titles confirmed; chapter-level allocation pending |
 | EXCELLENT! M3W1–W4 | Pastry types/techniques; butter and olive oil; potato preparations; sushi. | Worksheet topics inspected; audio references not verified |
@@ -66,7 +66,7 @@
 | CE Module 2, Unit 2.3: Service Basics; Serving Customers | Service basics and guest service. | Source titles confirmed; detailed text inspection pending |
 | CE Module 2, Unit 2.4: Dining Today; The Dining Room Environment | Dining experience and dining-room environment. | Source titles confirmed; detailed text inspection pending |
 | CE Module 3, Unit 3.1.2: Managing People and Facilities | Staff/facility management relevant to opening readiness and shift organisation. | Source title confirmed; detailed text inspection pending |
-| CE Module 4, Unit 4.1.1–4.1.3: The Commercial Kitchen; Preparation and Cooking; Holding and Service Equipment | Equipment selection/readiness, workstation setup, preparation/cooking equipment and holding/service equipment. This is the equipment-readiness subtrack, distinct from product-specific cooking practice. | Source titles confirmed; detailed text inspection pending |
+| CE Module 4, Unit 4.1.1–4.1.3: The Commercial Kitchen; Preparation and Cooking; Holding and Service Equipment | Equipment selection/readiness, workstation setup, preparation/cooking equipment and holding/service equipment. `Culinary_Equipment_Cards.pdf` is 51 pages of visual identification cards; OCR exposes card numbers and lettered image callouts but not reliable equipment names. Card-by-card visual inspection is still required before building drag-and-drop equipment identification. | Chapter titles confirmed; visual card content not yet verified |
 | CE Module 5, Units 5.1–5.11 | Applied cooking methods and product preparation during live service: breakfast; garde manger; sandwiches/appetizers; stocks/sauces/soups; fish/shellfish; poultry; meat; pasta/grains; fruits/vegetables/legumes. | Source titles confirmed; exact task selection pending |
 | EXCELLENT! Dossier 3W2; Dossier 4W1 | Restaurant profiles, restaurant criticism and restaurant business. | Worksheet topics inspected; contextual English support |
 
@@ -88,7 +88,7 @@
 | CE Module 2, Unit 2.1 and Unit 2.4 | Catering opportunities, foodservice operation types and service styles. | Source titles confirmed; exact pages/tasks pending |
 | CE Module 4, Career Spotlight: Banquets and Catering | Catering/banquet professional context. | Source title confirmed; detailed text inspection pending |
 | CE Module 4, Unit 4.1.3: Holding and Service Equipment | Equipment for safe holding and service. | Source title confirmed; detailed text inspection pending |
-| CE `Culinary_Catering_Activities.pdf` | Catering activities (43 pages). | Inventory-confirmed; activity-by-activity mapping pending |
+| CE `Culinary_Catering_Activities.pdf` | 43-page catering pack: event/client planning; site evaluation; room layout; menu and food planning; presentation; contract; equipment checklist; staffing/work schedule; buffet project for 200 and sit-down banquet for 150; business-startup project. Pages 39–42 include explicit project instructions and performance checklists. | PDF text-inspected; activity sequence and evidence captured |
 | CE Module 5 | Production menu across product groups and cooking methods for event service. | Source titles confirmed; detailed activity selection pending |
 | CE Module 6 | Bread, rolls, quick breads, cookies, cakes, specialty desserts and pies for catering menus. | Source titles confirmed; detailed activity selection pending |
 | EXCELLENT! Dossier 4W3 | Supper clubs, pop-up restaurants and themed menus. | Worksheet topic inspected; event concept language, not a scaled-production manual |
@@ -186,3 +186,87 @@ The following worksheet topics have been inspected in the supplied desktop set. 
 5. For each learner-facing screen, record: source title; module/unit/chapter; PDF page; task; English objective; verified audio/video filename; simulator action; observable assessment evidence; QA state.
 6. Run the seven-case route and confirm that all content uses the shared restaurant state, with no case-specific duplicate inventory, menu, recipe, staff or orders.
 7. Test the deployed desktop/browser experience and Moodle/SCORM separately before marking the route verified.
+
+
+## Additional source extraction — 2026-12-12
+
+### Culinary Math Skills (30 pages; 24 activities)
+
+The contents page (PDF p. 3) lists these activities; the task sheets were text-inspected across the PDF:
+- #1 Making Change; #2 Reading Labels; #3 Pounds and Ounces.
+- #4 Recipe Conversion; #5 Weight and Volume Charts; #6 Weight and Volume Conversion; #7 Weight Versus Volume; #8 Volume Measures; #9 Scale Operation; #10 Cooking with Fractions.
+- #11 Calculating Convection Temperature; #12 Calculating Convection Time; #13 Costing Form.
+- #14 Using Scoops and Ladles; #15 Math Scoops.
+- #16 Costing an Invoice—Weight/Unit Prices; #17 Costing a Quick-Service Meal; #18 Costing a Casual Dining Meal; #19 Costing a Cold Platter Buffet.
+- #20 Costing Tuna Noodle Casserole; #21 Costing Slaw; #22 Costing Peanut Butter Cookies; #23 Costing Brownies; #24 Costing Sour Cream Coffee Cake.
+
+**Exact simulator relevance**
+- Case 3: recipe conversion, measurement, portion size, standardized costing form and menu selling price.
+- Case 4: order/portion execution with scoops and ladles; convection temperature/time can support equipment-operation decisions only after matching the source chapter.
+- Case 6: batch/yield calculations, buffet costing for 50, costing menu packages and individual selling price.
+- Case 7: compare planned vs actual portions, food cost and waste using the same calculation methods as operational evidence.
+- The printed costing examples contain historical ingredient prices. Reuse the calculation structures, not the old prices as current purchasing data.
+
+### Culinary Recipe Cards (152 pages)
+
+The catalog is on PDF pp. 3–4; sample recipe cards were text-inspected. The catalog spans:
+- Breakfast: omelet, fried/poached/scrambled eggs, pancakes, waffles, French toast, potatoes and breakfast meats.
+- Salads, dressings, sandwiches and cold preparations.
+- Stocks, sauces and soups.
+- Hot appetizers; fish and shellfish; poultry; pork, beef and lamb.
+- Pasta, rice/grains, beans, potatoes and vegetables.
+- Rolls, brioche, yeast dough, banana/walnut breads, muffins and biscuits.
+- Cookies, brownies, cakes, icing, petit fours, marzipan, buttercream, cream puffs, pie dough, custard and mousse.
+
+Sample cards confirm a consistent operational data structure: yield and serving size; ingredients; numbered method; cooking technique; HACCP/hazardous-food notes where relevant; nutrition; chef notes. Examples inspected include Omelet with Cheese (PDF p. 5), Fried Eggs (p. 6), Poached Eggs (p. 7), Scrambled Eggs (p. 8), Pancakes (p. 9), Waffles (p. 10), French Toast (p. 11). Do not mark the entire card collection as individually reviewed: only catalog plus selected cards are inspected so far.
+
+### Culinary Equipment Cards (51 pages)
+
+The PDF consists of numbered visual identification cards with lettered callouts. Text extraction does not reveal the pictured equipment names reliably. This source is **not ready for equipment-name matching tasks** until the cards are visually inspected. Use Module 4 equipment chapters as the text source; use the cards as visual stimulus only after visual labels are confirmed.
+
+### Culinary Catering Activities (43 pages)
+
+The activity pack is text-inspected across its major task sequence:
+- PDF pp. 4–8: caterer role; customer and event types; on-site/off-site catering; site inspection; food transport and holding; event contract; guest count, theme, menu, service style, floor plan, charges, deposits; kitchen production; staff scheduling; event costing; sanitation and food safety.
+- PDF pp. 12–14: Food Event Planning Guide and portion planning references.
+- PDF pp. 15–19: Catering Client Interview and Catering Manager Interview.
+- PDF pp. 20–24: Layout and Room Design Guide; room arrangement; traffic flow; buffet configurations; Creating a Room Arrangement.
+- PDF p. 25: Catering Site Evaluation.
+- PDF pp. 26–28: Menu Planning Guide; Catering Menu Worksheet; Catering Food Planning Worksheet.
+- PDF pp. 29–34: Food Presentation Guide; Party Platter and Plate Design; Party Platter and Plate Evaluation with performance checklist.
+- PDF pp. 35–36: Catering Contract (dates, travel/setup/service times, guaranteed/final guest count, food/beverage/equipment/delivery/service costs, gratuity, tax, deposit, balance, cancellation policy).
+- PDF p. 37: Catering Equipment Checklist.
+- PDF p. 38: Catering Work Schedule (on/off-site, headcount, travel, menu, kitchen/service/beverage/bus staffing, morning/afternoon/final production).
+- PDF pp. 39–40: Catering Project 1—Buffet for 200 people and evaluation.
+- PDF pp. 41–42: Catering Project 2—Sit-Down Banquet for 150 people and evaluation.
+- PDF p. 43: Catering Project 3—Developing a Catering Business (title/instructions visible; detailed continuation not yet captured).
+
+**Exact simulator relevance**
+- Case 6 is the primary home for the full catering workflow: client brief → requirements interview → site survey → floor plan and guest flow → menu package → portion/yield calculation → recipe scaling → market order → equipment list → production/staff schedule → contract/costing → event execution → evaluation.
+- The 200-person buffet and 150-person plated banquet are distinct scenario modes, not just different guest-count settings: service style changes menu, staffing, equipment, floor plan and portion-control requirements.
+- Off-site delivery should include transport equipment, time/temperature checkpoints, handwashing/dishwashing access, potable water, power, waste removal, pest/weather contingencies and corrective-action planning as described in the source.
+- Catering evaluation evidence includes completed planning documents and performance criteria; the simulator should capture these as artifacts, not reduce the project to a menu-selection quiz.
+
+### Reviews and Applications — inspected task anchors
+
+**CE Module 4, Unit 4.5 / Chapter 13 (PDF 3 pp.; textbook pp. 343–345)**
+- Standardized recipe consistency, measurements, conversion factors and retesting.
+- Critical-thinking tasks: decide whether doubling all ingredients is valid; respond to winter produce price increases; assess recipe retesting after oven replacement.
+- Applied tasks: plan purchasing-to-delivery for a catered recipe; convert asparagus soup from 8 × 20 oz to 20 × 11.5 oz portions; standardize a non-standard recipe; prepare a two-day ingredient order for 50 breakfast customers; calculate turkey sandwich cost per serving; convert and bake a half-sheet cornbread formula for 13 portions and evaluate the result.
+
+**CE Module 4, Unit 4.6 / Chapter 14 (PDF 3 pp.; textbook pp. 365–367)**
+- Concepts: portion control, unit cost, yield percentage, recipe costing, purchasing, receiving, inventory and waste.
+- Applied tasks: inventory-control procedure/training manual; AP-to-EP and cook-loss cost calculation for roast beef; purchasing/receiving/storage/inventory checklists; vendor–purchaser role-play; unit and portion cost calculations; group yield test of carrots, apples, celery, oranges, cabbage, bananas, onions and coconut, followed by menu creation and yield-based purchasing calculation.
+
+**CE Module 5, Chapter 22 Poultry Cookery Review and Applications (PDF 3 pp.; textbook p. 584–585)**
+- Tasks include researching poultry in another cuisine and its methods/seasonings/accompaniments; reopening promotion flyer; calculating 30% poultry meals for a 500-meal catering event; cross-contamination response after deboning chicken; team turkey-sandwich recipe and promotion; vendor/client questions for a corporate poultry dinner; compare whole chicken vs parts by cost; prepare and peer-evaluate poultry using selected methods (roast, bake, broil, grill, pan-fry, deep-fry, pressure-fry, poach, braise).
+- This is a genuine production and assessment task, not only a vocabulary review.
+
+## Revised QA status
+
+- Math activity pack: **text-inspected** (all 30 pages extracted; activity list and selected task details captured).
+- Recipe cards: **catalog inspected + selected recipe cards text-inspected**; not all recipe cards individually checked.
+- Equipment cards: **inventory-confirmed; visual identification pending** because OCR does not identify pictured equipment.
+- Catering activities: **text-inspected** (major sequence and Projects 1–2 instructions/evaluations captured; Project 3 detailed content pending).
+- Reviews and Applications: Chapter 13 and Chapter 14 fully text-inspected; Chapter 22 poultry review inspected. Other unit reviews remain pending.
+- MP3 audio: all matches remain pending; no track is marked content-verified.
