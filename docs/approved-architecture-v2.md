@@ -59,8 +59,8 @@ Applications may be locked until their case or role permissions allow access. Do
 
 The six recurring characters and their exact roles are inherited from the approved Master Production Plan (2026-11-29). Do not rename them, swap responsibilities or introduce substitute core heroes. Each owns their professional domain and task queue. Mara coordinates the founding team in Case 1 and leads the final critic assessment in Case 7; the other five contribute their expertise in Case 1 and take primary ownership in their designated case. During incidents they coordinate across departments. The learner performs the decision-making role within the current case, with the responsible character providing role-specific context and dialogue.
 
-| Role | Primary ownership | Cross-functional coordination |
-|---|---|---|
+| Character | Role | Responsibilities | Main cases |
+|---|---|---|---|
 | Mara Kovač | Restaurant Manager | Front of house, guests, reputation, critic | 1, 7 |
 | Luca Ferraro | Head of Procurement | Suppliers, purchasing, receiving, storage | 2 |
 | Elena Novak | Head Chef | Menu, recipes, food cost, kitchen | 3 |
