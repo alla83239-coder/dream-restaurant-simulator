@@ -178,6 +178,18 @@
     ticket.status = next;
     if (next === "assigned") ticket.assignedPersonId = command.assignedPersonId;
     if (next === "collected") ticket.handoff = { collectedAt: now(command), collectedBy: command.actorPersonId || null };
+    if (next === "served" || next === "cancelled") {
+      var parentOrder = state.orders[ticket.orderId];
+      if (parentOrder) {
+        parentOrder.lines.forEach(function (line) { if (ticket.lineIds.indexOf(line.id) >= 0) line.status = next; });
+        var activeLines = parentOrder.lines.filter(function (line) { return line.status !== "cancelled"; });
+        var servedLines = activeLines.filter(function (line) { return line.status === "served"; });
+        if (activeLines.length && servedLines.length === activeLines.length) parentOrder.status = "served";
+        else if (servedLines.length) parentOrder.status = "partially_served";
+        else if (parentOrder.lines.every(function (line) { return line.status === "cancelled"; })) parentOrder.status = "cancelled";
+        else if (next === "served") parentOrder.status = "in_progress";
+      }
+    }
     if (next === "blocked" || next === "cancelled" || next === "on_hold") ticket.blockReason = command.reason || null;
     ticket.statusHistory.push({ status: next, at: now(command), actorPersonId: command.actorPersonId || null, reason: command.reason || null });
     event(state, command, "ticket.status_changed", "ticket", ticket.id, { from: prior, to: next, reason: command.reason || null });
