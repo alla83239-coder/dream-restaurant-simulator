@@ -32,10 +32,10 @@ assert.equal(D.ticketStates.includes("quality_check"), true);
 let state = mixedOrder();
 assert.equal(Object.keys(state.orders).length, 1);
 assert.equal(Object.keys(state.stationTickets).length, 2);
-assert.deepEqual(D.getOrderTickets(state, "ord-001").map(t => t.stationType).sort(), ["bar", "kitchen"]);
+assert.equal(D.getOrderTickets(state, "ord-001").map(t => t.stationType).sort().join(","), "bar,kitchen");
 assert.equal(state.stationTickets["ticket-k-001"].orderId, "ord-001");
 assert.equal(state.stationTickets["ticket-b-001"].orderId, "ord-001");
-assert.deepEqual(state.stationTickets["ticket-k-001"].safetyFlags, ["mustard"]);
+assert.equal(state.stationTickets["ticket-k-001"].safetyFlags.join(","), "mustard");
 
 // A retry with the same idempotency key cannot create a duplicate order.
 const duplicate = D.submitOrder(state, {
