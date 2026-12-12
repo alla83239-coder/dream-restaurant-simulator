@@ -12,8 +12,14 @@
 Релиз содержит ZIP для импорта в Moodle. Исходники остаются в simulator/.
 
 ## Текущая версия
-Golden Service Quest 5.3.0 — 8 миссий, включая Final Safety Audit.
+Golden Service Quest 5.3.0 — семь кейсов кампании; в Module 1 предусмотрено восемь учебных safety-миссий, включая Final Safety Audit. Это разные уровни структуры.
 
 
 ## Архитектурная миграция v2
 Целевая модель — единый компьютерный рабочий стол ресторана с приложениями Kitchen, Dining Room, Bar, Purchasing, Inventory, People & Training, Finance, Guest Relations, Marketing и Reports. Семь кейсов развивают один ресторан и используют единое состояние заказов, запасов, персонала, финансов, инцидентов и восьми KPI. См. [Approved Architecture v2](docs/approved-architecture-v2.md). Документ фиксирует утверждённое направление; текущие приложения не считаются мигрированными до прохождения регрессионной проверки.
+
+## Техническая модель v2
+- [Approved Architecture v2](docs/approved-architecture-v2.md) — утверждённая целевая архитектура.
+- [Canonical State & Event Model v1](docs/canonical-state-event-model-v1.md) — единое состояние кампании, жизненный цикл заказа/тикетов, события, инварианты и приёмочные тесты сквозного сценария.
+
+Оба документа описывают целевую модель. Они не означают, что текущий runtime уже реализует её.
