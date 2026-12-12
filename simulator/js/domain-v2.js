@@ -163,9 +163,9 @@
     var state = copy(inputState);
     var ticket = state.stationTickets[command.ticketId];
     if (!ticket) return fail("TICKET_NOT_FOUND", "Ticket does not exist.");
+    if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
     if (!command.eventId) return fail("MISSING_EVENT_ID", "A transition requires a unique eventId.");
     if (state.eventLog.some(function (item) { return item.id === command.eventId; })) return fail("DUPLICATE_EVENT_ID", "This event ID has already been recorded.");
-    if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
     var next = command.nextStatus;
     if (!NEXT[ticket.status] || NEXT[ticket.status].indexOf(next) < 0) return fail("INVALID_TRANSITION", "Transition " + ticket.status + " → " + next + " is not permitted.");
     if (next === "at_pass" && (!ticket.qualityCheck || ticket.qualityCheck.result !== "pass")) return fail("QUALITY_GATE", "A ticket cannot reach the pass until a quality check has passed.");
@@ -201,10 +201,10 @@
     var state = copy(inputState);
     var ticket = state.stationTickets[command.ticketId];
     if (!ticket) return fail("TICKET_NOT_FOUND", "Ticket does not exist.");
+    if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
     if (ticket.status !== "quality_check") return fail("QUALITY_STAGE_REQUIRED", "Quality checks are accepted only at the quality_check stage.");
     if (!command.eventId || (command.result !== "pass" && command.result !== "fail")) return fail("INVALID_QUALITY_CHECK", "A quality check requires an eventId and pass/fail result.");
     if (state.eventLog.some(function (item) { return item.id === command.eventId; })) return fail("DUPLICATE_EVENT_ID", "This event ID has already been recorded.");
-    if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
     if (command.result === "fail" && (!command.remakeTicketId || state.stationTickets[command.remakeTicketId])) return fail("REMAKE_ID_REQUIRED", "A failed quality check requires a new, unique remake ticket ID.");
     ticket.qualityCheck = { result: command.result, criteria: copy(command.criteria || []), notes: command.notes || "", checkedAt: now(command), checkedBy: command.actorPersonId || null };
     if (command.result === "fail") {
