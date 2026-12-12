@@ -61,12 +61,12 @@ The six recurring characters retain consistent identities and professional growt
 
 | Role | Primary ownership | Cross-functional coordination |
 |---|---|---|
-| Restaurant Manager | Dashboard, business plan, finance, marketing, guest escalation, reputation | All departments; final incident authority |
-| Head Chef | Kitchen production, recipes, food quality, menu execution | Purchasing, inventory, dining room, safety |
-| Sous Chef / Kitchen Lead | Prep lists, station allocation, mise en place, timing, handoff | Head Chef, bar, dining room |
-| Restaurant Supervisor | Dining room, reservations, table plan, service team, guest communication | Kitchen pass, bar, manager |
-| Bar Manager | Bar tickets, beverage recipes, bar stock, equipment and handoff | Dining room, purchasing, inventory |
-| Purchasing & Inventory Manager | Suppliers, purchase orders, receiving, stock records, FIFO, waste | Head Chef, finance, safety |
+| Mara Kovač — Restaurant Manager | Dashboard, business plan, finance, marketing, guest escalation, reputation | All departments; final incident authority |
+| Elena Novak — Head Chef | Kitchen production, recipes, food quality, menu execution | Luca, Theo, Sara; dining room and bar during service |
+| Theo Banks — Operations Manager | Shift coordination, station allocation, mise en place readiness, service timing and cross-zone handoff | Elena, Mara, bar and dining room teams |
+| Luca Ferraro — Purchasing & Inventory Manager | Suppliers, purchase orders, receiving, stock records, FIFO, waste and supplier communication | Elena, Mara, Sara |
+| Sara Haddad — Safety & Compliance Lead | Food-safety controls, sanitation, HACCP evidence, incident investigation and corrective-action verification | All zones; immediate stop-work escalation |
+| Noah Reid — Events & Delivery Lead | Catering briefs, event logistics, dispatch, delivery and event coordination | Elena, Luca, Theo, Mara |
 
 Role-specific screens must show role-relevant tasks, authority and data. A role must not be a decorative avatar: assigning a task changes its owner/status, and the role's completion updates shared state. The manager dashboard can see all departments but must not replace the specialist workflow.
 
