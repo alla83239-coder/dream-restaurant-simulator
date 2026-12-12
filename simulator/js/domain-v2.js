@@ -189,13 +189,26 @@
     if (!ticket) return fail("TICKET_NOT_FOUND", "Ticket does not exist.");
     if (ticket.status !== "quality_check") return fail("QUALITY_STAGE_REQUIRED", "Quality checks are accepted only at the quality_check stage.");
     if (!command.eventId || (command.result !== "pass" && command.result !== "fail")) return fail("INVALID_QUALITY_CHECK", "A quality check requires an eventId and pass/fail result.");
+    if (state.eventLog.some(function (item) { return item.id === command.eventId; })) return fail("DUPLICATE_EVENT_ID", "This event ID has already been recorded.");
+    if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
+    if (command.result === "fail" && (!command.remakeTicketId || state.stationTickets[command.remakeTicketId])) return fail("REMAKE_ID_REQUIRED", "A failed quality check requires a new, unique remake ticket ID.");
     ticket.qualityCheck = { result: command.result, criteria: copy(command.criteria || []), notes: command.notes || "", checkedAt: now(command), checkedBy: command.actorPersonId || null };
-    if (command.result === "fail") ticket.status = "remake_required";
-    else ticket.status = "quality_check";
-    ticket.statusHistory.push({ status: ticket.status, at: now(command), actorPersonId: command.actorPersonId || null, reason: command.notes || null });
+    if (command.result === "fail") {
+      ticket.status = "remake_required";
+      ticket.remakeTicketId = command.remakeTicketId;
+      ticket.statusHistory.push({ status: ticket.status, at: now(command), actorPersonId: command.actorPersonId || null, reason: command.notes || null });
+      var order = state.orders[ticket.orderId];
+      var remake = { id: command.remakeTicketId, orderId: ticket.orderId, lineIds: ticket.lineIds.slice(), stationType: ticket.stationType, stationId: ticket.stationId, assignedPersonId: null, receivedAt: now(command), dueAt: ticket.dueAt, priority: ticket.priority, status: "received", statusHistory: [{ status: "received", at: now(command), actorPersonId: command.actorPersonId || null, reason: "Remake of " + ticket.id }], safetyFlags: ticket.safetyFlags.slice(), qualityCheck: null, handoff: null, incidentIds: [], remakeOf: ticket.id };
+      state.stationTickets[remake.id] = remake;
+      if (order) order.lines.forEach(function (line) { if (ticket.lineIds.indexOf(line.id) >= 0) line.ticketId = remake.id; });
+      event(state, command, "ticket.remake_created", "ticket", remake.id, { remakeOf: ticket.id, lineIds: ticket.lineIds });
+    } else {
+      ticket.statusHistory.push({ status: ticket.status, at: now(command), actorPersonId: command.actorPersonId || null, reason: command.notes || null });
+    }
     event(state, command, command.result === "pass" ? "ticket.quality_passed" : "ticket.quality_failed", "ticket", ticket.id, { criteria: ticket.qualityCheck.criteria, notes: ticket.qualityCheck.notes });
+    if (command.idempotencyKey) state.idempotency[command.idempotencyKey] = { ticketId: ticket.id, result: command.result };
     state.revision += 1;
-    return ok(state, { ticketId: ticket.id, result: command.result, status: ticket.status });
+    return ok(state, { ticketId: ticket.id, result: command.result, status: ticket.status, remakeTicketId: ticket.remakeTicketId || null });
   }
   function getOrderTickets(state, orderId) {
     return Object.keys(state.stationTickets).map(function (id) { return state.stationTickets[id]; }).filter(function (ticket) { return ticket.orderId === orderId; });
