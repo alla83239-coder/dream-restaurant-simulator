@@ -358,3 +358,32 @@ The activity pack is text-inspected across its major task sequence:
 - Equipment Cards: visual identification remains pending.
 - Module 5/6 source chapters: chapter titles inventoried; this pass inspected Reviews and Applications task sheets, not every instructional chapter page.
 - EXCELLENT! MP3 content matching remains pending.
+
+
+### CE Module 5 — remaining Reviews and Applications
+
+**Chapter 16 Seasonings and Flavorings (Unit 5.2, PDF 3 pp.; textbook pp. 427–429)**
+- Applied tasks: sensory test comparing smell/taste recognition of apple and onion with/without smell; substitute herbs/spices/condiments for salt in five dishes; standardize a five-recipe seasoning collection; compare buying a 20 oz Chinese five-spice blend for $20 with separate ingredients; team sauce creation from base sauce through seasoning selection/timing, written formula, taste test and evaluation of flavour, colour and texture.
+- Case 3: flavour profile and menu recipe development. Case 4: seasoning timing, sauce production and sensory correction. Case 2: compare blend purchase vs individual components. Do not treat the sensory exercise as a cooking production task by itself.
+
+**Chapter 17 Breakfast Cookery (Unit 5.3, PDF 3 pp.; textbook pp. 451–453)**
+- Applied tasks: develop three healthful breakfast menus with ingredients and portion sizes; decide response to eggs left overnight on a prep station; calculate bacon slice thickness for a target 50% profit margin; manage breakfast cost trade-offs; plan a breakfast for a group with menu, quantities, assigned tasks and schedule; calculate five-item menu ingredient/item/total costs; team American omelet with filling/bread choice, mise en place list, task assignment, cooking, plating and peer evaluation.
+- Case 3: breakfast menu, portioning and pricing. Case 4: egg handling decision, pre-preparation and live omelet station. Case 6: breakfast event planning and production quantities.
+
+**Chapter 18 Garde Manger Basics (Unit 5.4, PDF 3 pp.; textbook pp. 483–485)**
+- Applied tasks: calculate combined work rate for two employees cutting cheese for a banquet; compare cheese purchase options where 25% of a 1 lb block is wasted versus a fully used 16 oz shredded bag; make garnishes using five selected tools, match garnish to food and evaluate tool choice, appearance and alternatives. Additional planning task designs a nutritious salad for a defined customer group with ingredient list and rationale.
+- Case 4: cold-kitchen/garde-manger station, salad and garnish production, tool selection and presentation. Case 6: banquet cheese platter work-rate/staff scheduling and yield-aware cheese purchase. Case 2: usable yield and cost comparison.
+
+**Chapter 19 Sandwiches and Appetizers (Unit 5.5, PDF 3 pp.; textbook pp. 505–507)**
+- Applied tasks: design a workspace and production plan for 25 cold meat sandwiches across four bread types; produce quantity after comparing team workflows; create vegetarian event appetizers; calculate ingredient cost per ham-and-cheese sandwich; consider cost and portion control; choose appetizer from a constrained inventory.
+- Case 4: sandwich/appetizer station, layout, mise en place, portioning and production sequence. Case 6: picnic/catering order for 25 sandwiches, menu mix and scaled production. Case 2: ingredient cost per portion.
+
+**Chapter 20 Stocks, Sauces, and Soups (Unit 5.6, PDF 3 pp.; textbook pp. 537–539)**
+- Applied tasks: compare fresh vs barely fresh vegetables in chicken/fish stock by taste; calculate monthly cost for 60 gallons of stock using two commercial bases; compare making tomato sauce at $0.11/oz with buying at $0.08/oz for 80 oz/night; design a soup-and-sauce menu; team béchamel production with fat/flour choice, procedure, target characteristics, tasting and evaluation.
+- Case 3: menu and standardized recipe for soup/sauce; Case 4: stock/sauce production, quality control, sensory evaluation and make-vs-buy decision; Case 2: commercial stock base cost and ingredient quality at receiving.
+
+### Updated Module 5/6 Review coverage
+- Module 5 Reviews and Applications: Chapters 16–25 now **text-inspected** (10 chapter exercise sets, each 3 pages), including poultry Chapter 22 from the prior pass.
+- Module 6 Reviews and Applications: Chapters 26–29 now **text-inspected** (4 chapter exercise sets, each 3 pages).
+- This is review-task-sheet coverage only. It does not mean every instructional page in each chapter or every recipe card has been transcribed.
+- The reviewed task sheets directly support the production curriculum from cold kitchen, breakfast, stocks/sauces/soups, sandwich/appetizer, seafood, meat, poultry, grains, fruit/vegetables/legumes, yeast bread, quick bread, pastry and desserts.
