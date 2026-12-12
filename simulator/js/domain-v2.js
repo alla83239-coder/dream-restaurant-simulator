@@ -130,7 +130,7 @@
     ["kitchen", "bar"].forEach(function (stationType) {
       if (!groups[stationType].length) return;
       var ticketId = command.ticketIds && command.ticketIds[stationType];
-      if (!ticketId || state.stationTickets[ticketId]) throw new Error("A unique ticket ID is required for " + stationType + ".");
+      if (!ticketId || state.stationTickets[ticketId]) return fail("TICKET_ID_REQUIRED", "A unique ticket ID is required for " + stationType + ".");
       var ticket = {
         id: ticketId,
         orderId: order.id,
