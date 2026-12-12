@@ -270,3 +270,31 @@ The activity pack is text-inspected across its major task sequence:
 - Catering activities: **text-inspected** (major sequence and Projects 1–2 instructions/evaluations captured; Project 3 detailed content pending).
 - Reviews and Applications: Chapter 13 and Chapter 14 fully text-inspected; Chapter 22 poultry review inspected. Other unit reviews remain pending.
 - MP3 audio: all matches remain pending; no track is marked content-verified.
+
+
+### Additional Reviews and Applications — inspected task anchors
+
+**CE Module 5, Unit 5.1 / Chapter 15 Cooking Techniques (PDF 3 pp.; textbook pp. 395–397)**
+- Core classification: dry, moist and combination cooking; effects of technique, temperature and time on nutritive value, texture, colour, aroma and flavour.
+- Critical-thinking tasks diagnose tough/grey meat and limp/discoloured vegetables; select a method for extra-lean pork loin; brief staff before a food critic visit; evaluate variety of techniques on a menu.
+- Applied tasks: identify techniques in 10 recipes; calculate oil volume/container cost to fill a 60 lb fryer using density; plan a chicken meal under a 30-minute constraint; compare labour-inclusive cost of precooked vs raw chicken for 25 lb; prepare a three-course/five-item meal using dry, moist and combination methods, with ingredient lists, team workflow schedule, service and peer assessment.
+- This is a strong practical source for Case 4 first service and Case 7 integrated quality review. It directly supports a multi-station production simulator with technique choice, time constraints, prep scheduling, cook execution and sensory evaluation.
+
+**CE Module 6, Unit 6.1 / Chapter 26 Baking Techniques (PDF 3 pp.; textbook pp. 701–703)**
+- Applied tasks: write clear formula procedures for three baked goods; compare gluten levels by making the same product with two flours; calculate baker’s percentages for 100 lb of bread; form a bakeshop team (chefs/marketers/dieticians) to develop five product ideas; compare flour labels; build a baking-equipment presentation; compare shell-egg and liquid-egg cost; scale Chocolate Applesauce Cake from six to ten 9-inch cakes using baker’s percentage and measure with appropriate tools.
+- Case 3 can design and cost bakery products, but Case 4/6 must carry the actual baking production simulation (formula scaling, ingredient weighing, equipment choice, process sequence and finished-product evaluation). Case 6 applies the same controls to scaled event production.
+
+**Scope correction for the simulator**
+- Do not collapse recipe conversion, yield testing, portion control and menu costing into one generic “math” quiz. They are distinct decisions in the source materials:
+  1. recipe conversion changes total yield/portion count;
+  2. AP/EP yield testing accounts for trim loss and edible yield;
+  3. portion control governs as-served quantity and consistency;
+  4. recipe costing derives cost per portion;
+  5. menu/event pricing adds the applicable markup and non-food charges.
+- These should be separate UI workflows with linked data, so an incident (supplier price change, trim loss, over-portioning, guest-count change or equipment failure) propagates to the correct downstream calculations rather than resetting unrelated values.
+
+### Revised QA status — second pass
+- Chapter 15 Cooking Techniques Review and Applications: **text-inspected** (full 3-page exercise set).
+- Chapter 26 Baking Techniques Review and Applications: **text-inspected** (full 3-page exercise set).
+- Case 4 production tasks now have direct evidence from Chapter 15, recipe cards and the Module 5 product-group chapters; detailed product-specific chapter mapping remains in progress.
+- Baking/pastry is explicitly evidenced by Chapter 26 and the recipe-card catalogue; individual pastry production card details and the remaining Module 6 reviews still require inspection.
