@@ -54,6 +54,30 @@ let rejected = D.transitionTicket(state, {
 assert.equal(rejected.ok, false);
 assert.equal(rejected.code, "INVALID_TRANSITION");
 
+// A failed quality check preserves the failed attempt and creates a linked remake ticket.
+let failedState = mixedOrder();
+[["acknowledged", {}], ["assigned", { assignedPersonId: "person-elena" }], ["mise_en_place", {}], ["in_preparation", {}], ["quality_check", {}]].forEach((step, index) => {
+  const result = D.transitionTicket(failedState, {
+    ticketId: "ticket-k-001", eventId: "evt-fail-step-" + index,
+    nextStatus: step[0], ...step[1]
+  });
+  assert.equal(result.ok, true);
+  failedState = result.state;
+});
+const failedQc = D.recordQualityCheck(failedState, {
+  ticketId: "ticket-k-001", eventId: "evt-qc-fail", result: "fail",
+  remakeTicketId: "ticket-k-remake-001", notes: "Plating did not meet specification."
+});
+assert.equal(failedQc.ok, true);
+assert.equal(failedQc.state.stationTickets["ticket-k-001"].status, "remake_required");
+assert.equal(failedQc.state.stationTickets["ticket-k-remake-001"].status, "received");
+assert.equal(failedQc.state.stationTickets["ticket-k-remake-001"].remakeOf, "ticket-k-001");
+assert.equal(failedQc.state.orders["ord-001"].lines[0].ticketId, "ticket-k-remake-001");
+const failedPass = D.transitionTicket(failedQc.state, {
+  ticketId: "ticket-k-001", eventId: "evt-fail-pass", nextStatus: "at_pass"
+});
+assert.equal(failedPass.ok, false);
+
 // Valid kitchen lifecycle.
 const steps = [
   ["acknowledged", {}],
