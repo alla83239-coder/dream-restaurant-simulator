@@ -57,16 +57,16 @@ Applications may be locked until their case or role permissions allow access. Do
 
 ## 4. Roles and character ownership
 
-The six recurring characters retain consistent identities and professional growth. Each has a primary area and an owned task queue. During normal operation, they work within their remit; during incidents they coordinate across departments. The learner may act as the manager/decision-maker when a scenario calls for whole-restaurant coordination.
+The six recurring characters and their exact roles are inherited from the approved Master Production Plan (2026-11-29). Do not rename them, swap responsibilities or introduce substitute core heroes. Each owns their professional domain and task queue. Mara coordinates the founding team in Case 1 and leads the final critic assessment in Case 7; the other five contribute their expertise in Case 1 and take primary ownership in their designated case. During incidents they coordinate across departments. The learner performs the decision-making role within the current case, with the responsible character providing role-specific context and dialogue.
 
 | Role | Primary ownership | Cross-functional coordination |
 |---|---|---|
-| Mara Kovač — Restaurant Manager | Dashboard, business plan, finance, marketing, guest escalation, reputation | All departments; final incident authority |
-| Elena Novak — Head Chef | Kitchen production, recipes, food quality, menu execution | Luca, Theo, Sara; dining room and bar during service |
-| Theo Banks — Operations Manager | Shift coordination, station allocation, mise en place readiness, service timing and cross-zone handoff | Elena, Mara, bar and dining room teams |
-| Luca Ferraro — Purchasing & Inventory Manager | Suppliers, purchase orders, receiving, stock records, FIFO, waste and supplier communication | Elena, Mara, Sara |
-| Sara Haddad — Safety & Compliance Lead | Food-safety controls, sanitation, HACCP evidence, incident investigation and corrective-action verification | All zones; immediate stop-work escalation |
-| Noah Reid — Events & Delivery Lead | Catering briefs, event logistics, dispatch, delivery and event coordination | Elena, Luca, Theo, Mara |
+| Mara Kovač | Restaurant Manager | Front of house, guests, reputation, critic | 1, 7 |
+| Luca Ferraro | Head of Procurement | Suppliers, purchasing, receiving, storage | 2 |
+| Elena Novak | Head Chef | Menu, recipes, food cost, kitchen | 3 |
+| Theo Banks | Operations Manager | Shifts, stations, service, complaints | 4 |
+| Sara Haddad | Safety & Compliance | HACCP, fire, allergens, inspections | 5 |
+| Noah Reid | Events & Delivery | Events, logistics, packaging, delivery | 6 |
 
 Role-specific screens must show role-relevant tasks, authority and data. A role must not be a decorative avatar: assigning a task changes its owner/status, and the role's completion updates shared state. The manager dashboard can see all departments but must not replace the specialist workflow.
 
