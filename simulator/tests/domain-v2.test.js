@@ -116,7 +116,7 @@ let served = D.transitionTicket(state, {
   ticketId: "ticket-k-001", eventId: "evt-served", nextStatus: "served"
 });
 assert.equal(served.ok, true);
-assert.equal(served.state.orders["ord-001"].status, "in_progress");
+assert.equal(served.state.orders["ord-001"].status, "partially_served");
 assert.equal(served.state.orders["ord-001"].lines[0].status, "served");
 
 // Invalid order payloads fail without mutating the caller's original state.
