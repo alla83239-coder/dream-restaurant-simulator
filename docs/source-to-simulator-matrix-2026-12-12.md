@@ -298,3 +298,63 @@ The activity pack is text-inspected across its major task sequence:
 - Chapter 26 Baking Techniques Review and Applications: **text-inspected** (full 3-page exercise set).
 - Case 4 production tasks now have direct evidence from Chapter 15, recipe cards and the Module 5 product-group chapters; detailed product-specific chapter mapping remains in progress.
 - Baking/pastry is explicitly evidenced by Chapter 26 and the recipe-card catalogue; individual pastry production card details and the remaining Module 6 reviews still require inspection.
+
+
+## Third source-extraction pass — 2026-12-12
+
+### CE Module 5 — product-group Reviews and Applications
+
+**Chapter 21 Fish and Shellfish (Unit 5.7, PDF 3 pp.; textbook pp. 565–567)**
+- Review outcomes: fish composition/structure; market forms; shellfish composition/grading; mollusk and crustacean types; seafood categories; cooking methods.
+- Applied tasks: create a descriptive menu with at least two fish/shellfish dishes in each category (appetizers, soups, salads, sandwiches, entrées), identifying product and cooking method; research a culturally distinct seafood dish and its recipe/origin/service; choose a quick nutritious lunch/dinner entrée; process fish into drawn, dressed, fillets, steaks, butterflied and cubed forms; choose baking, broiling, grilling, sautéing, pan-frying or deep-frying; determine doneness; plate/garnish and peer-evaluate appearance/flavour.
+- Commercial decision task: choose market form and calculate whole-fish purchase quantity using 50% yield to obtain 10 lb salmon. Safety/quality task: respond as health inspector to poor-quality fish selection at a sushi restaurant.
+- Case 4: fish receiving/quality inspection, market-form selection, knife-processing station, method/doneness execution and plating. Case 2 may reuse the yield calculation in procurement, but fish fabrication and cooking remain production tasks.
+
+**Chapter 23 Meat Cookery (Unit 5.9, PDF 3 pp.; textbook pp. 611–613)**
+- Review outcomes: meat structure/cuts; inspection, grading, handling/storage; quality characteristics of pork/lamb/veal/beef; cooking methods and doneness.
+- Applied tasks: compare cost of pre-formed patties, ground beef and chuck including labour; solve a shortage of beef loin (5 lb normal demand, 3 lb available); plan food-safety controls for purchasing through service of beef lasagna for 100; compare portion-size reduction plus sides against purchasing additional pork loin for 80 reservations; select cut/method, cook beef dish and evaluate appearance, doneness, flavour, tenderness and juiciness.
+- Case 2: source and cost comparison including labour and yield; Case 4: meat-cut/method selection, production shortage decision, doneness, rest/portion/plate and quality evaluation. Case 6: scaled beef lasagna safety plan for 100 guests.
+
+**Chapter 24 Pasta and Grains (Unit 5.10, PDF 3 pp.; textbook pp. 633–635)**
+- Review outcomes: pasta types/quality/storage; cooking/serving pasta; rice varieties; grain types and cooking methods.
+- Applied tasks: troubleshoot cannelloni that falls apart after partial pre-cooking; select rice cooker and holding approach for 150-person banquet; compare fresh/frozen/dried linguine cost per ounce; team polenta practical with station/equipment preparation and four formula variations (stock substitution, butter, sautéed vegetables, seasoning/peppers), followed by comparison of time, difficulty, presentation and flavour.
+- Case 4: pasta/grain production, method and equipment choice, batch cooking and holding, sensory evaluation. Case 6: rice production/holding for 150-person banquet and scaled grain side dishes. Case 2: market-form cost comparison.
+
+**Chapter 25 Fruits, Vegetables, and Legumes (Unit 5.11, PDF 3 pp.; textbook pp. 667–669)**
+- Review outcomes: fruit market forms and cooking methods; vegetable purchasing/storage and dry/moist methods; legume quality, preparation and cooking.
+- Applied tasks: receiving/storage plan for potatoes, bananas, oranges, tomatoes, leafy greens, frozen corn and dried split peas; select fruit for an operation; manage holding of mashed potatoes when entrée service is delayed; estimate orange needs for 25 × 6 oz breakfast juice; compare package cost per ounce; global menu project with five dishes; compare fruit/vegetable cooking at 5, 10 and 20 minutes, charting texture, colour and flavour and evaluating operational effects.
+- Case 2: receiving, storage, market forms and cost-per-unit. Case 4: mise en place, cooking time, holding and sensory quality. Case 6: batch/portion calculation for breakfast beverage and event vegetable/fruit sides.
+
+### CE Module 6 — baking and pastry Reviews and Applications
+
+**Chapter 27 Yeast Breads and Rolls (Unit 6.2, PDF 3 pp.; textbook pp. 725–727)**
+- Review outcomes: yeast ingredient functions; dough types (including rolled-in fat); mixing methods; preparation stages; baking, cooling and storage.
+- Applied tasks: calculate discounted vs regular donut sales from total units/revenue; compare yeast purchase by usable quantity after spoilage; team soft-roll production from formula review and equipment selection through dough preparation, process observation, yeast/temperature/mixing/proofing/baking/doneness checks, serving and peer scoring for shape, volume, crumb, crust, colour, tenderness and taste.
+- Case 4: yeast dough production workflow, fermentation/proofing checkpoints, bake and quality scoring. Case 6: batch-scale rolls/breads for event service and production scheduling. Commercial yeast stock/spoilage can create an inventory decision in Case 2.
+
+**Chapter 28 Quick Breads (Unit 6.3, PDF 3 pp.; textbook pp. 743–745)**
+- Review outcomes: compare biscuit, blending and creaming methods; make biscuits, muffins and loaf quick breads; portion and bake consistently.
+- Applied tasks: diagnose adding yeast to a biscuit formula; even portioning without a scoop; compare muffin batches with no/half/double baking powder; calculate biscuit layout on a 26 × 18-inch commercial sheet with required spacing; respond to increased guests with fixed muffin ingredients; compare cost/yield of muffins and quick bread; team banana-nut bread variations using fresh/canned bananas and nuts, evaluating texture, crust, crumb, appearance and prep-time differences.
+- Case 4: formula execution, mixing method, portioning, pan loading, leavening fault and bake-quality diagnosis. Case 6: adapt quick-bread quantity to guest-count/ingredient constraints.
+
+**Chapter 29 Desserts (Unit 6.4, PDF 3 pp.; textbook pp. 775–777)**
+- Review outcomes: cookie types/mixing/panning/baking; cake types, ingredients, mixing/baking/icing; pie dough/fillings; specialty and frozen desserts.
+- Applied tasks: calculate frosting surface area for a three-layer cake; compare party dessert costs for 50 including equipment purchase (apple pie, ice cream/scoop, or chocolate mousse/whipped cream); team cream-puff production using a supplied formula (yield 25; 2 oz serving), prepare custard/pudding/fruit/ice-cream filling, fill, top, plate and evaluate flavour pairing and result.
+- Case 4: pastry/dessert production sequence, choux/cream-puff workflow, filling/topping choice and sensory evaluation. Case 3: dessert menu concept and costing. Case 6: event dessert selection and total cost including one-off equipment.
+
+### New red-team design consequences
+
+1. **Production must be represented by real station tasks.** Source labs repeatedly require teams to select a recipe/cut/method, identify equipment and smallwares, prepare mise en place, execute timed steps, test doneness, plate, and evaluate. A single multiple-choice “cooking knowledge” screen does not satisfy these outcomes.
+2. **Ingredient/product quality is an operational gate.** Fish quality, meat colour/storage, fruit/vegetable receiving condition, and legume quality are explicit source outcomes. Poor-quality delivery should trigger inspect/reject/segregate/escalate decisions before production.
+3. **Yield and labour belong in purchasing decisions.** Source tasks compare whole fish at 50% yield, patty alternatives including labour, and pork portion size versus buying extra stock. The simulator should show cost per usable portion, not compare pack prices alone.
+4. **Production incidents should be product-specific.** Examples grounded in these tasks: cannelloni breaks after partial pre-cooking; meat supply shortfall; delayed entrée with mashed potato holding; rice service for 150; muffin demand rises but ingredients are fixed; yeast/chemical leavening error; over/under-leavened muffins; pastry filling/topping mismatch. Incident consequences should follow the actual operation and not be generic random popups.
+5. **Assessment evidence should be observable.** Record processing form, method selected, timing, doneness check, batch yield, portion size, equipment, safe handling, plate quality and sensory rubric. For baking: formula, ingredient weights, dough state/proof, pan loading, bake result and product rubric.
+6. **Keep source-derived facts separate from simulator-authored fiction.** The above tasks and numerical scenarios are source-derived. Rival sabotage, equipment breakdowns, complaints and other narrative incidents are simulator design additions requested by the user; they must not be presented as textbook content.
+
+### Updated verification ledger
+- Module 5 Reviews and Applications: Chapters 21, 23, 24 and 25 **text-inspected** in full (3-page exercise sets each). Chapter 22 poultry was inspected in the preceding pass.
+- Module 6 Reviews and Applications: Chapters 27, 28 and 29 **text-inspected** in full (3-page exercise sets each). Chapter 26 baking techniques was inspected in the preceding pass.
+- Recipe Cards: catalogue and selected cards inspected; complete individual recipe-to-case mapping remains pending.
+- Equipment Cards: visual identification remains pending.
+- Module 5/6 source chapters: chapter titles inventoried; this pass inspected Reviews and Applications task sheets, not every instructional chapter page.
+- EXCELLENT! MP3 content matching remains pending.
