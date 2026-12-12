@@ -10,7 +10,10 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 
 ## Case architecture
 
-### Case 01 — The Foodservice Industry
+Case headings use the approved names from `approved-architecture-v2.md`. The parenthetical phrase preserves the earlier source-map label or source focus. This is a naming alignment only: the source titles, practical sequences and scope boundaries below remain the detailed curriculum record.
+
+
+### Case 01 — Restaurant Idea & Business Plan (source focus: The Foodservice Industry)
 **Source material**
 - Module 2 — The Foodservice Industry, Unit 2.1: Chapter 2.1 Career Options; Chapter 2.2 Foodservice Trends; Chapter 2.3 Entrepreneurship Opportunities; Chapters 2.1–2.3 Reviews and Applications.
 - `Business_Plan_Project_Template_CE.pdf`.
@@ -31,7 +34,7 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 
 **Scope boundary:** no supplier order, stock receiving, menu production, recruitment, live service or kitchen operations in Case 01.
 
-### Case 02 — The Supply Chain
+### Case 02 — Purchasing & Supply Chain (source focus: The Supply Chain)
 **Source material**
 - Module 4 — The Professional Kitchen, Unit 4.6: 4.6.2 Manage Food Cost Factors.
 - Module 1 — Culinary Safety, Unit 2: 2.3 The Flow of Food.
@@ -74,7 +77,7 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 4. Convert quantities for a changed number of covers.
 5. Test, evaluate and adapt the recipe.
 
-### Case 04 — Restaurant Opening
+### Case 04 — Restaurant Opening & First Service (source focus: Restaurant Opening)
 **Source material**
 - Module 2 — The Foodservice Industry, Unit 2.2: 2.2.1 Employability Skills; 2.2.2 Seeking Employment; 2.2.3 On the Job.
 - Unit 2.3 Customer Service: 2.3.1 Service Basics; 2.3.2 Serving Customers.
@@ -98,7 +101,7 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 
 **Current route correction:** recruitment (view 8) is explicitly part of Case 04, not Case 01.
 
-### Case 05 — Emergency Situations
+### Case 05 — Safety, Quality & Emergency Response (source focus: Emergency Situations)
 **Source material**
 - Module 1 — Culinary Safety, Unit 1: 1.1.1 Sanitation Principles; 1.1.2 Sanitation Challenges.
 - Module 1 — Culinary Safety, Unit 2: 2.1 The Safe Foodhandler; 2.2 The HACCP System; 2.3 The Flow of Food.
@@ -118,7 +121,7 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 4. Record the incident and verify safe restart.
 5. Complete multiple incident scenarios before closing the case.
 
-### Case 06 — Catering & Delivery
+### Case 06 — Catering, Events & Delivery (source focus: Catering & Delivery)
 **Source material**
 - Module 2 — The Foodservice Industry, Unit 2.1: catering opportunities and operation types; Unit 2.4 Dining Today: catering and service styles.
 - Module 4 — The Professional Kitchen: Career Spotlight — Banquets and Catering; Unit 4.1.3 Holding and Service Equipment.
@@ -140,7 +143,7 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 
 **Current route note:** catering order acceptance remains on the dedicated kitchen/catering screen (view 15), where the `CATERING_ORDERS` controls are rendered.
 
-### Case 07 — The Restaurant Critic
+### Case 07 — Full Restaurant Operation & Critical Review (source focus: The Restaurant Critic)
 **Source material**
 - Module 2 — The Foodservice Industry, Unit 2.3 Customer Service and Unit 2.4 The Dining Experience.
 - Module 3 — Quality Foodservice Practices, standards and management.
