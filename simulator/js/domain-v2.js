@@ -92,6 +92,7 @@
       return ok(state, { duplicate: true, orderId: state.idempotency[command.idempotencyKey].orderId, ticketIds: state.idempotency[command.idempotencyKey].ticketIds });
     }
     if (state.orders[command.orderId]) return fail("ORDER_ID_EXISTS", "This order ID already exists.");
+    if (state.eventLog.some(function (item) { return item.id === command.eventId; })) return fail("DUPLICATE_EVENT_ID", "This event ID has already been recorded.");
     if (!Array.isArray(command.lines) || !command.lines.length) return fail("EMPTY_ORDER", "An order must contain at least one line.");
     var lines = command.lines.map(normalizeLine);
     var seen = {};
@@ -163,6 +164,7 @@
     var ticket = state.stationTickets[command.ticketId];
     if (!ticket) return fail("TICKET_NOT_FOUND", "Ticket does not exist.");
     if (!command.eventId) return fail("MISSING_EVENT_ID", "A transition requires a unique eventId.");
+    if (state.eventLog.some(function (item) { return item.id === command.eventId; })) return fail("DUPLICATE_EVENT_ID", "This event ID has already been recorded.");
     if (command.idempotencyKey && state.idempotency[command.idempotencyKey]) return ok(state, { duplicate: true, ticketId: ticket.id, status: ticket.status });
     var next = command.nextStatus;
     if (!NEXT[ticket.status] || NEXT[ticket.status].indexOf(next) < 0) return fail("INVALID_TRANSITION", "Transition " + ticket.status + " → " + next + " is not permitted.");
