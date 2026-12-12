@@ -72,6 +72,7 @@ assert.equal(failedQc.ok, true);
 assert.equal(failedQc.state.stationTickets["ticket-k-001"].status, "remake_required");
 assert.equal(failedQc.state.stationTickets["ticket-k-remake-001"].status, "received");
 assert.equal(failedQc.state.stationTickets["ticket-k-remake-001"].remakeOf, "ticket-k-001");
+assert.equal(new Set(failedQc.state.eventLog.map(evt => evt.id)).size, failedQc.state.eventLog.length);
 assert.equal(failedQc.state.orders["ord-001"].lines[0].ticketId, "ticket-k-remake-001");
 const failedPass = D.transitionTicket(failedQc.state, {
   ticketId: "ticket-k-001", eventId: "evt-fail-pass", nextStatus: "at_pass"
@@ -115,6 +116,8 @@ let served = D.transitionTicket(state, {
   ticketId: "ticket-k-001", eventId: "evt-served", nextStatus: "served"
 });
 assert.equal(served.ok, true);
+assert.equal(served.state.orders["ord-001"].status, "in_progress");
+assert.equal(served.state.orders["ord-001"].lines[0].status, "served");
 
 // Invalid order payloads fail without mutating the caller's original state.
 const before = JSON.stringify(state);
