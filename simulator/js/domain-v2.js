@@ -215,7 +215,8 @@
       var remake = { id: command.remakeTicketId, orderId: ticket.orderId, lineIds: ticket.lineIds.slice(), stationType: ticket.stationType, stationId: ticket.stationId, assignedPersonId: null, receivedAt: now(command), dueAt: ticket.dueAt, priority: ticket.priority, status: "received", statusHistory: [{ status: "received", at: now(command), actorPersonId: command.actorPersonId || null, reason: "Remake of " + ticket.id }], safetyFlags: ticket.safetyFlags.slice(), qualityCheck: null, handoff: null, incidentIds: [], remakeOf: ticket.id };
       state.stationTickets[remake.id] = remake;
       if (order) order.lines.forEach(function (line) { if (ticket.lineIds.indexOf(line.id) >= 0) line.ticketId = remake.id; });
-      event(state, command, "ticket.remake_created", "ticket", remake.id, { remakeOf: ticket.id, lineIds: ticket.lineIds });
+      var remakeEventCommand = { eventId: command.eventId + ":remake", occurredAt: command.occurredAt, actorPersonId: command.actorPersonId, caseId: command.caseId, correlationId: ticket.orderId, causationId: command.eventId };
+      event(state, remakeEventCommand, "ticket.remake_created", "ticket", remake.id, { remakeOf: ticket.id, lineIds: ticket.lineIds });
     } else {
       ticket.statusHistory.push({ status: ticket.status, at: now(command), actorPersonId: command.actorPersonId || null, reason: command.notes || null });
     }
