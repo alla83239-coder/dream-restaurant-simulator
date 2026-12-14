@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171512">
+<title>Golden Service Quest · Kitchen Operations Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kitchen-sim-v2.css">
+</head>
+<body>
+<div id="kitchenApp" class="kitchen-shell">
+<header class="system-bar">
+  <div class="system-brand"><span class="brand-mark">DR</span><span><b>DREAM RESTAURANT</b><small>OPERATING SYSTEM · CASE 04</small></span></div>
+  <div class="system-center"><span class="system-dot"></span> Смена открыта <span class="system-sep">/</span> Пятница · Вечерняя подача</div>
+  <div class="system-right"><span class="role-chip">THEO BANKS · OPERATIONS</span><button class="icon-button" id="alertsButton" aria-label="Уведомления">♢<i id="alertCount">1</i></button><span class="system-clock" id="systemClock">18:30</span></div>
+</header>
+<div class="desktop-grid">
+<aside class="app-rail">
+  <div class="rail-label">РАБОЧИЕ ПРИЛОЖЕНИЯ</div>
+  <div class="rail-app active"><span>▦</span><b>Kitchen</b></div>
+  <div class="rail-app muted"><span>⌂</span><b>Dining</b></div>
+  <div class="rail-app muted"><span>▤</span><b>Inventory</b></div>
+  <div class="rail-app muted"><span>♙</span><b>People</b></div>
+  <div class="rail-bottom"><span class="avatar">TB</span><small>ОПЕРАЦИИ</small></div>
+</aside>
+<main class="work-area">
+  <div class="workspace-head">
+    <div><div class="eyebrow">CASE 04 · RESTAURANT OPENING & FIRST SERVICE</div><h1>Кухня <span>/</span> Операционная смена</h1><p>Первый сервис. Заказы, распределение команды, подготовка и контроль качества.</p></div>
+    <div class="shift-summary"><span>АКТИВНЫЕ ЗАКАЗЫ</span><b id="activeOrders">02</b><small>Станция горячего цеха</small></div>
+  </div>
+  <section class="incident-banner" id="incidentBanner">
+    <div class="incident-icon">!</div><div class="incident-copy"><div><span class="incident-label">НЕПРЕДВИДЕННОЕ ОБСТОЯТЕЛЬСТВО · ПРОЕКТНЫЙ СЦЕНАРИЙ</span><b id="incidentTitle">Сбой основной конфорки</b></div><p id="incidentText">Основная конфорка не держит нагрев. До начала приготовления нужно изолировать неисправное оборудование и перевести заказ на резервную станцию.</p></div>
+    <button class="btn incident-action" id="resolveIncident">Разобраться с инцидентом</button>
+  </section>
+  <nav class="view-tabs" aria-label="Разделы кухни">
+    <button class="view-tab active" data-view="board">Доска заказов <span class="tab-count">2</span></button>
+    <button class="view-tab" data-view="stations">Станции и команда</button>
+    <button class="view-tab" data-view="incident">Журнал инцидентов <span class="tab-alert">1</span></button>
+  </nav>
+  <div class="content-grid">
+    <section class="main-panel" id="mainPanel"></section>
+    <aside class="detail-panel" id="detailPanel"></aside>
+  </div>
+  <footer class="workspace-footer"><span>GOLDEN SERVICE QUEST · VERTICAL SLICE 01</span><span>Состояние сохраняется в рамках текущей демонстрационной сессии</span></footer>
+</main>
+</div>
+</div>
+<script src="kitchen-sim-v2.js"></script>
+</body></html>
