@@ -1911,3 +1911,28 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Page-level mapping is now verified for Cards 1–38, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
 - No cookware capacity, gauge, heat source, temperature or operating procedure is inferred from appearance.
 - Cards 39 onward remain pending individual page association.
+
+
+## Twenty-fifth source-extraction pass — equipment cards 39–42 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 41–44 individually inspected; printed card headings paired with their image groups.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 41 | Card 39 | A: deep rectangular roasting/braising pan with handles; B: flat baking sheet/sheet pan. | A–B align with the two images. |
+| 42 | Card 40 | A: nested stainless-steel mixing bowls; B: rectangular hotel/food pan. | A–B align with the two images. |
+| 43 | Card 41 | A: round springform cake pan; B: rectangular loaf/bread pan; C: round cake ring/pan with removable/central insert appearance. | A–C align with the three images; exact construction of C should be confirmed before describing it as a particular specialty pan. |
+| 44 | Card 42 | A: muffin pan; B: fluted tart/quiche pan; C: tube pan/angel-food cake pan. | A–C align with the three images. |
+
+### Verified simulator links for cards 39–42
+
+- **Case 3 — Menu & Recipe Development:** Cards 39–42 support choosing pans and moulds based on standardized recipe, product geometry and baking method.
+- **Case 4 — Restaurant Opening & First Service:** Cards 39–42 support hot-line and pastry-station readiness.
+- **Case 6 — Catering, Events & Delivery:** Cards 39–42 support batch bake planning and event production; pan counts and batch capacities must come from recipe yields and actual equipment inventory.
+- **Case 7 — Full Restaurant Operation & Critical Review:** Cards 39–42 support product-shape consistency, portioning and bake-result evaluation.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–42, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
+- Card 41 C retains a cautious description pending source-text confirmation.
+- Cards 43 onward remain pending individual page association.
