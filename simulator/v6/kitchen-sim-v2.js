@@ -118,14 +118,29 @@ function render(){
  $("#resolveIncident").textContent=state.incidentResolved?"Инцидент устранён":"Разобраться с инцидентом";
  $("#resolveIncident").disabled=state.incidentResolved;
  document.querySelectorAll(".view-tab").forEach(b=>b.classList.toggle("active",b.dataset.view===state.activeView));
- if(state.activeView==="board"){renderBoard();renderDetail()}else if(state.activeView==="stations")renderStations();else renderIncident();
+ if(state.activeView==="board"){renderBoard();renderDetail()}else if(state.activeView==="stations")renderStations();else if(state.activeView==="dining"&&root.GSQDiningRoomV2)root.GSQDiningRoomV2.render();else renderIncident();
 }
 document.querySelectorAll(".view-tab").forEach(b=>b.addEventListener("click",()=>{state.activeView=b.dataset.view;render()}));
 $("#resolveIncident").addEventListener("click",()=>{state.activeView="incident";render()});
 $("#alertsButton").addEventListener("click",()=>{state.activeView="incident";render()});
 function clock(){const d=new Date();$("#systemClock").textContent=d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"})}
 clock();setInterval(clock,30000);render();
-const api={getState:()=>JSON.parse(JSON.stringify(state)),recipes:RECIPES,staff:STAFF};
+function createDiningTicket(input){
+ const recipeKey=input.recipe;
+ if(!RECIPES[recipeKey])return {ok:false,error:"Неизвестная позиция меню."};
+ const quantity=Number(input.quantity);
+ if(!Number.isInteger(quantity)||quantity<1||quantity>12)return {ok:false,error:"Количество должно быть от 1 до 12."};
+ const sequence=state.tickets.reduce((max,t)=>Math.max(max,Number((t.id.match(/(\\d+)$/)||[])[1]||0)),100)+1;
+ const id="K-"+String(sequence).padStart(3,"0");
+ const orderId="ORD-"+String(sequence).padStart(3,"0");
+ const time=new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
+ const ticket={id,order:orderId,table:String(input.table||"Стол 01"),guest:String(input.guest||"Гость"),received:time,due:input.due||"18:55",priority:input.priority==="high"?"high":"normal",recipe:recipeKey,quantity,status:"received",assignee:"",step:0,mise:false,quality:null,history:[time+" · Заказ создан официантом из зала",time+" · Передан на кухню"],station:RECIPES[recipeKey].station,feedback:null,source:"dining-room",guestNote:String(input.note||"")};
+ state.tickets.push(ticket);state.selectedTicket=id;state.activeView="board";
+ log("Зал → кухня: "+orderId+" / "+id+" · "+ticket.table+" · "+RECIPES[recipeKey].name+" × "+quantity);
+ render();
+ return {ok:true,ticketId:id,orderId};
+}
+const api={getState:()=>JSON.parse(JSON.stringify(state)),recipes:RECIPES,staff:STAFF,createDiningTicket:createDiningTicket,openDining:()=>{state.activeView="dining";render()},refresh:render};
 root.GSQKitchenSimV2=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
