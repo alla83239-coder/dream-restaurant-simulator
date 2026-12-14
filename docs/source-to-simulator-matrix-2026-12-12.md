@@ -1662,3 +1662,58 @@ Additional image-bearing page ranges were opened separately to resolve equipment
 - Case 7 review: scale/portion tools, storage/holding assets and warewashing resources as evidence for waste, portion variance, holding failure and workflow bottlenecks.
 
 **Still not resolved:** precise card number and lettered callout association for every pictured object. Some image groups repeat the same asset in later pages; the equipment deck should not be imported as 1 image = 1 unique card. A card-level index requires page-by-page image association, not just asset order.
+
+
+## Seventeenth source-extraction pass — EXCELLENT! Online audio asset inventory — 2026-12-14
+
+### File verification
+
+The connected desktop folder contains all 28 expected files `EXCELLENT_Online_TR01.mp3` through `EXCELLENT_Online_TR28.mp3`. All 28 files were enumerated and probed with FFprobe. File existence, duration and byte size are confirmed; audio content has **not** been listened to or transcribed in this pass. Therefore track-topic matching remains unverified beyond worksheet references.
+
+| Track | Duration | Bytes |
+|---:|---:|---:|
+| TR01 | 1:52 | 3,596,436 |
+| TR02 | 2:07 | 4,064,871 |
+| TR03 | 1:22 | 2,621,156 |
+| TR04 | 1:54 | 3,652,381 |
+| TR05 | 2:15 | 4,316,206 |
+| TR06 | 3:24 | 6,528,121 |
+| TR07 | 1:38 | 3,120,486 |
+| TR08 | 1:14 | 2,363,976 |
+| TR09 | 2:21 | 4,526,626 |
+| TR10 | 2:01 | 3,886,181 |
+| TR11 | 0:28 | 908,571 |
+| TR12 | 1:25 | 2,717,181 |
+| TR13 | 6:32 | 12,535,111 |
+| TR14 | 3:02 | 5,810,856 |
+| TR15 | 4:13 | 8,085,561 |
+| TR16 | 2:05 | 3,990,556 |
+| TR17 | 1:42 | 3,260,766 |
+| TR18 | 3:10 | 6,071,376 |
+| TR19 | 4:52 | 9,337,215 |
+| TR20 | 3:52 | 7,405,046 |
+| TR21 | 2:49 | 5,410,056 |
+| TR22 | 1:33 | 2,983,546 |
+| TR23 | 1:29 | 2,841,596 |
+| TR24 | 1:38 | 3,128,836 |
+| TR25 | 3:09 | 6,042,151 |
+| TR26 | 2:37 | 5,010,091 |
+| TR27 | 3:56 | 7,540,141 |
+| TR28 | 2:16 | 4,358,791 |
+
+### Worksheet references to be validated against audio content
+
+Explicit worksheet track references already located:
+- M3W1 → Track 4
+- M3W2 → Track 5
+- M3W4 → Track 6
+- M4W4 → Track 8
+- M5W2 → Track 9
+- M5W3 → Track 10
+- M6W1–M6W4 → Tracks 11–14
+
+These are source worksheet pointers only. They are not yet evidence that the correspondingly numbered MP3 contains the expected dialogue, nor that the current Language Lab task matches it.
+
+### Verification limitation and next step
+
+No speech-to-text/transcription engine is installed on the connected desktop, and no audio-transcription connector is available in the current tool set. FFprobe verifies technical files and durations only; it cannot establish topic, speaker dialogue, vocabulary, answer keys or pedagogical fit. Do not mark the 28 tracks as content-verified. To complete that stage, obtain a transcription/ASR pass or provide accessible transcripts; then compare each transcript with the worksheet task and build the Language Lab activity from the actual audio, not from track numbering.
