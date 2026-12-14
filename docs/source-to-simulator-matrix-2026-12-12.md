@@ -1184,3 +1184,72 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 5 Unit 5.5.2 Sandwiches: **full instructional PDF text-inspected** (6 pages).
 - Module 5 Unit 5.5.3 Hot Appetizers: **full instructional PDF text-inspected** (4 pages).
 - This completes the detailed instructional text pass for Module 5 Units 5.1–5.5; Unit 5.6 Stocks, Sauces and Soups remains.
+
+
+## Eleventh source-extraction pass — Module 5 Unit 5.6 Stocks, Sauces and Soups — 2026-12-14
+
+### Unit 5.6.1 — Stocks
+
+**Source:** `5.6.1. Stocks.pdf`, 8 pages; textbook Chapter 20, pp. 508–515. **Status: full instructional PDF text-inspected.**
+
+- Stock is the liquid foundation for sauces and soups. Four elements: nourishing element (bones, meat/fish trimmings or vegetables), mirepoix, bouquet garni and liquid. Source gives a general ratio of 5 parts nourishing element, 1 part mirepoix, bouquet garni and 10 parts liquid; it also states liquid-to-nourishing element ratio 2:1. Keep the ratio statements attached to their respective source contexts rather than silently converting them.
+- Mirepoix usually 2 parts onion, 1 part celery, 1 part carrot. Bouquet garni is fresh herbs/vegetables tied with butcher's twine (carrot, leek, celery, thyme, parsley stems), simmered and removed.
+- Start with cold water to extract flavour and avoid cloudiness. Stock bases/concentrates save time and cost but may have weaker flavour/high salt; inspect ingredient order; improve by simmering with bones/mirepoix and adjust recipe salt.
+- White stock from chicken/beef/veal/fish bones simmered with vegetables; blanch bones optional. Brown stock from roasted beef/veal/chicken/game bones and browned mirepoix with tomato; roast at 375°F or higher over an hour; deglaze roasting pan and add liquid; do not stir brown stock (source says it clouds).
+- White stock sequence: cut bones (except chicken/fish need not be cut); rinse; cover with cold water; bring to boil then reduce to simmer; add mirepoix; skim; keep bones submerged; simmer by source timing: fish 30–45 min, chicken 3–4 h, beef/veal 6–8 h; skim and strain through china cap; cool quickly.
+- Fish stock from lean fish/shellfish bones; adding lemon/acid and reducing 50% makes stronger fumet. Vegetable stock uses vegetables/herbs/spices/water, simmer 30–45 min; avoid strongly flavoured vegetables that dominate and spinach held too long.
+- Glaze = reduced stock, concentrated/syrupy, coats spoon; reduction evaporates water; strain through chinois.
+- Cooling: Rapi-Kool/frozen cooling container, shallow container under 4 inches, or vented stockpot in circulating cold-water sink. Do not rely on refrigerator to cool hot stock. Transfer cooled stock to sealed plastic container, label/date, refrigerate/freeze. Source says improperly cooled stock can spoil in 6–8 hours; discard if uncertain.
+- Remove fat cap before reheating; source states reheat to 165°F/74°C for 15 seconds and hold at 135°F/57°C or above (source-era values; verify current local requirements before using as compliance rules).
+
+**Case mapping:** Case 2 stock-base purchasing and quality/cost; Case 3 recipe/menu stock requirements and yield; Case 4 stock production with mise en place, simmer/skim/strain/reduce; Case 5 cooling, storage, reheating and corrective action; Case 6 large-batch stock production and event prep schedule; Case 7 review clarity, flavour, yield, waste and time.
+
+### Unit 5.6.2 — Sauces
+
+**Source:** `5.6.2. Sauces.pdf`, 10 pages; textbook Chapter 20, pp. 516–525. **Status: pages 2–9 text-inspected; page 1 reading guide and page 10 review page not separately captured in this pass.**
+
+- Sauce = flavoured, thickened liquid, usually stock + thickener + seasonings/flavourings. Exceptions: béchamel (milk + thickener) and hollandaise (lemon, butter, eggs). Sauce should complement, not overpower food. Commercial bases/premade sauces offer consistency/convenience but may compromise flavour.
+- Liquid bases: white/brown stock, vinegar/tomato for acidity, milk, clarified/drawn butter.
+- Thickening agents: flour, cornstarch (about twice flour thickening power; glossy/clear), arrowroot (clearer, freeze/reheat stable), instant starches (can thicken without heat), breadcrumbs (quick but not smooth), vegetable purées (healthful; coulis = fruit/vegetable purée sauce).
+- Starch gelatinization described around 160–180°F/71–82°C. Sauce quality criteria: no lumps, no floury/pasty taste, coats back of spoon, does not break when cooked down. Reduction also thickens and concentrates flavour; strain through cheesecloth/china cap.
+- Sauce storage: usually same-day; if storing, melted butter or oiled parchment on surface; label/date/refrigerate in sealed plastic container.
+- Five mother sauces:
+  - Espagnole: thickened brown stock + tomato; demi-glace = half espagnole + half brown stock reduced by half.
+  - Tomato: tomato product + flavourings/seasonings + stock or other liquid; some variants include meat.
+  - Béchamel: milk + white roux + seasonings/flavourings.
+  - Velouté: light stock thickened with light roux; named for stock.
+  - Hollandaise: emulsified egg yolks + clarified butter + seasonings, often lemon juice.
+- Other sauces: salsa, relishes, gravy/pan gravy from deglazed meat/poultry drippings, compound butter, independent sauces (applesauce, cocktail, sweet-and-sour, barbecue).
+- Roux = cooked equal parts fat/flour by weight; may be white, blond or brown. Source master Béchamel recipe: 1 gallon yield, 2 oz serving; 4 qt milk, onion clouté, 6 oz clarified butter, 6 oz flour, salt/white pepper/nutmeg. Heat milk with clouté; make blond roux about 5–6 min; cool slightly; whisk hot milk into roux gradually; simmer about 20 min; season; strain. Source says hold 135°F+, cool to 41°F or below, label/date/refrigerate, reheat 165°F for 15 sec. Cover surface with plastic wrap when held in bain-marie to prevent skin.
+- Roux fat options: clarified butter preferred; margarine lower cost but quality varies; animal fats add flavour; vegetable oils not recommended for sauce roux; shortening neutral/high-melt and better for baking/frying. Flour starch content varies; adjust ratios if using other flour.
+- Roux should be stiff, equal fat/flour by weight, enough fat to coat starch granules. Avoid aluminium cookware; use heavy stainless steel. Avoid too high/low temperatures. White roux 4–6 min, blond 6–8 min, brown 15–20 min. Burnt roux will not thicken properly and adds bitter flavour. To avoid lumps: cold stock into hot roux, whisk briskly; or dissolve cold roux in warm/hot liquid before adding to hot stock. After sauce begins to boil, cook at least 20 min to remove floury taste. Source gives 1 lb roux per gallon for medium consistency.
+
+**Case mapping:** Case 2 compare commercial base vs scratch cost/quality; Case 3 standardized sauce recipes and menu pairing; Case 4 roux, mother sauces, reduction, emulsification, straining and finishing; Case 5 hot holding/cooling/reheating and dairy/egg handling; Case 6 scaled sauce production for banquet; Case 7 diagnose lumps, floury taste, scorching, broken emulsion and poor consistency.
+
+### Unit 5.6.3 — Soups
+
+**Source:** `5.6.3. Soups.pdf`, 8 pages; textbook Chapter 20, pp. 526–533. **Status: full instructional PDF text-inspected.**
+
+- Soups classified as clear/unthickened, thick and specialty; most begin with stock. Soup may be appetizer or main course, cup/bowl, part of lunch combo or palate-cleansing course.
+- Clear soup uses clear stock/broth and is not thickened. Broth uses simmered meat and vegetables, more flavourful than stock; vegetable soup uses seasoned clear stock/broth and may include meat, vegetables and starch.
+- Clear soup sequence: simmer/brown meat and sweat vegetables without browning; add simmering stock; simmer; skim impurities/fat; season before service.
+- Consommé: concentrated clear broth; clarify using ground meat/poultry, egg whites and other ingredients. Start with cold broth; warm gradually and stir until raft forms; egg white/meat proteins coagulate into raft trapping impurities; stop stirring and do not cover; simmer 1–1½ hours; strain through layered cheesecloth/china cap; cool/label/date/refrigerate if not immediate; remove fat after cooling.
+- Vegetable soup: cut vegetables uniformly; use vegetable stock for vegetarian soup; add vegetables according to cooking time (hard vegetables before soft leafy vegetables).
+- Thick soups use roux, cream or vegetable purée. Purée soup: sweat vegetables; add simmering stock; add starchy/dried vegetables; simmer tender but not overcooked; purée; simmer/check thickness; adjust with liquid/thickener; season. Cream soup: sweat hard vegetables; add flour to make roux; add hot stock/milk; simmer but do not boil/brown; add sachet/bouquet garni and soft vegetables; skim; purée smooth; finish with hot béchamel/cream; season.
+- Specialty soups: bisque (shellfish stock, shells used for flavour then removed, cream and roux); chowder (fish/seafood/vegetables, chunky, often potatoes, milk/cream and roux); cold soups (cooked then chilled or uncooked; dairy shortens shelf life); international soups include borscht, gazpacho, minestrone, bouillabaisse, gumbo, mulligatawny, menudo, pho, etc.
+- Dairy soups should not be held on serving line too long; make small batches to avoid curdling/spoilage. Cold cream soups: add cream after chilling, taste just before service because cold dulls flavour; thinner consistency than hot version; cold soups served in cold bowls. Uncooked cold soups best made in small batches.
+- Master recipe Beef Consommé: 50 servings × 8 oz; ground beef, tomato purée, peppercorns, bay, parsley, thyme, mirepoix, egg whites, 5 gal cold brown beef stock/broth. Combine clarifying ingredients and refrigerate 1 h; combine with cold stock; heat carefully and stir until raft forms; stop stirring; simmer 1½ h; strain through wet cheesecloth/chinois; adjust seasoning/remove fat; source holding/cooling/reheating values listed as 135°F hold, cool to 41°F or below, reheat 165°F/15 sec (verify current local requirements before compliance use).
+
+**Case mapping:** Case 3 soup menu and standardized recipe; Case 4 stocks-to-soup production, clear/consommé/cream/purée/bisque/chowder workflows; Case 5 cooling, holding, reheating, dairy and egg controls; Case 6 50-serving consommé and banquet batch planning; Case 7 evaluate clarity, texture, seasoning, batch waste and service holding.
+
+### Source-grounded incident opportunities from Unit 5.6
+- Stock: hot water starts stock and makes it cloudy; bones exposed above liquid; rolling boil/stirring clouds stock; skim not performed; brown stock bones/mirepoix not roasted; fumet not reduced; stock cooled in deep container/hot stock put directly in refrigerator; stock reheated or held incorrectly.
+- Sauces: wrong roux ratio; burnt roux; lumpy sauce from temperature mismatch; sauce tastes floury because insufficient final cooking; sauce too thick/thin; over-reduced; sauce separates/breaks; dairy/egg sauce held too long; stored sauce develops skin or contamination.
+- Soups: vegetables added in wrong order; consommé raft broken by stirring/covering; consommé remains cloudy; purée too watery/thick; cream soup boiled/browned; bisque/chowder left on buffet too long; cold soup served too warm or under-seasoned.
+- These faults derive from source processes. Rival sabotage, equipment breakdown and guest complaints remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 5 Unit 5.6.1 Stocks: **full instructional PDF text-inspected** (8 pages).
+- Module 5 Unit 5.6.2 Sauces: **pages 2–9 text-inspected**; reading guide and final review page not separately captured.
+- Module 5 Unit 5.6.3 Soups: **full instructional PDF text-inspected** (8 pages).
+- This completes the detailed instructional text pass for Module 5 Units 5.1–5.11, with the explicit partial-capture caveats above for 5.6.2 and 5.11.1.
