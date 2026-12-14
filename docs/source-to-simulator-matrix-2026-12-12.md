@@ -1829,3 +1829,35 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Card 21 C is identified as canned chafer fuel from the visible can/holder form; product specifications are not stated.
 - Scoop/ladle sizes and warewashing/holding parameters remain unverified.
 - Cards 23 onward remain pending individual page association.
+
+
+## Twenty-second source-extraction pass — equipment cards 23–30 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 25–32 inspected individually; card headings and visible images matched by page. This is a visual inventory, not an operating manual.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 25 | Card 23 | Stainless-steel hotel/steam-table food pan; size chart printed on the same page. | Pan image and chart confirmed. OCR of fractional dimensions is unreliable; do not enter sizes from OCR without checking the original chart image. |
+| 26 | Card 24 | Eight professional kitchen knives: chef’s knife, paring knife, slicer/carving knife, serrated/bread knife, utility knife, boning/fillet-style knife, cleaver/heavy knife and a curved butcher-style knife. | A–H printed. Image order is visually apparent, but letter-to-knife mapping needs a close crop of the labels/pointers before using it as a quiz key. |
+| 27 | Card 25 | Two balloon whisks of different sizes. | A–B are the visible whisk images; exact dimensions are not provided. |
+| 28 | Card 26 | A: wire cake tester/cake-checking tool; B: manual egg slicer; C: kitchen shears; D: rotary pizza cutter. | A–D align with the visible images in page order. |
+| 29 | Card 27 | A: solid spoon; B: perforated/slotted spoon; C: slotted spoon with elongated slots; D: flexible scraper/spatula; E: straight icing/palette spatula; F: offset icing/palette spatula. | Six callouts A–F are printed. Images are grouped on page; exact A–F alignment requires a crop of callout markers if used in a matching quiz. |
+| 30 | Card 28 | A: carving/serving fork; B: perforated skimmer/spider; C: spring-hinged food tongs. | A–C align with the three images in page order. |
+| 31 | Card 29 | A: meat tenderizer/mallet; B: multi-arm cake/pie divider or portion marker; C: hand brush. | A–C align with the three images. Exact intended use of B should be checked against its printed caption/source description before assigning a named function in gameplay. |
+| 32 | Card 30 | Page heading confirmed; images show additional hand tools, but the page render supplied only partial/low-resolution image content in this pass. | Do not map the individual items until a clean page render is available. |
+
+### Verified simulator links for cards 23–30
+
+- **Case 2 — Purchasing & Supply Chain:** Card 23 hotel pans support receiving/storage-container selection; size data must be taken from a verified chart, not OCR.
+- **Case 3 — Menu & Recipe Development:** Cards 24–29 support selecting knives and smallwares for standardized recipe mise en place and pastry/plating tasks.
+- **Case 4 — Restaurant Opening & First Service:** Cards 23–29 support station setup, tool allocation and production readiness. Card 26 tools may anchor pastry/pizza prep; Card 28 tools service and frying/straining; Card 29 tools meat preparation and portion presentation.
+- **Case 5 — Safety / Quality / Emergency Response:** Card 24 is a visual anchor for knife-handling and missing-tool incidents; operational safety instructions must be drawn from the safety chapter.
+- **Case 6 — Catering, Events & Delivery:** Cards 23, 27 and 28 support batch mise en place, portioning and buffet/service setup; no pan capacity or tool throughput is assumed.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–29, with Card 18 partial and Card 30 not yet resolved.
+- Card 23 size chart and Card 24/27 callout-letter associations need image-level close inspection before exact matching tasks.
+- Card 29 B retains a cautious description pending source text.
+- Card 30 requires a clean page render.
+- Cards 31 onward remain pending individual page association.
