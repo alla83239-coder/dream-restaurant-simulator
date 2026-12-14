@@ -1404,3 +1404,29 @@ Additional captured content completing the ingredient chapter:
 - Module 6 Unit 6.4.2 Cakes: **full instructional PDF text-inspected** (10 pages).
 - Module 6 Unit 6.4.2 Specialty Desserts: **full instructional PDF text-inspected** (5 pages).
 - Alongside previously reviewed 6.1.1, 6.2.2, 6.3.1–6.3.2 and 6.4.1/6.4.3, this completes the main instructional content pass for Module 6. Career Spotlight and Culinary Project files still require review.
+
+
+## Fourteenth source-extraction pass — Module 6 career and applied project — 2026-12-14
+
+### Unit 6 Career Spotlight — Baking and Pastry
+
+**Source:** `Unit 6. Career Spot. Baking and Pastry.pdf`, 2 pages; textbook pp. 778–779. **Status: full PDF text-inspected.**
+
+- Baking/pastry roles span small bakeries and large hotel/catering operations. Skills named: detail, hand-eye coordination, artistic ability, technical dough/pastry knowledge, ingredient-function knowledge, taste/smell, communication, working under pressure, organisation and inventory control.
+- Career pathways include baker's helper, apprentice, pastry cook, pastry chef, baker, production baker, confectionery food technologist, restaurant chef/line cook, chef instructor, cake decorator, production supervisor, bakery/food scientist, executive pastry chef, flavorist and district sales manager.
+- Career practice asks learner to develop/modify a sweet or savoury pie, specify filling/dough/crust/appearance, then complete a timed pie competition. Assessment criteria: visual presentation, completion within time, taste; rating scale 1–4 (Poor to Great).
+- **Case mapping:** Case 3 menu/product and role planning; Case 4 timed pastry production; Case 6 large-scale bakery/catering production roles; Case 7 quality/performance review. The timed competition rubric is a strong model for a practical assessment layer.
+
+### Unit 6 Culinary Project — Creative Desserts
+
+**Source:** `Unit 6. Culinary Project Creative Desserts.pdf`, 2 pages; textbook pp. 780–781. **Status: full PDF text-inspected.**
+
+- Project objective: research frozen dessert types, observe a pastry chef/culinary professional making them, create a frozen dessert with dramatic finished appearance, and present a report.
+- Five-step sequence: research types/process/skills and when frozen desserts are preferable to pastry desserts; plan observation questions; connect with local professional and observe; create chosen frozen dessert and prepare oral report; evaluate research depth, observation questions, speaking/listening.
+- Research outcomes include pairing frozen desserts with meals, production steps and presentation. Observation is active: listen, note, ask questions.
+- **Case mapping:** Case 3 select frozen dessert by menu and meal pairing; Case 4 execute frozen-dessert production; Case 6 frozen dessert for catered meal; Case 7 evaluate research/observation, finished appearance and presentation. It can also be a special assignment in Language Lab/culinary research, but should not replace practical production.
+
+### Updated Module 6 scope status
+- Main instructional chapters for Modules 5 and 6 have now been reviewed and mapped, including Career Spotlight and Creative Desserts.
+- Recipe Cards are still only catalogue/selected-sample inspected; systematic mapping of the full 152-page catalogue remains a separate next task.
+- EXCELLENT! MP3 content matching remains pending; worksheet track references are not treated as verified audio content.
