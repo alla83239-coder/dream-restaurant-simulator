@@ -1801,3 +1801,31 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Card 15 B, Card 16 B and the precise subtype of Card 15 A require descriptive text/operating chapter confirmation.
 - No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
 - Cards 19 onward remain pending individual page association.
+
+
+## Twenty-first source-extraction pass — equipment cards 19–22 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 21–24 were reopened individually. Card headings and image groups were inspected on the same page. One card contains several service/holding items; where a sub-item is visually ambiguous, it is described by family rather than a guessed technical name.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 21 | Card 19 | A: commercial door-type warewashing/dishwashing machine; B: commercial conveyor-style warewashing machine. | A–B align with the two images. Wash/rinse temperatures and sanitation method are not inferred. |
+| 22 | Card 20 | A: mobile steam-table/hot-food holding counter with multiple wells; B: heated pass/plate-warming or hot-holding counter; C: enclosed heated holding cabinet with tray/rack guides; D: heated serving/holding vessel shown in use with soup or sauce. | A–D are printed. The page render shows four images; exact identity of D remains broad. |
+| 23 | Card 21 | A: insulated bulk-food transport carrier; B: chafer; C: canned fuel/heat source used with a chafer. | A–C align with the three images in page order. Do not infer transport duration or safe holding limits. |
+| 24 | Card 22 | A: portion scoops/disher tools in multiple sizes; B: large ladle; C: smaller ladle. | A–C align with the three images in page order. Scoop sizes and ladle volumes are not readable/verified. |
+
+### Verified simulator links for cards 19–22
+
+- **Case 4 — Restaurant Opening & First Service:** Cards 19–20 support warewashing readiness, hot-pass organisation, plate holding and service equipment allocation.
+- **Case 5 — Safety / Quality / Emergency Response:** Card 19 is the visual anchor for warewashing-system failure; Card 20 for holding-equipment outage. Corrective procedures and required sanitation/holding parameters must be supplied from current validated standards.
+- **Case 6 — Catering, Events & Delivery:** Cards 20–21 support buffet/banquet service, hot holding, bulk-food transport and chafer setup. Any travel/holding time limits must be validated separately.
+- **Case 7 — Full Restaurant Operation & Critical Review:** Cards 19–22 support observable review of warewashing bottlenecks, pass delays, holding failures and portion variance.
+- **Case 3 / Case 4:** Card 22 links directly to recipe yield and portion controls; the simulator should let the learner choose the correct disher/ladle against a standardized portion target only after the actual size/volume data are sourced.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–22 (PDF pp. 3–24), with Card 18 still incomplete.
+- Card 20 D retains a broad label pending source-text confirmation.
+- Card 21 C is identified as canned chafer fuel from the visible can/holder form; product specifications are not stated.
+- Scoop/ladle sizes and warewashing/holding parameters remain unverified.
+- Cards 23 onward remain pending individual page association.
