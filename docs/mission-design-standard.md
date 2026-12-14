@@ -34,7 +34,7 @@ A mission must not move to implementation until its source mapping and learner-f
 
 ## Naming
 
-Use stable IDs such as `M1-M02` (Module 1, Mission 2). Store each mission in its own Markdown file under `docs/missions/module-01/`. Keep a mission index at `docs/missions/README.md`.
+Use stable IDs such as `M1-M02` (Module 1, Mission 2). Store the approved Module 1 mission source files under the root `missions/` directory, in one numbered folder per mission. Maintain the mission index at `missions/README.md`. The older proposal files formerly stored in `docs/missions/` are retained in `docs/archive/mission-drafts-2026-11/` for historical reference only.
 
 ## Content integrity
 
