@@ -39,7 +39,7 @@ function selected(){return state.tickets.find(t=>t.id===state.selectedTicket)||s
 function recipe(t){return RECIPES[t.recipe]}
 function log(message){state.events.unshift({time:new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"}),message});}
 function statusLabel(s){return ({received:"Получен",acknowledged:"Принят",assigned:"Назначен",mise_en_place:"Mise en place",in_preparation:"В работе",quality_check:"Контроль качества",at_pass:"На раздаче",collected:"Забран официантом",served:"Выдан"})[s]||s}
-function canStart(t){return !!t.assignee&&state.incidentResolved}
+function canStart(t){return !!t.assignee&&(t.recipe!=="omelet"||state.incidentResolved)}
 function renderBoard(){
  const tickets=state.tickets.map(t=>{const r=recipe(t);return `<button class="ticket-card ${state.selectedTicket===t.id?"selected":""}" data-ticket="${t.id}">
  <div class="ticket-top"><span class="ticket-id">${t.id}</span><span class="priority ${t.priority}">${t.priority==="high"?"СРОЧНО":"ОБЫЧНЫЙ ПРИОРИТЕТ"}</span></div>
@@ -59,7 +59,7 @@ function renderDetail(){
  else if(t.status==="collected") action='<div class="success-box">Официант забрал блюдо с раздачи.</div><button class="btn primary full" id="markServed">Подтвердить подачу гостю →</button>';
  else if(t.status==="at_pass") action='<div class="success-box">Блюдо принято на раздаче. Ожидается официант.</div><button class="btn primary full" id="collectByWaiter">Официант забрал заказ →</button>';
  else if(t.quality==="pass") action='<div class="success-box">Контроль качества пройден. Заказ готов к передаче на раздачу.</div><button class="btn primary full" id="toPass">Передать на раздачу →</button>'; else if(t.status==="quality_check") action=`<div class="quality-box"><b>Контроль качества</b><p>Сверьте блюдо с рецептурой, размер порции, внешний вид и выполнение модификаторов.</p><div class="quality-actions"><button class="btn primary" id="qcPass">✓ Соответствует</button><button class="btn danger" id="qcFail">↻ Нужна переделка</button></div></div>`;
- else if(t.step<r.steps.length) action=`<button class="btn primary full" id="nextStep" ${!canStart(t)?"disabled":""}>${esc(r.steps[t.step].action)} →</button>${!t.assignee?'<small class="blocked-note">Сначала назначьте ответственного.</small>':!state.incidentResolved?'<small class="blocked-note">Сначала устраните инцидент с оборудованием.</small>':""}`;
+ else if(t.step<r.steps.length) action=`<button class="btn primary full" id="nextStep" ${!canStart(t)?"disabled":""}>${esc(r.steps[t.step].action)} →</button>${!t.assignee?'<small class="blocked-note">Сначала назначьте ответственного.</small>':t.recipe==="omelet"&&!state.incidentResolved?'<small class="blocked-note">Сначала устраните инцидент с оборудованием.</small>':""}`;
  else action="";
  $("#detailPanel").innerHTML=`<div class="detail-head"><div><span class="eyebrow">TICKET DETAIL · ${t.id}</span><h2>${esc(r.name)}</h2><p>${esc(t.order)} · ${esc(t.table)} · ${esc(t.guest)}</p></div><span class="status-pill ${t.status}">${statusLabel(t.status)}</span></div>
  <div class="recipe-source"><span>РЕЦЕПТУРА</span><b>${r.source}</b><small>${r.yield} · ${r.portion}</small></div>
