@@ -1861,3 +1861,28 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Card 29 B retains a cautious description pending source text.
 - Card 30 requires a clean page render.
 - Cards 31 onward remain pending individual page association.
+
+
+## Twenty-third source-extraction pass — equipment cards 31–34 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 33–36 individually inspected; page headings and image groups paired.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 33 | Card 31 | A: set of round fine-mesh strainers/sieves in several diameters; B: conical chinois/strainer; C: handled perforated colander. | A–C align with the three visible image groups. Exact mesh grade and dimensions are not supplied. |
+| 34 | Card 32 | A: hand-operated food mill/pass-through purée mill; B: box grater. | A–B align with the two images. |
+| 35 | Card 33 | A: mechanical portion scale with removable platform/pan and counterweights; B: electronic portion scale. | A–B align with the two images. The electronic scale display shows a model-specific capacity, but do not generalize it to other scales. |
+| 36 | Card 34 | Balance/portion scale with separate weighing pans and a set of counterweights. | The printed heading is Card 34; image is clear. Lettered callouts are not legible in the returned render. |
+
+### Verified simulator links for cards 31–34
+
+- **Case 3 — Menu & Recipe Development:** Cards 31–32 support selecting straining/puréeing tools for stocks, sauces, soups and vegetable preparations; Card 33–34 support portion and recipe measurement.
+- **Case 4 — Restaurant Opening & First Service:** Cards 31–34 support prep-station readiness and tool allocation.
+- **Case 6 — Catering, Events & Delivery:** Cards 33–34 support scaling and portion control for large batches; scale calibration/operation procedures need a verified source before implementation.
+- **Case 7 — Full Restaurant Operation & Critical Review:** Cards 33–34 can support portion variance checks and actual-vs-standard comparison.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–34, with Card 18 partial, Card 30 unresolved, and Card 34 lettered callouts unresolved.
+- Do not use the single displayed electronic-scale capacity as a general specification.
+- Cards 35 onward remain pending individual page association.
