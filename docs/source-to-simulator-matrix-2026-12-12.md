@@ -432,3 +432,84 @@ The activity pack is text-inspected across its major task sequence:
 - `Culinary_Equipment_Cards.pdf`: **visual review completed for all 51 pages**; equipment families and operational case uses recorded. Exact callout-label transcription and cross-check against Unit 4.1/4.2 remain pending.
 - Equipment visual identification is now no longer wholly pending; it is **visually reviewed, label reconciliation pending**.
 - This pass does not claim that every instructional chapter in Modules 5–6 has been fully read, that all recipe cards are mapped, or that any MP3 track has been content-verified.
+
+
+## Fifth source-extraction pass — Module 5 instructional chapters — 2026-12-14
+
+### Unit 5.1 — Cooking Techniques: Dry Cooking Techniques
+
+**Source:** `5.1.2. Dry Cooking Techniques.pdf`, 7 pages; textbook Chapter 15, pp. 381–387. **Status: full PDF text-inspected.**
+
+- The source defines dry cooking as cooking without directly adding moisture; moisture from the food evaporates. Methods covered: baking, roasting, sautéing, stir-frying, pan-frying, deep-frying, grilling and broiling.
+- Baking: dry heat in a closed oven, generally uncovered; carryover cooking continues after removal, and the chapter states large products can continue cooking 5–15 minutes and gain 5–15°F. This is a timing/doneness decision, not just a definition.
+- Roasting: rack inside a pan allows air circulation; searing can be done in a pan or at 450–475°F for about 15–20 minutes before reducing to 325–350°F to finish. Basting is used for some meats. Internal temperature is checked with a thermometer; account for carryover.
+- Smoking: low heat, long cooking time and wood smoke; the chapter gives 225°F as a typical commercial-smoker temperature.
+- Sautéing: shallow pan, small amount of fat, high initial heat; avoid overcrowding because it lowers pan temperature; lower heat after surface sealing to cook through. Stir-frying uses a wok, small pieces and continuous stirring.
+- Frying: distinguishes pan-frying from deep-frying; breading/dredging/batter are separate coating workflows. Deep-frying is described at 350–375°F. The chapter explicitly teaches oil recovery time, oil degradation/quality, draining and immediate service/temporary heat-lamp holding.
+- Grilling: preheat; do not move the item immediately after placing it, to form grill marks. Griddle is a flat solid heated plate, described at about 350°F.
+- Broiling: direct heat; distance from source depends on thickness; foods usually turned once; no added cooking fat is required.
+- The chapter's practical/math anchors include carryover temperature observation, pan-frying oil volume using cylinder geometry, and method selection/technique comparison.
+
+**Case mapping and simulator implications**
+- Case 4 must offer station-level method selection, pan/oven/grill/fryer choice, preheat and loading, batch/overcrowding constraints, temperature/time, turn/stir/baste decisions, carryover and doneness checks, draining/holding/serving.
+- Case 5 should accept unsafe/failed temperature, oil-quality or holding decisions as corrective-action incidents.
+- Case 6 reuses batch capacity, fryer recovery, hot holding and event timing under scaled service.
+- Case 7 can evaluate technique diversity, quality defects and equipment bottlenecks from production records.
+- Assessment evidence: selected method and rationale; equipment; preheat/temperature; batch size; timed action sequence; doneness/thermometer check; carryover adjustment; finish/hold/service quality.
+
+### Unit 5.1 — Cooking Techniques: Moist and Combination Cooking
+
+**Source:** `5.1.3. Moist Cooking Techniques.pdf`, 7 pages; textbook Chapter 15, pp. 388–394. **Status: full PDF text-inspected.**
+
+- Moist cooking uses a liquid other than oil. Methods: boiling, blanching, parboiling, simmering, poaching and steaming. Combination methods: braising and stewing.
+- Boiling: water boils at 212°F/100°C at sea level; convection moves hot liquid upward and cooler liquid downward. Rapid movement can damage delicate foods such as fish.
+- Blanching: brief partial cook in boiling liquid followed by shocking in ice water to stop cooking. Uses include colour retention, easier peeling, precooking for freezing or faster later service, removing excess salt/blood/strong flavours. The product still needs a second cooking stage.
+- Parboiling is similar but takes longer than blanching; example given: ribs before grilling.
+- Simmering: 185–200°F/85–93°C; gentler than boiling, less shrinkage/evaporation and less breakage of fragile foods; also used to reduce liquids.
+- Poaching: 150–185°F/66–85°C in flavourful liquid, for tender/delicate foods such as fish and eggs.
+- Steaming: closed environment filled with steam; food does not touch the liquid. Pressure steaming increases temperature and speed; the source gives 10 psi/240°F and 15 psi/250°F as an example.
+- Braising: usually sear first, deglaze, add liquid to cover no more than two-thirds, cover and cook slowly (source example: 350°F oven), turning every 20–30 minutes until fork-tender; cooking liquid is strained/thickened and served with the food.
+- Stewing: sear, fully cover with liquid, simmer until tender, add vegetables partway through; smaller pieces and generally shorter cooking time than braising. Tender cuts are not suitable for stewing.
+- The chapter includes steam-burn safety guidance: open lids away from the hand/body.
+
+**Case mapping and simulator implications**
+- Case 4: distinguish boil/simmer/poach/steam; blanch-and-shock as a two-stage task; braise/stew sequencing; liquid level and timing; tenderness check; reduction and sauce finish.
+- Case 5: steam-burn prevention, temperature/time errors and safe corrective action.
+- Case 6: large-batch moist cooking, pressure-steaming and holding choices; braise/stew capacity and batch scheduling.
+- Assessment evidence: liquid and method selection; temperature range; sequence; blanch/shock state; liquid coverage; timed checks; fork-tender/doneness evidence; safe lid handling; final sauce/plate.
+
+### Unit 5.7 — Cooking Fish and Shellfish
+
+**Source:** `5.7.3. Cooking Fish and Shellfish.pdf`, 7 pages; textbook Chapter 21, pp. 558–564. **Status: full PDF text-inspected.**
+
+- Fish/shellfish methods covered: moist cooking, deep-frying, baking, sautéing, broiling and grilling; fish/shellfish may also be served raw subject to vendor quality and applicable local/state requirements.
+- The source states fish should reach 145°F/63°C for 15 seconds. Fish flakes when done and retains heat after removal, so carryover can cause overcooking. Shellfish can become dry/rubbery; clams/mussels cooked in the shell should open, and unopened shells are discarded.
+- Baking: general oven range 350–400°F; large fish more evenly at lower temperature; lean fish may need basting or sauce to avoid drying. Moist baking adds vegetables/liquid. En papillote uses parchment with fish, vegetables, herbs and butter/sauce; the source shows folding, sealing and baking until puffed/lightly browned.
+- Raw service: reputable vendors, highest-quality product, minimal handling and applicable jurisdictional rules. The source warns about parasites and contamination.
+- Broiling/grilling: high heat and quick cook; oil/butter helps prevent sticking and drying; turn thicker pieces once; avoid excessively thick steaks/whole fish under intense broiling heat; avoid overcooking.
+- Sautéing/pan-frying: pan and fat hot before adding; do not overcrowd; use enough fat for the chosen method; turn only once to reduce breakage; flour/cornmeal/breading can form crust.
+- Deep-frying: battered/breaded product; frozen breaded fish is cooked without thawing per source guidance; fat quality and safe handling are explicit. Drain and serve immediately.
+- Doneness cues: fish flakes; flesh pulls away from bones/shell, springs back when pressed and becomes opaque. For methods, surface browning/crispness is paired with juicy/tender interior.
+- Plating and garnish: contrast colour/texture with vegetables, sauces and citrus/herbs; tartar, hollandaise and caper sauces are examples.
+- Practical tasks include shrimp marinade-duration texture comparison, technique poster, seafood equipment research, and a parchment-yield calculation for en papillote.
+
+**Case mapping and simulator implications**
+- Case 2: supplier quality/reputation and receiving gate for raw-service seafood; market form and yield remain purchasing decisions.
+- Case 4: fish fabrication and cooking station; choose method by cut/fat/size; prevent pan overcrowding; perform doneness checks; discard unopened shellfish; plate/garnish.
+- Case 5: contamination/unsafe raw product, poor receiving quality, temperature deviation and hot-fat hazards; use hold/reject/escalate logic.
+- Case 6: seafood event batch planning, en papillote prep, scaled portions and service timing.
+- Assessment evidence: vendor/quality decision; product form; method; pan/batch load; time/temperature; 145°F/15-second check where applicable; visual doneness cues; carryover; shellfish discard; plate/garnish.
+
+### Source-grounded incident opportunities (not generic random popups)
+
+- Dry cooking: overloaded sauté pan loses heat; fryer recovery time causes delayed tickets; oil has darkened/off-flavour; roast continues cooking during carryover; food waits under a heat lamp and quality changes.
+- Moist/combination: delicate fish breaks in a rolling boil; blanched vegetables are not shocked; braising liquid exceeds two-thirds; stew vegetables enter too early and overcook; steam lid creates burn risk.
+- Seafood: lean fish dries from overcooking; thick fillet browns outside before centre is done; fish pan is overcrowded; shellfish fail to open; frozen breaded fish is thawed and becomes soggy; raw seafood source/handling is inadequate.
+- These incidents derive from the instructional material's process risks. Rival sabotage, equipment breakdowns and customer complaints remain simulator-authored narrative layers and must be labelled as such.
+
+### Revised verification ledger — 2026-12-14
+
+- Module 5 Unit 5.1.2 Dry Cooking Techniques: **full instructional PDF text-inspected** (7 pages).
+- Module 5 Unit 5.1.3 Moist Cooking Techniques: **full instructional PDF text-inspected** (7 pages).
+- Module 5 Unit 5.7.3 Cooking Fish and Shellfish: **full instructional PDF text-inspected** (7 pages).
+- This is not full inspection of every Module 5 chapter. Other product-group instructional chapters remain to be reviewed.
