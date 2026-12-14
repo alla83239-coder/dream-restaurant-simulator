@@ -544,3 +544,108 @@ The activity pack is text-inspected across its major task sequence:
 - A whole stuffed bird reaches target temperature in the meat but stuffing does not; learner must reject unsafe service and use separate stuffing.
 - Older/tough bird is assigned a quick dry method rather than a suitable moist/combination method.
 - These process incidents are grounded in the chapter. Sabotage, mechanical failure and customer complaints remain simulator-authored narrative additions.
+
+
+## Sixth source-extraction pass — Module 6 instructional chapter: Yeast Dough Production — 2026-12-14
+
+### Unit 6.2 — Yeast Dough Production
+
+**Source:** `6.2.2. Yeast Dough Production.pdf`, 13 pages; textbook Chapter 27, pp. 712–724. **Status: full PDF text-inspected.**
+
+#### Production sequence and process gates
+
+The source gives a 12-stage general sequence:
+1. Scaling ingredients.
+2. Mixing and kneading.
+3. Fermentation.
+4. Dividing dough.
+5. Rounding dough.
+6. Bench rest.
+7. Shaping dough.
+8. Panning dough.
+9. Final proofing.
+10. Baking.
+11. Cooling.
+12. Packaging.
+
+This sequence should be represented as a staged production workflow with checkpoints, not a single “bake bread” action.
+
+#### Mixing and dough development
+
+- Straight-dough method: all ingredients mixed together in one step; standard for basic breads.
+- Modified straight-dough method: staged additions to distribute sugars/fats more evenly; used for rich doughs.
+- Sponge method: yeast develops separately before remaining ingredients are added; two-stage method for extra leavening, flavour and lighter/airier texture. Preferment is a portion held dormant 8–24 hours and incorporated the next day.
+- Accurate scaling is critical. Weigh dense ingredients (flour, yeast, shortening, eggs, honey, malt, oil); measure milk/water by volume where specified. Weight and volume are not interchangeable.
+- Overmixing/overkneading can cause “let down”: dough becomes warm, sticky and breaks down.
+- Commercial continuous breadmaking has Pickup, Cleanup, Development and Final Clear stages. The windowpane/stretch test is used to confirm gluten development.
+- The chapter gives a target dough temperature of 80°F and a “240 Factor” for target water temperature: 240 minus flour, room and friction temperatures (with Celsius conversion where needed).
+
+#### Fermentation, portioning and shaping
+
+- Fermentation: yeast converts sugars into alcohol and carbon dioxide; trapped gas expands gluten and raises dough. Oil lightly, cover, protect from drying and proof under controlled conditions.
+- The source says dough temperature below target slows yeast; heat above 90°F accelerates fermentation. Fermentation is complete at approximately double size; finger-indentation recovery is a readiness test.
+- Punching means gently folding sides to centre and turning dough over; it equalises temperature, releases excess carbon dioxide, introduces oxygen and strengthens gluten.
+- Divide quickly by weight with a bench scraper and baker’s scale; cover remaining dough. Keep portions in the order they were rounded and shape them in the same order to maintain consistent fermentation.
+- Round into smooth balls; bench rest relaxes gluten.
+- Shape with minimal flour, keep seams tight and place seams at the bottom. Pan loaves, free-form loaves and rolls require different supports/pans. Avoid crowding rolls; formulas specify pan layout and spacing.
+
+#### Final proofing and pre-bake preparation
+
+- Final proofing is the last yeast fermentation stage after shaping and panning. Source conditions: 85–95°F and 80–90% humidity. Fully proofed items are slightly less than double in size; finger indentation should close slowly without collapse.
+- Underproofed dough is “young”; overproofed dough is “old.” Rich/sweet doughs may require shorter proofing.
+- Washes change crust colour/gloss; use pastry brush and avoid puddles/drips. Egg wash must be applied before baking, never after baking, due to food-safety risk and sogginess.
+- Slashing uses a sharp blade to vent gas from hard-crust bread; poor slashing can cause side bursts. Docking creates small holes to release steam and control excessive rise, especially in rich/rolled doughs.
+
+#### Baking, doneness, cooling and storage
+
+- Baking time/temperature depends on dough type/fermentation, richness, portion size, desired colour and pan placement/air circulation. Crowding ovens slows baking and creates uneven results.
+- Steam helps thin-crust breads form a glossy, crisp crust and supports oven spring.
+- Four baking stages: oven spring; structure develops; crust forms; finished product. The chapter describes oven spring in the first five minutes. It gives internal-temperature milestones: starch gelatinisation around 150°F, gluten setting around 165°F, alcohol evaporation by about 176°F, and finished-product internal temperature around 220°F.
+- Doneness: thump test (hollow sound) and evenly browned top/bottom. Small rolls/loaves require attention to bottom scorching.
+- Remove products from pans promptly (except well-spaced sheet-pan rolls), cool fully on racks before slicing/wrapping. Glaze some sweet products while warm.
+- Refrigeration accelerates staling. Avoid wrapping warm bread. Freeze tightly wrapped product if storing beyond one day; thin-crust bread should be paper-wrapped to avoid sogginess.
+
+#### Source recipe: Soft Rolls (master recipe)
+
+- Yield: 26 lb 15 oz (18 dozen); serving size one 2 oz roll.
+- Ingredients: 9 lb water; 1 lb dry milk solids; 1 lb granulated sugar; 8 oz compressed yeast; 14 lb bread flour; 4½ oz salt; 1 lb vegetable shortening.
+- Method: collect equipment/ingredients; scale; soften yeast in part of 78–82°F water; straight-dough mix; develop gluten to windowpane; oil and ferment; punch near double; divide with bench scraper; round; rest; shape; pan on parchment or lightly greased pans; final proof; bake at 375°F for 20 minutes or until evenly browned.
+- Chef notes: use finger indentation to test punching readiness; rolls are properly proofed when almost double or indentation closes without collapse. Butter can replace shortening; crumble/cinnamon/pecans can create variants.
+
+### Case mapping and simulator implications
+
+- Case 3: select formula/method, calculate baker’s percentage and scale batch; define yield and portion size; choose equipment and pan.
+- Case 4: full bread/roll production workflow with live station actions, scale accuracy, mixer method, gluten test, dough temperature, fermentation, punching, dividing/rounding, bench rest, shaping, panning, final proof, wash/slash/dock, oven loading, bake/doneness, cooling and service.
+- Case 5: hygiene, clean machinery, safe temperature control, raw/uncooked egg wash after baking, spoiled/rancid ingredients, process failures and corrective actions.
+- Case 6: event batch scaling, production schedule, mixer/proofer/oven capacity, pan loading, portion count, cooling, packaging and dispatch.
+- Case 7: analyse bread-quality defects and identify process-stage root causes from production evidence.
+
+### Source-grounded bread incidents and diagnostics
+
+- Formula weights are off because ingredients were measured by volume instead of weight.
+- Dough is warm/sticky and tears after overmixing (“let down”).
+- Dough does not double or proof is delayed due to low temperature; alternatively fermentation accelerates above 90°F.
+- Portions are inconsistent because dividing was not weighed or work was delayed.
+- Rolls have irregular size/colour because rounding/shaping order was not preserved or pans were crowded.
+- Seams open because they were not tight or not placed underneath.
+- Final proof is young or old; oven spring is lost or product collapses.
+- Bread bursts at the side due to missing/incorrect slashes; rich dough rises excessively without docking.
+- Egg wash is applied after baking, creating the stated food-safety risk and soggy product.
+- Oven is crowded, leading to slow/uneven baking; product is removed too early.
+- Warm bread is wrapped, or thin-crust bread is stored in plastic and becomes soggy.
+- These are process/source-derived faults. Equipment failure, sabotage and customer complaints remain narrative additions.
+
+### Required simulator evidence
+
+- Formula ID/version, ingredient weights, baker’s percentage, batch yield and portion target.
+- Mixing method, mixer attachment/equipment, dough temperature and gluten/windowpane check.
+- Fermentation/proof timestamps and volume/indentation state.
+- Portion weights, rounding/shaping order, seam state, pan type/layout.
+- Wash/slash/dock choices; oven settings/load; bake time and doneness.
+- Cooling/storage/packaging choice and final product rubric (shape, volume, crumb, crust, colour, tenderness and taste).
+
+### Revised verification ledger — 2026-12-14
+
+- Module 6 Unit 6.2.2 Yeast Dough Production: **full instructional PDF text-inspected** (13 pages).
+- Recipe Cards: this source's Soft Rolls master recipe fully captured; complete individual recipe-card mapping remains pending.
+- Module 6 Units 6.1, 6.2.1, 6.3 and 6.4 instructional PDFs remain to be inspected.
