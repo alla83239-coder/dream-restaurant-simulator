@@ -30,7 +30,7 @@ const initial={
  {id:"K-105",order:"ORD-105",table:"Стол 02",guest:"A. Clarke",received:"18:27",due:"18:42",priority:"normal",recipe:"pancakes",quantity:3,status:"received",assignee:"",step:0,mise:false,quality:null,history:["18:27 · Заказ получен"],station:"Жарочная поверхность"}
  ],
  inventory:{Eggs:18,Cheese:8,Seasoning:12,"Cooking fat":10,"Pancake batter":12,"Service garnish":8},
- events:[]
+ events:[],diningIdempotency:{}
 };
 let state=JSON.parse(JSON.stringify(initial));
 const $=s=>document.querySelector(s);
@@ -126,6 +126,7 @@ $("#alertsButton").addEventListener("click",()=>{state.activeView="incident";ren
 function clock(){const d=new Date();$("#systemClock").textContent=d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"})}
 clock();setInterval(clock,30000);render();
 function createDiningTicket(input){
+ if(input.idempotencyKey&&state.diningIdempotency[input.idempotencyKey])return {ok:true,duplicate:true,ticketId:state.diningIdempotency[input.idempotencyKey].ticketId,orderId:state.diningIdempotency[input.idempotencyKey].orderId};
  const recipeKey=input.recipe;
  if(!RECIPES[recipeKey])return {ok:false,error:"Неизвестная позиция меню."};
  const quantity=Number(input.quantity);
@@ -136,6 +137,7 @@ function createDiningTicket(input){
  const time=new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
  const ticket={id,order:orderId,table:String(input.table||"Стол 01"),guest:String(input.guest||"Гость"),received:time,due:input.due||"18:55",priority:input.priority==="high"?"high":"normal",recipe:recipeKey,quantity,status:"received",assignee:"",step:0,mise:false,quality:null,history:[time+" · Заказ создан официантом из зала",time+" · Передан на кухню"],station:RECIPES[recipeKey].station,feedback:null,source:"dining-room",guestNote:String(input.note||"")};
  state.tickets.push(ticket);state.selectedTicket=id;state.activeView="board";
+ if(input.idempotencyKey)state.diningIdempotency[input.idempotencyKey]={ticketId:id,orderId:orderId};
  log("Зал → кухня: "+orderId+" / "+id+" · "+ticket.table+" · "+RECIPES[recipeKey].name+" × "+quantity);
  render();
  return {ok:true,ticketId:id,orderId};
