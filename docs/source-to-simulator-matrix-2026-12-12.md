@@ -720,3 +720,113 @@ This sequence should be represented as a staged production workflow with checkpo
 
 - Module 6 Unit 6.3.2 Making Muffins: **full instructional PDF text-inspected** (7 pages).
 - This provides a complete quick-bread production example alongside the full yeast-dough workflow; biscuits and dessert/pastry chapters remain to be inspected.
+
+
+## Seventh source-extraction pass — Module 5 Unit 5.9 Meat Cookery — 2026-12-14
+
+### Unit 5.9.1 — Meat Basics
+
+**Source:** `5.9.1. Meat Basics.pdf`, 8 pages; textbook Chapter 23, pp. 586–593. **Status: full PDF text-inspected.**
+
+#### Meat structure and cooking implications
+- Meat is animal muscle; the source gives approximate composition: 75% water, 20% protein and 5% fat. Cooking causes water loss and shrinkage; longer cooking reduces weight, and high-temperature cooking loses more water than low-temperature cooking.
+- Fat types: marbling (within muscle; affects tenderness, taste and quality) and fat cap (outer fat; helps keep meat moist). Lean meat may need barding, larding, marinade or a small amount of pan fat.
+- Muscle fibres determine texture; coarse/large fibres are tougher, fine/small fibres more tender.
+- Connective tissue: collagen breaks down into gelatin and water during slow moist cooking; elastin does not break down and should be trimmed away.
+- Bones help identify cuts and carving. Older animals have whiter bones; younger animals redder.
+- Tenderising options in the source: sear then braise, slice thinly against the grain, grind, or use a chemical tenderizer.
+
+#### Cuts and purchasing
+- Primal cut = large primary/wholesale cut. Fabricated cut = smaller menu-sized portion cut from a primal. Whole carcass is generally unsuitable for most operations because butchery requires expensive labour/equipment/facilities and unused parts create waste.
+- Purchasing factors explicitly listed: menu/recipe fit; cooking method; price/customer affordability and operation budget; quality and value. The source recommends specifying cuts clearly and using a meat buyers guide/IMPS for consistent quality and cut; meat must come from an approved processing plant.
+- Inspection and grading are different. The U.S. inspection stamp indicates wholesomeness/fitness for consumption, not tenderness or quality. USDA grading is voluntary and evaluates quality and yield. The text lists colour, texture, firmness, marbling and animal age. Beef quality grades listed: Prime, Choice, Select, Standard, Commercial, Utility, Cutter, Canner; pork is described as not quality graded in the source; veal and lamb have their own listed grades. Prime has excellent marbling/fat cap; Choice is widely accepted; Select has little marbling. Yield grades 1–5 indicate usable meat quantity for beef/lamb, not eating quality.
+- Cross-contamination controls: store meat separately from other foods and raw meat below ready-to-eat foods; prepare in separate areas; sanitize knives and boards after each use; use ground meat more quickly due to contamination risk.
+- Fresh meat storage: 41°F/5°C or below. Wet-aged meat remains sealed until use; ground meat airtight; use trays to contain juices; raw meat on lowest shelf, ground meat below other meats.
+- Source table storage limits (refrigerator/freezer): beef roasts/steaks 2–5 days / 6–9 months; lamb roasts/steaks 2–5 days / 6–9 months; pork roasts/chops 2–5 days / 4–8 months; ground beef/lamb 1–2 days / 3–4 months; pork sausage 1–2 days / 2 months. These are source-era textbook values; treat as historical instructional data and verify current local regulatory limits before live compliance use.
+
+**Case mapping**
+- Case 2: choose primal/fabricated form by menu, method, price, quality, usable yield and operation capability; specify purchase order; distinguish inspection stamp from quality grade; compare quality and yield grades; assess supplier/processing source.
+- Case 4: meat receiving and storage; identify quality/spoilage; separate raw/ready-to-eat storage; choose cut and tenderising approach; avoid waste and shrinkage.
+- Case 5: cross-contamination, spoilage, storage-temperature deviation, unsafe handling and corrective action.
+- Case 7: analyse yield loss, shrinkage, waste, quality/cost trade-offs and purchasing decisions.
+
+### Unit 5.9.2 — Meat Cuts
+
+**Source:** `5.9.2. Meat Cuts.pdf`, 10 pages; textbook Chapter 23, pp. 594–603. **Status: full PDF text-inspected.**
+
+#### Pork
+- Five primal cuts: loin, picnic shoulder, Boston butt, belly, fresh ham.
+- Loin: tenderloin (most tender), chops (centre cut preferred), back ribs; multiple cooking methods.
+- Picnic shoulder: lower foreleg, higher fat, suitable for roasting; can be smoked/boned and sautéed, braised or stewed.
+- Boston butt: upper shoulder, fatty/meaty; steaks/chops or boned/smoked.
+- Belly: high fat, low lean meat; spareribs; remainder used for bacon.
+- Ham: hind leg, large muscle/low connective tissue; bone-in/boneless/shank-off; shank is ham hock.
+- Pork quality: light pink to red, white fat, no odour; brown/green/purple colour, spots, slime or bad odour indicate spoilage.
+- Source states about 70% of pork carcass is processed before reaching foodservice. Curing uses salt, sugar, spices/flavourings and nitrites; methods include dry cure, pickle/brine cure, injection cure and sugar cure. Smoking uses fragrant hardwood smoke. Irradiation is described as delaying spoilage and improving safety but never replacing handling/sanitation.
+
+#### Lamb
+- Lamb = sheep under one year; older sheep meat is mutton and usually tougher.
+- Primal cuts: shoulder, shank/breast, rack/rib, loin, leg.
+- Shoulder is difficult to fabricate due to bones/muscles; stew or grind. Breast braised; foreshank can be entrée. Rack includes eight ribs; fabricated rack/rib chops. Loin is tender; roasts/chops. Leg may be split/boned, roasted or braised; steaks, diced stew or ground patties.
+- Quality: pinkish to deep red, firm, fine texture, some marbling; brown, slimy or strange odour indicates spoilage.
+- Storage source limits: 2–5 days refrigerated at 41°F/5°C or below; 6–9 months frozen at 0°F/–18°C or below.
+
+#### Veal
+- Veal = calves under nine months. Primal cuts: shoulder, foreshank/breast, rack, loin, leg.
+- Shoulder steaks/chops less tender than loin; braise/stew. Foreshank/breast includes bones/cartilage. Rack is small, tender and expensive; whole/half rack, rib-eye/chops. Loin yields tenderloin, medallions and chops. Leg yields scallops/cutlets or whole-cooked leg.
+- Quality: firm texture, light pink, little fat; sticky texture or odd smell indicates spoilage.
+
+#### Beef
+- Five primal regions in the source: chuck; brisket/plate/flank; rib; loin; round.
+- Chuck (shoulder) is flavourful/tough; ground chuck, stew, cube steak, short ribs, rib pot roast; moist/combination methods.
+- Brisket can be cured as corned beef/pastrami; shank used for stocks/consommés/soups. Plate yields short ribs/skirt steak. Flank is tough but flavourful; London broil/flank steak or ground.
+- Rib yields rib-eye roast/steaks, rib roast, ribs. Short loin contains tender/expensive cuts: club, porterhouse, T-bone, filet mignon, strip loin. Sirloin yields roast/steaks. Round (hind leg) includes eye/outside/top/bottom round, knuckle and shank; tougher bottom round for stew/braising, top round is more tender and often roasted.
+- The chapter uses illustrated foodservice cut posters; these are suitable as visual recognition assets only when labels are verified against the chapter.
+
+**Case mapping**
+- Case 2: purchase form and cut by menu/method, cost, yield and quality; whole vs portioned; source/quality check; storage life and rotation.
+- Case 3: menu engineering by cut, tenderness, flavour, cooking method and price.
+- Case 4: practical fabrication/portioning and method match; e.g. chuck/round moist or combination cookery vs tenderloin/loin high-heat cookery.
+- Case 5: receiving and spoilage rejection; raw meat handling and protective cut-resistant gloves where appropriate.
+- Case 6: choose cuts for batch/event menus and compare yield/cost/labour.
+- Case 7: review waste, yield, menu mix and meat purchasing economics.
+
+### Unit 5.9.3 — Principles of Cooking Meat
+
+**Source:** `5.9.3. Principles of Cooking Meat.pdf`, 7 pages; textbook Chapter 23, pp. 604–610. **Status: full PDF text-inspected.**
+
+- Method must match tenderness/connective tissue. Dry heat firms proteins but does not break down connective tissue; moist heat helps collagen break down and tenderises tougher cuts.
+- High heat can toughen proteins/dry meat over time; broiling/grilling suit tender cuts such as tenderloin/strip steaks. Low heat/moist heat suits large/tougher cuts such as top round. High-fat meat generally needs no added fat; lean meat may need barding/larding/marinade or pan fat.
+- Roasting: dry hot air, uncovered/no added liquid; season ahead; fat side up; baste with juices/stock; bard lean meat and remove fat near end to brown. Seasoning/salt does not penetrate during roasting; trim heavy fat, season several hours ahead, season again after cooking and season juices. Deglaze pan drippings for gravy.
+- Rest meat before carving so juices redistribute; carve against the grain or meat becomes tough/stringy.
+- Maillard reaction: browning/flavour/colour/texture development; source says sear/pan-fry above 285°F and lists nonacidic environment (pH >7), protein/amino acids and meat carbohydrates as conditions.
+- Broiling/grilling: high temperature/short time; tender cuts; thicker cuts need longer; use different grill heat zones; crosshatch marks by rotating 90 degrees. Barbecue is low and slow. Source says menus serving rare meat should warn customers of risk.
+- Sauté: tender/thin cuts, little hot fat, heat pan before fat, avoid overcrowding, move/turn minimally; dry marinated meat before cooking to brown. Pan-fry: moderate hot fat, often bone-in or breaded; lower heat if needed to cook through without burning.
+- Braise: brown first, partially cover with liquid and cook until tender. Stew: liquid completely covers meat; both finish by simmering. Pat dry, flour immediately before browning if desired, do not add excess salt before browning, use only necessary liquid, cook to fork-tender.
+- Doneness factors: method, size/type, internal temperature, colour, time. Thermometer should enter at angle into thickest part, away from fat and bone; clean/sanitise after each use. Source-era targets: pork 145°F/63°C for 15 seconds; steaks/chops 145°F/63°C for 15 seconds; ground beef 155°F/68°C for 15 seconds. The source instructs checking local/state guidelines; these textbook targets must not be presented as current legal advice without verification.
+- Colour descriptions for rare, medium rare, medium, medium well, well done are included, but colour is not a substitute for internal temperature.
+- Source review asks learners to demonstrate doneness, create a cooking guide, research sous vide, conduct Maillard sensory observation and convert pork/ground-beef temperatures between °F and °C.
+
+**Case mapping**
+- Case 3: recipe/method selection by cut and tenderness; sauce/accompaniment planning.
+- Case 4: full meat station execution: cut, trim, season/marinade, method, equipment, temperature, timing, rest, carve, sauce/plate.
+- Case 5: internal-temperature verification, cross-contamination, thermometer sanitation, undercooked meat response.
+- Case 6: scaled meat production, batch schedule, cut/yield and holding decisions.
+- Case 7: analyse tough/dry/greasy/uneven meat, shrinkage, overcooking and method mismatch.
+
+### Source-grounded meat incident opportunities
+- Tenderloin/strip steak is assigned slow moist cooking; tough collagen-rich chuck/round is grilled quickly; learner must correct the method/cut mismatch.
+- High-fat meat is cooked with unnecessary added fat and becomes greasy; lean veal is cooked without protection and dries out.
+- Roast is carved immediately or along the grain and becomes dry/stringy.
+- Marinated meat is put wet into a hot pan and fails to brown; sauté pan is overcrowded; oil/fat burns.
+- Braise is flooded like a stew or stew is under-covered; wrong cut or insufficient simmering leaves meat tough.
+- Raw meat drips onto ready-to-eat food; ground meat is stored above whole cuts; storage temperature/age exceeds source limits.
+- Receiving accepts meat with spoilage signs or mistakes inspection stamp for quality grade.
+- These are process/source-derived. Sabotage, mechanical breakdown and guest complaints remain simulator-authored narrative incidents.
+
+### Revised verification ledger — 2026-12-14
+- Module 5 Unit 5.9.1 Meat Basics: **full instructional PDF text-inspected** (8 pages).
+- Module 5 Unit 5.9.2 Meat Cuts: **full instructional PDF text-inspected** (10 pages).
+- Module 5 Unit 5.9.3 Principles of Cooking Meat: **full instructional PDF text-inspected** (7 pages).
+- Meat cuts posters are present in the source; use as visual assets only after matching the diagram labels.
+- Regulatory/temperature/storage values in this textbook are source-era content; verify against current local requirements before using them as compliance rules.
