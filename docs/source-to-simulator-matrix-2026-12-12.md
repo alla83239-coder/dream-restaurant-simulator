@@ -1775,3 +1775,29 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Card 10 item B and Card 14 item B retain deliberately broad labels pending source text confirmation.
 - No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
 - Cards 15 onward remain pending individual page association.
+
+
+## Twentieth source-extraction pass — equipment cards 15–18 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 17–20 were reopened individually. Card headings and image groups are associated by page. Where an image does not establish a precise appliance subtype, the label remains broad.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 17 | Card 15 | A: double-compartment commercial steam-cooking cabinet (Cleveland unit); B: commercial oven with stacked/deck-style baking chambers. | A–B align with the two page images. Exact cooking mode of A and oven subtype of B need confirmation from the card text/operating chapter. |
+| 18 | Card 16 | A: large commercial steam-jacketed kettle with hinged lid; B: large powered commercial mixing/cooking vessel mounted on a stand. | A–B align with the two images. Do not assign exact product type or batch capacity to B from the image alone. |
+| 19 | Card 17 | A: mobile double-deck commercial oven cabinet; B: double-deck commercial deck oven. | A–B align with the two images. Exact heat source and internal configuration are not established by the photographs. |
+| 20 | Card 18 | Hobart commercial food-waste disposer/processing unit is visible. | The printed page includes A and B markers, but only one image was returned in the page render. The second callout/image association is unresolved; do not mark the card complete. |
+
+### Verified simulator links for cards 15–18
+
+- **Case 4 — Restaurant Opening & First Service:** Cards 15–17 add steam-cooking, large-vessel and baking-oven resources to opening-readiness and station-allocation scenarios.
+- **Case 5 — Safety / Quality / Emergency Response:** Card 18 may support a waste-disposal equipment scenario only after the second callout and safe-use procedure are verified. No learner task should teach operation from this photograph alone.
+- **Case 6 — Catering, Events & Delivery:** Cards 15–17 support large-batch steam cooking and bakery production planning; no capacity or throughput assumptions are permitted without technical specifications.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–17 (PDF pp. 3–19), with partial image identification for Card 18 (PDF p. 20).
+- Card 18 is explicitly incomplete because one of its two callouts was not visible in the returned page render.
+- Card 15 B, Card 16 B and the precise subtype of Card 15 A require descriptive text/operating chapter confirmation.
+- No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
+- Cards 19 onward remain pending individual page association.
