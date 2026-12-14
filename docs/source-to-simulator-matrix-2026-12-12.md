@@ -1936,3 +1936,28 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Page-level mapping is now verified for Cards 1–42, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
 - Card 41 C retains a cautious description pending source-text confirmation.
 - Cards 43 onward remain pending individual page association.
+
+
+## Twenty-sixth source-extraction pass — equipment cards 43–46 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 45–48 inspected individually; card headings and visible images paired.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 45 | Card 43 | A: vegetable/potato peeler; B: channel knife; C: citrus zester; D: melon baller. | A–D align with four visible tools in page order. |
+| 46 | Card 44 | A: paring knife; B: garnishing/vegetable-cutting tool with shaped blade; C: small utility/paring knife. | A–C align with the three images; B's exact tool name should be checked against the card caption before a named quiz item. |
+| 47 | Card 45 | Mobile heated holding/transport cabinet with shelves and tray guides. | Page heading and image confirmed. Exact holding temperature, capacity and whether the model is heated or temperature-controlled in another way require source text. |
+| 48 | Card 46 | A: powered commercial bread slicer; B: commercial bread slicer/portioning machine of a different configuration. | A–B align with the two visible machines. Exact cut thickness, loaf size and throughput are not supplied. |
+
+### Verified simulator links for cards 43–46
+
+- **Case 3 — Menu & Recipe Development:** Cards 43–44 support selecting garnish, fruit/vegetable preparation and precision knife tools.
+- **Case 4 — Restaurant Opening & First Service:** Cards 43–46 support prep-station readiness, bread service and holding/transport equipment checks.
+- **Case 5 — Safety / Quality / Emergency Response:** Cards 44 and 46 can anchor knife/slicer safety incidents, but safety procedures must come from the safety chapter, not inferred from images.
+- **Case 6 — Catering, Events & Delivery:** Card 45 supports equipment planning for off-site holding/transport; Card 46 supports bread production/service workflow. Do not assign safe holding limits or machine throughput without source specifications.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–46, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
+- Card 45 operating mode and Card 46 machine specifications remain unverified.
+- Cards 47 onward remain pending individual page association.
