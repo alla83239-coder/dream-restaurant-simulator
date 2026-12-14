@@ -1961,3 +1961,31 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Page-level mapping is now verified for Cards 1–46, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
 - Card 45 operating mode and Card 46 machine specifications remain unverified.
 - Cards 47 onward remain pending individual page association.
+
+
+## Twenty-seventh source-extraction pass — equipment cards 47–49 and deck endpoint — 2026-12-14
+
+**Method:** PDF pages 49–51 inspected individually. The file ends on PDF page 51 with printed Card 49; no Card 50 or 51 heading appears in the supplied 51-page PDF. This resolves the deck endpoint: 49 numbered equipment cards, not 51.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 49 | Card 47 | A: pastry brushes in two sizes; B: rotary dough docker; C: disposable piping bags; D: assortment of piping tips/nozzles. | Four callouts A–D are printed, but the rendered images include additional white plastic tools in the same page. Treat the above as a visual family identification; exact callout-to-image order needs a close crop. |
+| 50 | Card 48 | A: fluted/textured rolling pin; B: plain rolling pin; C: bench/dough scraper; D: pastry/dough board. | Four image groups are visible; A–D mapping is broadly consistent with page layout, but exact pointer alignment should be checked before using a letter quiz. |
+| 51 | Card 49 | A–K: collection of baking tins, pans, moulds, cutters and small baking vessels. Visible examples include sheet pan, fluted tart pan, tube pan, springform pan, muffin pan, fluted moulds, ramekin/custard cup, round cutter/ring and square cutter/frame. | Eleven callout letters A–K are printed. The image is a multi-item catalogue; exact letter-to-item matching requires a page crop/close inspection and should not be guessed from OCR order. |
+
+### Verified simulator links for cards 47–49
+
+- **Case 3 — Menu & Recipe Development:** Cards 47–49 support pastry mise en place, dough handling, piping/decorating and selection of baking moulds for the standardized product.
+- **Case 4 — Restaurant Opening & First Service:** Cards 47–49 support pastry-station readiness and tool allocation.
+- **Case 6 — Catering, Events & Delivery:** Cards 47–49 support batch pastry production, product shaping and event dessert presentation.
+- **Case 7 — Full Restaurant Operation & Critical Review:** Cards 47–49 support evaluation of shape consistency, dough handling, portioning and finished-product presentation.
+
+### Deck completion status and limits
+
+- All printed card headings in the supplied PDF have now been located: Cards 1–49 across PDF pages 3–51.
+- The PDF contains 49 numbered equipment cards; the file's 51 total pages include front matter.
+- Card 18 remains partial (one callout/image not visible in the returned render).
+- Card 30 remains unresolved (image page render insufficient).
+- Exact letter-to-image matching still requires close crops for Cards 6, 18, 24, 27, 30, 34, 47, 48 and 49; no letter labels are invented.
+- Card 23 size chart, Card 33 scale capacity and other tiny printed values must be checked directly from high-resolution page images before being encoded as data.
+- This pass completes the **page-level visual inventory** of the equipment deck; it does not yet complete operational specifications, safety procedures, equipment-to-recipe crosswalk or interactive implementation.
