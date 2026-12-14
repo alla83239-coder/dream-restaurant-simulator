@@ -1886,3 +1886,28 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Page-level mapping is now verified for Cards 1–34, with Card 18 partial, Card 30 unresolved, and Card 34 lettered callouts unresolved.
 - Do not use the single displayed electronic-scale capacity as a general specification.
 - Cards 35 onward remain pending individual page association.
+
+
+## Twenty-fourth source-extraction pass — equipment cards 35–38 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 37–40 inspected individually and paired with printed card headings.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 37 | Card 35 | A: graduated liquid measuring cups in multiple sizes; B: metal measuring cup; C: nested measuring spoons. | A–C align with the three image groups. Exact capacities are not transcribed from this image. |
+| 38 | Card 36 | A: large stockpot; B: smaller stockpot/large cooking pot. | A–B align with the two images. No capacity values assigned. |
+| 39 | Card 37 | A: saucepan; B: sauté pan/straight-sided frying pan. | A–B align with the two images. |
+| 40 | Card 38 | A: wok; B: heavy skillet/frying pan. | A–B align with the two images. |
+
+### Verified simulator links for cards 35–38
+
+- **Case 3 — Menu & Recipe Development:** Card 35 supports ingredient measurement for standardized recipes and baking formulas; Cards 36–38 support cookware selection by recipe technique.
+- **Case 4 — Restaurant Opening & First Service:** Cards 35–38 support mise en place and hot-line station equipment allocation.
+- **Case 6 — Catering, Events & Delivery:** Cards 35–36 support batch measurement and vessel selection; capacities and batch limits must be sourced separately.
+- **Case 7 — Full Restaurant Operation & Critical Review:** Card 35 supports measurement/recipe compliance checks; Cards 36–38 support method-to-pan matching.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–38, with Card 18 partial, Card 30 unresolved, and Cards 24/27/34 callout associations still needing close inspection.
+- No cookware capacity, gauge, heat source, temperature or operating procedure is inferred from appearance.
+- Cards 39 onward remain pending individual page association.
