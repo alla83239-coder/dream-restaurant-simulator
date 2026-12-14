@@ -1717,3 +1717,31 @@ These are source worksheet pointers only. They are not yet evidence that the cor
 ### Verification limitation and next step
 
 No speech-to-text/transcription engine is installed on the connected desktop, and no audio-transcription connector is available in the current tool set. FFprobe verifies technical files and durations only; it cannot establish topic, speaker dialogue, vocabulary, answer keys or pedagogical fit. Do not mark the 28 tracks as content-verified. To complete that stage, obtain a transcription/ASR pass or provide accessible transcripts; then compare each transcript with the worksheet task and build the Language Lab activity from the actual audio, not from track numbering.
+
+
+## Eighteenth source-extraction pass — equipment cards 1–6 page-level mapping — 2026-12-14
+
+**Method:** Reopened PDF pages 3–8 individually (PDF page numbers; cover and copyright pages precede the cards). The card heading and its image(s) were inspected together. This closes the initial page-association gap for six cards only; it is not a full-deck index.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 3 | Card 1 | A: commercial twin coffee-brewing/urn system; B: insulated hot-beverage dispenser with two taps; C: batch coffee brewer with thermal server. | A–C correspond to the three visible images in page order. Use as beverage-station identification; do not infer capacity or brew settings. |
+| 4 | Card 2 | A: dial-probe food thermometer and digital probe thermometer; B: covered food pans/inserts; C: graduated food-storage/measuring containers, including bucket-style and rectangular containers. | A–C correspond to the visible groups in page order. Thermometer calibration/use and container capacities are not specified by the images. |
+| 5 | Card 3 | Wire dry-storage shelving, including a general-purpose shelf unit and a can/food-product rack. | The page heading is confirmed; OCR does not expose lettered callouts. Identify only the visible shelving/rack family. |
+| 6 | Card 4 | Mobile ingredient bins on casters, including open-top bins with lids and a drain-equipped bin. | Page-to-card match confirmed. Do not infer food-contact rating or capacity. |
+| 7 | Card 5 | Four commercial cold-storage cabinets: a single-door reach-in cabinet, a multi-door cabinet, an undercounter two-door cabinet, and a wheeled multi-door cabinet. | A–D are printed on the page; images are present as a group. Exact refrigeration/freezer subtype and temperature range are not legible/verified, so retain the neutral “commercial cold-storage cabinet” label. |
+| 8 | Card 6 | Commercial powered food slicer with carriage, blade guard/cover and thickness adjustment visible. | A–D are printed as callouts, but the precise letter-to-component mapping is not legible from the rendered page. Do not build component-label quiz options until those pointers are resolved. |
+
+### Verified simulator links for cards 1–6
+
+- **Case 2 — Purchasing & Supply Chain:** Card 3 dry-storage shelving, Card 4 mobile ingredient bins, Card 5 cold-storage cabinets, Card 2 thermometers and food-storage containers. Learner actions: select an appropriate storage resource, place accepted stock into a storage zone, and use a thermometer as a verification instrument only after the actual source procedure is supplied.
+- **Case 4 — Restaurant Opening & First Service:** Card 1 beverage equipment for beverage-station readiness; Card 6 slicer for prep-station readiness; Card 2 thermometer for production checks; Cards 3–5 for storage readiness.
+- **Case 5 — Safety / Quality / Emergency Response:** Card 2 thermometer and Cards 3–5 storage assets support inspection/segregation and temperature-control scenarios. Do not encode numeric safety limits from these images.
+- **Case 6 — Catering, Events & Delivery:** Card 1 beverage service and Cards 2/4 storage/transport containers may be used as equipment-selection prompts only; transport suitability and holding limits require source evidence beyond the pictures.
+
+### Limits
+
+- This page-level index covers Cards 1–6 only (PDF pp. 3–8). Cards 7 onward remain pending individual page association.
+- Card 6 callout letters A–D have not been decoded to specific slicer components.
+- No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
+- The previous family-level visual inventory remains valid as a visual family inventory, but must not be treated as a completed card-by-card mapping.
