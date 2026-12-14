@@ -1637,3 +1637,28 @@ Reopened the previously truncated card windows directly from the PDF:
 - Equipment families above visually confirmed at family level.
 - Exact card-number/image mapping, ambiguous cabinet identities, manufacturer/model details, capacities, operating procedures and safety specifications remain unverified.
 - No learner-facing equipment identification quiz or production UI has been implemented in this pass.
+
+
+### Detailed visual inventory addendum — page-range image inspection
+
+Additional image-bearing page ranges were opened separately to resolve equipment families that were not visible in the first flattened asset batch.
+
+**Commercial production and service equipment visually confirmed:**
+- Double-stack/rack ovens and commercial deck/stack ovens.
+- Commercial slicer and mixer/food-processing equipment.
+- Commercial dishwasher/warewashing machines (including a conveyor-style unit).
+- Steam-table/hot-food service counter, hot pass/plate-warming or holding equipment, mobile heated/insulated transport carriers and chafer.
+- Scoops/disher tools in multiple sizes and ladles in more than one bowl size.
+- Mechanical portion scale with weights; liquid measuring pitchers; dry measuring cups/spoons; large stockpots, saucepans, sauté pans, wok, skillet, roasting/braising pan, sheet pans and mixing bowls.
+- Hotel/steam-table pans, springform pan, loaf pan, muffin pan, tart pan, tube pan, ramekins/custard cups, sieves/strainers and pastry molds/cutters.
+- Hand tools: vegetable peeler, channel/zest tools, melon baller, paring/utility knives, pastry wheel/cutter, dough docker, pastry brushes, piping bags and tips, rolling pins (including textured pin), bench scraper/dough scraper, cake/portion cutters and related pastry tools.
+
+**Cross-links strengthened:**
+- Case 2 receiving/storage: calibrated portion scale, measuring vessels, ingredient bins, dry-storage shelves and cold storage.
+- Case 3 recipe standardization: scale, dry/liquid measures, measuring spoons, scoops, ladles and pans/molds used by the standardized formula.
+- Case 4 production: slicer, mixer/attachments, processor, ranges, fryer, griddle, ovens, dishwasher, hot pass and service holding.
+- Case 5 sanitation/food safety: warewashing equipment, thermometers, food pans/containers and storage equipment; actual sanitation parameters must come from the applicable source/regulation, not inferred from the image.
+- Case 6 catering: hotel pans, chafer, steam table, insulated carriers, mobile carts, scoops/ladles, rack ovens and large-batch vessels.
+- Case 7 review: scale/portion tools, storage/holding assets and warewashing resources as evidence for waste, portion variance, holding failure and workflow bottlenecks.
+
+**Still not resolved:** precise card number and lettered callout association for every pictured object. Some image groups repeat the same asset in later pages; the equipment deck should not be imported as 1 image = 1 unique card. A card-level index requires page-by-page image association, not just asset order.
