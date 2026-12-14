@@ -1745,3 +1745,33 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Card 6 callout letters A–D have not been decoded to specific slicer components.
 - No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
 - The previous family-level visual inventory remains valid as a visual family inventory, but must not be treated as a completed card-by-card mapping.
+
+
+## Nineteenth source-extraction pass — equipment cards 7–14 page-level mapping — 2026-12-14
+
+**Method:** PDF pages 9–16 opened individually. Each page's printed card heading and its image group were inspected together. Page-level associations below are confirmed; uncertain equipment subtypes remain deliberately broad.
+
+| PDF page | Printed card | Image-level identification | Callout confidence / use |
+|---:|---:|---|---|
+| 9 | Card 7 | A: commercial planetary mixer; B: wire whip; C: flat beater/paddle; D: dough hook. | Four images align with A–D in page order. Exact mixer capacity and attachment operating limits are not shown. |
+| 10 | Card 8 | A: mobile two-shelf utility cart; B: stainless-steel worktable with undershelf; C: table-mounted manual can opener. | A–C align with the three images in page order. |
+| 11 | Card 9 | A: food processor/blixer with bowl and processing attachments; B: centrifugal juice extractor; C: bar blender with pitcher. | A–C align with the three images in page order. |
+| 12 | Card 10 | A: commercial deep fryer; B: large commercial kettle/cooker with powered or assisted lid/tilting mechanism visible. | A–B align with the two images. The precise model and whether B is a kettle or a specific tilting cooker are not established by this image alone; retain “large commercial kettle/cooker” pending source text. |
+| 13 | Card 11 | A: commercial range with oven compartment; B: commercial gas range. | A–B align with the two images in page order. |
+| 14 | Card 12 | A: commercial flat-top griddle; B: wall/line-mounted salamander or overhead broiler. | A–B align with the two images in page order. |
+| 15 | Card 13 | A: commercial programmable microwave oven; B: enclosed rapid-cook/high-speed oven. | A–B align with the two images. Do not equate the two appliances or infer their cycle parameters. |
+| 16 | Card 14 | A: tilting braising pan/tilt skillet; B: commercial rack oven or roll-in oven cabinet. | A–B align with the two images. Exact oven subtype requires the card's descriptive text or operating chapter. |
+
+### Verified simulator links for cards 7–14
+
+- **Case 3 — Menu & Recipe Development:** Card 7 attachments support matching mixing action to recipe method (whip, paddle, dough hook) after the learner has selected the standardized formula. The equipment image itself does not provide mixing speeds or timings.
+- **Case 4 — Restaurant Opening & First Service:** Cards 8–14 support station setup and equipment availability. Practical scenarios can require assigning a utility cart/worktable, selecting a processor or blender, and choosing a compatible hot-line appliance for the ticket's cooking method.
+- **Case 5 — Safety / Quality / Emergency Response:** Card 10 fryer and Cards 11–14 hot-line equipment can anchor equipment-outage and safe-response scenarios. Operating, cleaning, lockout and fire-response procedures must come from the safety/operating source, not be inferred from photos.
+- **Case 6 — Catering, Events & Delivery:** Cards 7, 10 and 14 support batch mixing, large-vessel cooking and rack-oven production planning. No capacities or batch limits are assigned until verified from technical source text.
+
+### Limits
+
+- Page-level mapping is now verified for Cards 1–14 (PDF pp. 3–16).
+- Card 10 item B and Card 14 item B retain deliberately broad labels pending source text confirmation.
+- No manufacturer/model, capacity, temperature range, cleaning method, operating sequence or safety procedure is inferred from appearance.
+- Cards 15 onward remain pending individual page association.
