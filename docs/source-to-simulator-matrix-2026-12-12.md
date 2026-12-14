@@ -649,3 +649,43 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 6 Unit 6.2.2 Yeast Dough Production: **full instructional PDF text-inspected** (13 pages).
 - Recipe Cards: this source's Soft Rolls master recipe fully captured; complete individual recipe-card mapping remains pending.
 - Module 6 Units 6.1, 6.2.1, 6.3 and 6.4 instructional PDFs remain to be inspected.
+
+
+### Unit 6.1 — Bakeshop Formulas and Equipment
+
+**Source:** `6.1.1. Bakeshop Formulas and Equipment.pdf`, 13 pages; textbook Chapter 26, pp. 674–686. **Status: full PDF text-inspected.**
+
+- Baking is treated as an exact science: a formula specifies exact ingredient quantities and often baker’s percentages. Product identity/quality depends on proportions, precise measurement and exact ingredient order. Adjustments after the product enters the oven are not possible.
+- Weight and volume are not interchangeable. Most dense ingredients are weighed/scaled; liquids may be measured or weighed; corn syrup, honey and molasses are weighed. The source teaches balance-scale setup and compensation for container weight.
+- Baker’s percentage expresses each ingredient as a percentage of total flour weight (flour total = 100%); formulas can be scaled to new yield by calculating the new flour weight and multiplying each percentage by that flour weight. Total ingredient percentages exceed 100%.
+- Equipment is selected according to operation size and product mix:
+  - Bench/floor mixers with spiral dough hook, flat beater/paddle and whip; mixer capacity in the source ranges from 5 to 140 quarts; commercial floor models typically at least 30 qt.
+  - Sheeter for rolling/folding puff pastry, croissants, Danish dough, pie and pizza dough.
+  - Proofing cabinet controls temperature and humidity.
+  - Bakery ovens: deck/stack oven with separate deck controls; convection oven with fan (source states about 30% less time and 25–35°F lower temperature than conventional); reel/rotating oven for large quantities of similar products under consistent conditions; ovens may have steam injection.
+  - Bread molder for shaping bread, rolls, buns and specialty breads.
+- Pan/mold choice affects texture, height, appearance and bake time. The source names sheet pans, soufflé molds, tart pans, brioche pans, ramekins, tube pans, springform pans, muffin pans, rings/cake frames. Darker pan surfaces retain more heat; shiny surfaces reflect more heat. Overfilled or incorrectly sized pans can cause overflow, collapse, slow baking, poor volume and texture.
+- Smallwares include pastry bags and decorator tips, pastry pattern cutters, bench scraper/dough cutter, rolling pins (wooden; do not submerge for cleaning), pastry brushes. Reusable pastry bags and tips must be washed, rinsed, sanitized and air-dried.
+- The chapter's practical/math anchors include scaling a Quick Coffee Cake formula to 10 lb using baker’s percentage and calculating baker’s percentages for a mixed-flour bread formula.
+
+**Case mapping and simulator implications**
+- Case 3: formula design, baker’s percentage, yield conversion, equipment/capacity feasibility and pan selection.
+- Case 4: real bakeshop station setup; choose mixer/attachment, scale, sheeter, proofer, oven and pan by product; execute accurate scaling and equipment preparation.
+- Case 5: sanitation of reusable pastry bags/tips; equipment maintenance and safe operation; corrective response to unclean tools.
+- Case 6: event production capacity, batch size, deck/oven allocation, sheet/pan layout, proofer and mixer capacity.
+- Case 7: analyse product failure from formula/scale/pan/equipment mismatch and capacity bottlenecks.
+
+**Equipment-card cross-check**
+- This chapter validates the visual equipment-card families: mixers and attachments, sheeter, proofing cabinet, deck/convection/reel ovens, bread molder, sheet pans, molds/rings, pastry bags/tips, bench scraper, rolling pins and pastry brushes.
+- It provides operational functions that the image cards alone cannot establish. Use this chapter as the source for learner-facing equipment labels and functions; use the cards as visual references.
+
+**Required simulator evidence**
+- Formula and baker’s percentage; ingredient weights; scale tare/container compensation; target yield.
+- Mixer type/capacity/attachment; proofing temperature/humidity; oven type and load; pan/mold selection and surface; sheeter use; smallwares sanitation state.
+- Product-quality result and failure cause (formula error, scaling error, pan mismatch, equipment capacity, proofing or bake conditions).
+
+### Revised verification ledger — 2026-12-14
+
+- Module 6 Unit 6.1.1 Bakeshop Formulas and Equipment: **full instructional PDF text-inspected** (13 pages).
+- This chapter confirms equipment labels/functions against the visually inspected Equipment Cards; ambiguous visual items should still be matched to the exact instructional subsection before building a quiz.
+- Module 6 Unit 6.1.2 Bakeshop Ingredients and remaining instructional chapters are not yet inspected.
