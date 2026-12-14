@@ -35,6 +35,8 @@ jobs:
           done
       - name: Test v2 domain invariants
         run: node simulator/tests/domain-v2.test.js
+      - name: Test Case 04 kitchen vertical slice source mapping
+        run: node simulator/tests/kitchen-sim-v2.test.js
       - name: Check story layer syntax
         run: node --check simulator/v6/story-layer.js
       - name: Verify story layer files
