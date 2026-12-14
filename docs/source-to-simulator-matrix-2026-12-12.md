@@ -959,3 +959,120 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 5 Unit 5.11.2 Vegetables: **full instructional PDF text-inspected** (13 pages).
 - Module 5 Unit 5.11.3 Legumes: **full instructional PDF text-inspected** (8 pages).
 - This completes the main instructional text pass for Module 5 product groups except Unit 5.2–5.6, whose detailed instructional chapters still need full review. Previously inspected Unit 5.1 and Units 5.7–5.9 are recorded above.
+
+
+## Ninth source-extraction pass — Module 5 Units 5.2–5.3 — 2026-12-14
+
+### Unit 5.2.1 — Enhancing Food
+
+**Source:** `5.2.1. Enhancing Food.pdf`, 7 pages; textbook Chapter 16, pp. 398–404. **Status: full instructional PDF text-inspected.**
+
+- Distinguishes seasoning (intensifies/improves natural flavour without changing its identity), flavouring (adds its own distinct flavour) and flavour enhancer (changes perception/intensity without adding a flavour of its own; MSG is the source example).
+- Salt types and uses: table salt; rock salt as a baking bed (clams, oysters, potatoes); sea salt with distinctive flavour; kosher salt coarse, no iodine/additives and milder. Taste before adding more: salt cannot be removed once added.
+- Pepper types: black (dried unripe berries), white (ripe berry kernel; hotter than black), green peppercorns (unripe berries preserved in brine), red pepper (Capsicum, not true pepper). Paprika from ground sweet red pepper; hot chiles vary in heat/flavour.
+- Onion family (onion, scallion, leek, shallot, chive, garlic) contributes strong aroma/flavour and forms stock/soup/mirepoix base; fresh onion generally stronger than dried. Lemon zest contains aromatic oil; avoid bitter pith.
+- MSG is described as a savoury flavour enhancer for vegetables, poultry and fish; source says it does not affect milk products/fruits and directs that its use be labelled for sensitive customers. Treat ingredient/allergen disclosure according to current local requirements in production.
+- Timing: soups/liquid dishes allow seasonings through cooking, but salt near end; large roasts season early and possibly throughout; dried seasonings earlier than fresh. Whole spices need longer to release flavour; ground spices release quickly and should be added later. Taste repeatedly; over-seasoning can overpower natural flavour.
+- Blends combine herbs, spices and seeds; can be bought or made in-house, ahead or on the spot, including signature restaurant blends.
+
+**Case mapping:** Case 3 recipe/menu seasoning specification and standardisation; Case 4 staged seasoning and sensory tasting; Case 5 ingredient disclosure and hot-pepper handling; Case 6 scale signature blends and season large batches consistently; Case 7 sensory defect analysis and consistency review.
+
+### Unit 5.2.2 — Herbs and Spices
+
+**Source:** `5.2.2. Herbs and Spices.pdf`, 10 pages; textbook Chapter 16, pp. 405–414. **Status: full instructional PDF text-inspected.**
+
+- Herbs are leaves/stems, fresh or dried; source recommends fresh where possible. Identifies basil, chervil, chives, cilantro, dill, bay leaf, garlic chives, marjoram, mint, oregano, parsley, lemongrass, rosemary, savory, tarragon, thyme and sage, with characteristic flavours and food pairings.
+- Bouquet garni: fresh herbs/vegetables tied with butcher’s twine (common: leek, parsley, celery, thyme); simmer in stocks/soups/sauces and remove before service. Sachet is a bag for herbs/spices; source examples include cloves, garlic and crushed peppercorns.
+- Fresh herb storage: loosely wrap in damp paper towels, store on sheet pans under refrigeration at 34–40°F (source text). Dried herbs: opaque airtight containers, cool/dry at 50–70°F; heat, light and moisture weaken flavour.
+- Spices come from bark, buds, fruits, roots, seeds or stems; generally dried, whole or ground. Whole spices release flavour slowly and should be added early; ground spices release immediately and should be added late. Spices can be added to cold foods several hours before service.
+- Source details allspice, celery seed, cardamom, cinnamon, anise, chili powder, cayenne, chiles, dill seed, fennel, saffron, cumin, peppercorns, mustard seed, paprika, ginger and nutmeg.
+- Measure accurately; strong spices can overpower. Store airtight away from sunlight in a cool, dry place (source range 50–70°F); check aroma/flavour and discard weak or unusually bitter spices.
+
+**Case mapping:** Case 3 recipe specification and blend development; Case 4 mise en place, seasoning timing and sachet/bouquet garni execution; Case 5 hot-pepper handling and storage/quality controls; Case 6 batch blend scaling; Case 7 consistency/sensory review.
+
+### Unit 5.2.3 — Condiments, Nuts, and Seeds
+
+**Source:** `5.2.3. Condiments, Nuts,and seeds.pdf`, 5 pages; textbook Chapter 16, pp. 415–419. **Status: full instructional PDF text-inspected.**
+
+- Condiments are accompaniments added to prepared foods to complement flavour. They may be purchased ready-made or made in-house.
+- Sauces: salsa (fresh/cooked; opened refrigerated), ketchup, steak sauce. Prepared mustard contains mustard seeds, vinegar, salt and spices; flavours/textures vary and flavour weakens with age. Pickles are fermented or acidified vegetables in brine/vinegar; chopped/ground pickled items are relishes. Vinegar is used in cooking, marinades and dressings; source says discard three months after opening. Flavoured oils use herbs/spices/garlic; source warns to prepare only enough for one day to avoid foodborne illness.
+- Unopened condiments: cool/dry 50–70°F. Opened condiments: refrigerate; remove canned condiment from original can and transfer to airtight plastic container.
+- Nuts/seeds provide flavour, colour and texture; purchase small quantities due to spoilage. Peanut allergy is explicitly highlighted; menu disclosure is called for in source. Fresh nuts/seeds airtight, cool, dry, limited light; nuts can be refrigerated/frozen airtight.
+- Identifies almonds, Brazil nuts, cashews, chestnuts, hazelnuts, peanuts, pecans, pine nuts, pistachios, walnuts, poppy, pumpkin, sesame and sunflower seeds.
+
+**Case mapping:** Case 2 purchase/receiving/storage and shelf-life; Case 3 condiment and garnish specification, allergen-aware menu; Case 4 finishing and plate accompaniment; Case 5 opened condiment/oil safety and nut cross-contact/disclosure; Case 6 event condiment mise en place and quantities; Case 7 review waste, spoilage and customer-facing consistency.
+
+### Unit 5.2.4 — Sensory Perception
+
+**Source:** `5.2.4. Sensory Perception.pdf`, 7 pages; textbook Chapter 16, pp. 420–426. **Status: full instructional PDF text-inspected.**
+
+- Sensory perception uses sight, smell, hearing, taste and touch. Three sensory properties of food: colour/appearance, flavour and texture. The source diagrams receptors/stimuli for taste, smell, skin and sight.
+- Appearance is often the first indication of taste; lighting changes colour perception (warm lighting can make food look more appetising). Physical structure changes appearance (spinach darkens as air pockets fill with liquid; cooked onion becomes translucent). Pigments can remain bright when properly cooked and dull when overcooked.
+- Flavour combines basic tastes, aroma and nerve-ending sensations. Basic tastes listed: sweet, salty, sour, bitter, sometimes savoury. Aroma differentiates similar flavours. Mouth/nose nerve endings detect menthol, carbonation, heat and pressure.
+- Texture assessment considers feel, response to squeezing/pulling/biting/chewing, hardness, springiness, crumbly quality, moisture, coating after swallowing and sound/crunch.
+- Sensory evaluation is judging food quality using senses. Blind taste tests reduce label bias; evaluators should describe sensory characteristics objectively.
+- Product factors include ingredient type (vinegar vs lemon juice), temperature (warm products usually stronger flavour/aroma than cold), consistency (thicker products may release flavour more slowly), other flavour interactions (sugar can reduce perceived acidity; acid reduces perceived sweetness; salt reduces perceived sourness; sugar reduces perceived bitterness), flavour enhancers, oil/water ratios.
+- Plate composition must be planned before cooking. Consider colour/appearance, height, shape, texture, flavour, temperature and garnish. Contrast and balance matter; plate should not detract from food; garnish should complement and is not always required. Serve at appropriate temperatures with suitable hot/cold plates.
+
+**Case mapping:** Case 3 define intended sensory profile and plate design; Case 4 taste-and-adjust checkpoints, sensory evaluation and plating; Case 5 identify defects/unsafe appearance and distinguish appearance from actual doneness; Case 6 consistent plate composition at scale; Case 7 guest/critic sensory review with objective criteria.
+
+### Unit 5.3.1 — Meat and Egg Preparation
+
+**Source:** `5.3.1. Meat and Egg Preparation.pdf`, 12 pages; textbook Chapter 17, pp. 430–441. **Status: full instructional PDF text-inspected.**
+
+#### Breakfast meats
+- Protein options include ham, bacon, Canadian bacon, sausage, hash, steak, smoked salmon, tofu and turkey bacon.
+- Precooked ham is browned/warmed on broiler or griddle; bulk ham can be baked. Bacon is high-fat and shrinks; do not add fat; cook low/slow. For bulk: single strips on parchment-lined sheet pan; bake 300–350°F until nearly done; carefully remove hot grease; finish on griddle; blot and serve. Sausage must be cooked through but not dry; bulk may be oven-started and finished to order. Hash = chopped meat + potatoes/onions/seasoning sautéed golden. Breakfast steak generally cooked to order.
+- Plate breakfast meats hot, fully cooked, not dry; avoid excessive holding.
+
+#### Eggs: composition, quality and safety
+- Egg parts: shell, yolk, white/albumin. Eggshell colour does not determine interior colour/taste. Eggs are porous and absorb odours; source says store away from strong odours at 36°F/2°C.
+- Source grades AA/A/B: AA firm/high/centred yolk and thick white (poaching/frying/hard- or soft-cooked); A slightly thinner (hard/soft cooked); B spreads and is suited to scrambled/baking. Size classes are by dozen weight.
+- Forms: fresh, frozen, dried, substitutes. Frozen eggs are pasteurised and thawed in refrigerator; source directs use in baked dishes thoroughly cooked. Dried eggs have long shelf life.
+- Salmonella prevention in source: refrigerate promptly; use pasteurised egg products; reject cracked eggs; avoid shell fragments; wash hands/tools/equipment/work surfaces. Uncooked egg mixture in master recipe held below 41°F (source value).
+- Moderate heat; overcooking causes rubbery/discoloured eggs; hot steam-table holding can turn eggs green.
+
+#### Egg methods
+- Whole egg coagulation about 156°F; scrambled eggs with milk about 180°F; high burner heat can curdle/separate.
+- Fried: sunny-side up, basted, over-easy, over-medium, over-hard; AA eggs recommended; cook to order.
+- Poached: very fresh eggs, break one at a time into dish; simmering water with 1–2 tsp acid (vinegar); do not boil.
+- Scrambled: low–medium heat; shift cooked portions to let uncooked egg run underneath; remove while soft/shiny/moist; carryover continues.
+- Omelet: beaten eggs, cooked without stirring, folded around filling; French omelet uses simultaneous stirring/shaking and is lighter/puffier/faster than American. Pan seasoning prevents sticking; nonstick pans do not need seasoning.
+- Soufflé omelet: separate whites/yolks, whip whites, fold, bake. Frittata: open-face, filling mixed into eggs, cooked low without stirring, turned or broiled to set top. Quiche: pastry shell with egg/cream/cheese/vegetables or meat. Shirred eggs: ramekin with cream/milk and optional bread crumbs/fillings, baked at 350°F, topped/finished.
+- Shell eggs soft/medium/hard cooked by starting cold water and simmering; source times 3, 4–5 and 8–10 minutes; rapid cooling avoids green yolk ring.
+
+#### Master recipe
+- Omelet with Cheese: 10 servings × 8 oz; 30 eggs, 8 oz milk, 5 oz clarified butter, 1 lb julienne cheese, parsley. 6-oz ladle of egg mixture per pan; cook, lift edges, fill with 1 oz cheese, fold/roll and serve; source gives 145°F for egg set and holding at 135°F or above. Verify current local regulatory temperatures before using as compliance rules.
+
+**Case mapping:** Case 3 breakfast menu and egg/meat recipe specification; Case 4 live omelet/egg station, griddle/broiler/ramekin/sauté pan workflow and meat batch production; Case 5 egg safety, pasteurisation, refrigeration and cross-contamination; Case 6 breakfast event menu, batch bacon/sausage, staffing and service timing; Case 7 review ticket times, overcooking, holding and plate consistency.
+
+### Unit 5.3.2 — Breakfast Breads and Cereals
+
+**Source:** `5.3.2. Breakfast Bread and cereals.pdf`, 9 pages; textbook Chapter 17, pp. 442–450. **Status: full instructional PDF text-inspected.**
+
+- Breakfast combinations include eggs, meats, potatoes, breads, pancakes, waffles, cereals, fruit/yogurt; many are à la carte. Home fries are diced/sliced; hash browns shredded; cottage fries ½-inch rounds baked/broiled.
+- Ready-made breads (bagels, scones, doughnuts, muffins, croissants, English muffins, pastries) save time; toast, pancakes, French toast and waffles are typically cooked to order. Hot cereals: granular (grits/barley/farina) or whole/cracked/flaked (oatmeal/cracked wheat). Cold cereals often ready-to-eat; granola = grains, nuts and dried fruit.
+- Doughnuts: cake (baking powder) vs raised (yeast); pastries/Danish use sweet yeasted dough with butter, sometimes eggs/fillings. Quick breads use chemical leaveners; muffins, loaf breads, biscuits, scones.
+- Pancake/waffle batter: mix wet/dry separately, combine just until moistened; do not overmix. Pancakes ¼-cup portions on lightly buttered 375°F griddle, flip once when bubbles appear, brown both sides. Waffles: whip egg whites to soft/stiff peaks with sugar, fold gently, cook in preheated oiled waffle iron until signal indicates done. Serve immediately; long holding makes pancakes tough/waffles lose crispness.
+- Master recipe Pancakes with Maple Syrup: 50 servings × 4 each; 1 qt pasteurised eggs, 3 qt milk, 2 tbsp vanilla, 6 lb flour, 8 oz sugar, 6 oz baking powder, 1 lb melted butter, 2 qt warm syrup. Batter rests one hour; about 2 oz batter per pancake; cook to order; unused batter below 41°F; source holding for cooked product/syrup 135°F or above (verify current rules).
+- French toast: use day-old bread because firmer and holds batter; dip both sides in egg mixture, optionally cereal coat, brown on griddle; serve with fruit/syrup/jam/powdered sugar.
+- Hot cereals: measured liquid to boil; add measured grain while stirring; stop stirring once thickened to avoid gumminess; cover/reduce heat/cook; keep covered. Cold cereal served with milk/cream and fruit/nuts. Breakfast breads/cereals should be planned around freshness and service time.
+
+**Case mapping:** Case 3 breakfast menu engineering and make/buy decision for breads; Case 4 breakfast line, batter management, griddle/waffle iron, portioning and made-to-order timing; Case 5 pasteurised eggs, batter refrigeration and hot/cold holding; Case 6 50-person pancake batch, event production and service sequencing; Case 7 review quality decline from overmixing/holding/staleness.
+
+### Source-grounded incident opportunities from Units 5.2–5.3
+- Seasoning: too much salt added before tasting; ground spice added too early and loses impact; whole spice added too late to release flavour; dried herb substituted 1:1 for fresh without adjustment; bitter lemon pith included; hot pepper juice contacts skin/eyes; opened condiment left unrefrigerated; flavoured oil made for multiple days; nut ingredient not declared.
+- Sensory: kitchen lighting hides colour defect; vegetables overcooked and pigments dull; plate lacks contrast/height/texture; warm dish is served cold; evaluator is biased by product label; sauce thickness suppresses aroma/flavour.
+- Breakfast meats: bacon cooked too hot and shrinks/dries; hot grease spill; sausage dried out in bulk; meat held too long.
+- Eggs: cracked shell accepted; raw egg mixture left warm; poached egg cooked in boiling water; omelet pan sticks due to poor seasoning; scrambled eggs overcooked/curdled; eggs held too hot turn green; shell eggs overcooked and not rapidly cooled.
+- Breakfast breads: pancake batter overmixed; pancake flipped repeatedly; waffle held and loses crispness; cereal stirred after thickening and becomes gummy; bread prepared too early and stales.
+- These faults derive from source processes. Rival sabotage, equipment breakdown and guest complaints remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 5 Unit 5.2.1 Enhancing Food: **full instructional PDF text-inspected** (7 pages).
+- Module 5 Unit 5.2.2 Herbs and Spices: **full instructional PDF text-inspected** (10 pages).
+- Module 5 Unit 5.2.3 Condiments, Nuts, and Seeds: **full instructional PDF text-inspected** (5 pages).
+- Module 5 Unit 5.2.4 Sensory Perception: **full instructional PDF text-inspected** (7 pages).
+- Module 5 Unit 5.3.1 Meat and Egg Preparation: **full instructional PDF text-inspected** (12 pages).
+- Module 5 Unit 5.3.2 Breakfast Breads and Cereals: **full instructional PDF text-inspected** (9 pages).
+- This completes the detailed instructional text pass for Units 5.1–5.3; Units 5.4–5.6 remain to be inspected.
