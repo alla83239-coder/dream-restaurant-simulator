@@ -1430,3 +1430,160 @@ Additional captured content completing the ingredient chapter:
 - Main instructional chapters for Modules 5 and 6 have now been reviewed and mapped, including Career Spotlight and Creative Desserts.
 - Recipe Cards are still only catalogue/selected-sample inspected; systematic mapping of the full 152-page catalogue remains a separate next task.
 - EXCELLENT! MP3 content matching remains pending; worksheet track references are not treated as verified audio content.
+
+
+
+## Fifteenth source-extraction pass — Culinary Recipe Cards catalogue and production mapping — 2026-12-14
+
+### Source identity and review status
+
+**Source:** `Culinary Essentials/Culinary_Recipe_Cards.pdf`, 152 PDF pages, catalogue lists Recipe Cards 1–150. Directly reopened from the connected desktop source folder. The catalogue and card texts were reviewed in sequential page ranges. The PDF includes two contents pages, then the numbered recipe cards. The first six breakfast cards previously sampled were rechecked as part of this pass.
+
+**Status distinction:** catalogue inventory confirmed; recipe production families and many individual cards text-inspected; case/station mapping completed at family level. This is not a claim that every recipe has been converted into a fully transcribed simulator data object. Several long extraction windows were truncated in tool output and require targeted re-open before exact field-level implementation. Source temperatures are historical textbook values, not automatically current compliance rules.
+
+### Catalogue inventory — card number to recipe family
+
+- Cards 3–15: breakfast and breakfast sides — cheese omelet, fried/poached/scrambled eggs, pancakes, waffles, French toast, O’Brien potatoes, bacon, sausage, baked ham, cream of wheat, oatmeal.
+- Cards 16–21: chutneys, compotes, salsa, relishes, guacamole.
+- Cards 22–32: composed salads, fruit salads, antipasto and dressings — American, Caesar, Mexican corn, wilted spinach, Mimosa, tabbouleh, Filipino fruit, Waldorf, antipasto, vinaigrettes/French/Italian dressing.
+- Cards 33–39: hot/cold sandwiches — American Grinder, French Dip, Philadelphia Steak, Texas Chicken, Grilled Ham & Cheese, Grilled California, Tuna Melt.
+- Cards 40–53: stocks, glaze, sauces and condiments — vegetable/brown/fish/white stock, meat glaze, béchamel, Mornay, hollandaise, marinara, barbecue, teriyaki, peanut, sweet-and-sour, mayonnaise, tartar.
+- Cards 54–60: soups — Southern Vegetable, Beef Consommé, Black Bean, Hungarian Goulash, Cream of Cauliflower, Manhattan Clam Chowder, Hot and Sour.
+- Cards 61–65: appetizers — Volcanic Potato Skins, Crunchy Chicken Tenders, Egg Rolls, Stuffed Mushrooms, Shrimp and Vegetable Fritters.
+- Cards 66–70: fish and seafood — broiled whitefish with browned butter/capers, baked salmon mustard-dill crust, broiled catfish, roasted tuna with garden vegetables, Indian shrimp curry.
+- Cards 71–90: poultry and meat — chicken preparations, roast turkey, pork ribs/chops/loin, meat loaf, braised steak, beef fajitas, Japanese beef and vegetables, lasagna, stews, shepherd’s pie, stuffed cabbage, veal cutlets.
+- Cards 91–105: pasta, pizza, vegetarian entrée, grains and legumes — macaroni/Mornay, ravioli, vegetable cannelloni, spaghetti aglio-olio, spinach lasagna, pizza dough/vegetarian pizza, vegetarian chili, polenta, basmati pilaf, Indonesian fried rice, Korean rice and bean sprouts, risotto, Greek pasta, fava beans.
+- Cards 106–125: potatoes and vegetables — Boulangère, baked/Duchess/puffed potatoes, mixed vegetables, vegetable bouquet, eggplant, broccoli au gratin, carrots/cabbage, cauliflower Polonaise, fried eggplant, glazed squash/carrots/vegetables, green beans, grilled vegetables/kebabs, peas, stuffed zucchini.
+- Cards 126–150: breads, quick breads, cookies, cakes, icings, pastry components and desserts — soft rolls, brioche, cinnamon-raisin bread, medium wheat dough, banana nut bread, apple walnut bread, apple-date muffins, biscuits, macaroons, butter/chocolate-chip cookies, chocolate applesauce cake, brownies, chiffon genoise, chocolate layer cake, fudge/royal icing, frangipane, petit fours, marzipan, simple syrup, buttercream, cream puffs, pie dough, custard, chocolate mousse.
+
+### Production specifications confirmed from the card structure
+
+A recipe card is a practical production specification, typically containing:
+- yield and serving/portion size;
+- ingredient quantities and preparation state (washed, trimmed, cut, drained, thawed, reserved, etc.);
+- ordered method steps, often including advance preparation, holding, finishing and plating;
+- named cooking/pastry techniques;
+- HACCP and hazardous-food notes where provided;
+- nutrition data and chef notes/variations.
+
+This supports a recipe object with structured fields, not a flat ingredient paragraph:
+`recipe_id, title, source_card, yield, portion_size, ingredient_lines[], mise_en_place[], equipment[], ordered_steps[], technique_tags[], critical_parameters[], hold_and_storage[], hazardous_foods[], source_HACCP_notes[], plating[], chef_notes[], case_links[], station_id`.
+Where the card does not provide an equipment list, the simulator must not invent a source citation; equipment can be linked separately to verified Equipment Cards or instructional chapters.
+
+### Specific operational workflows and high-value source examples
+
+**Breakfast / hot line — Cards 3–15**
+- Omelet with cheese: 10 portions; egg mixture measured by 6-oz ladle; pan control, agitation, edge lifting, fold/roll, preheated plate, parsley finish. The card includes a doneness/temperature instruction and separate cold/holding notes.
+- Poached eggs: simmering acidified water, crack separately, 3-minute poach, skimmer removal, minimal hot-water hold; chef note gives ice-water chill and simmer-bath reheat for advance prep.
+- Scrambled eggs: batch ladle portions, gentle stirring and desired firmness; notes warn about prolonged bain-marie holding (green colour) and add béchamel to retain moisture.
+- Pancakes: 50 servings, batter rests 1 hour, 2-oz portions on griddle, turn when bubbles/edges indicate readiness; unused batter chilled.
+- Waffles: whipped egg whites folded into batter; avoid overmixing; 2½-oz ladle to hot waffle iron; cook until steaming stops.
+- French toast: egg/dairy soak, bread dip, griddle browning both sides, portion plating.
+- O’Brien potatoes combine rendered bacon/vegetables with separately deep-fried diced potatoes; bacon, sausage and ham cards model oven/steam/broiler batch workflows.
+- Cream of wheat and oatmeal are explicit milk-porridge workflows, with 50-serving batch quantities, continuous stirring, texture endpoint, service and garnish options.
+**Case fit:** Case 3 menu/recipe selection and standardized batch; Case 4 breakfast station, order sequencing and à-la-minute execution; Case 6 50-cover breakfast/event batch; Case 7 holding, waste and guest feedback review.
+
+**Cold kitchen / garde manger — Cards 16–32**
+- Relishes/chutneys demonstrate no-cook mixing, acid treatment against browning, overnight marination, refrigerated holding and flavour development.
+- Salads provide different assembly patterns: composed plate; tossed salad; warm dressing over greens; grain salad with rehydration/cooling; fruit/cream salad; large-volume Waldorf/antipasto.
+- Caesar dressing is an emulsion built by slowly streaming oil into egg/mustard; the card notes proportion changes when scaling and use of pasteurized eggs as an option.
+- Vinaigrette is a temporary emulsion requiring re-whisking; Italian dressing explicitly says re-whip before each use.
+- Waldorf salad combines apples treated with lemon juice, celery and walnuts; dressing added immediately before service.
+- Antipasto is a 50-cover cold-plate composition with separate dressing.
+**Case fit:** Case 3 menu design and dietary/ingredient choice; Case 4 garde-manger mise en place, knife cuts, dressing/emulsion, assembly and plating; Case 6 50-cover cold buffet/platter production; Case 7 appearance, freshness, holding and waste.
+**Observable faults:** oxidized apple/avocado, wet greens, broken or separated emulsion, overdressed salad, wilted garnish, premature dressing, poor cold holding, inconsistent cuts/portions.
+
+**Sandwich station — Cards 33–39**
+- Cold Grinder: build order and ingredient layering at 50 portions.
+- French Dip: toast bread, heat sliced roast beef in au jus, portion 4 oz, serve dip separately; source has a reheating critical limit.
+- Philly Steak: julienne vegetables, sauté beef to card's specified endpoint, combine, melt cheese under salamander/oven.
+- Texas Chicken: grill chicken to source endpoint, add grilled bacon, sauce and cheese, cold garnish last.
+- Grilled Ham & Cheese: assembly, butter coating, grill both sides; chef note says do not assemble too far ahead because bread becomes soggy.
+- California steak sandwich: marination, grill/broil, slice à la minute, layer and sauce.
+- Tuna Melt: toast muffin, cold assembly, salamander finish.
+**Case fit:** Case 4 line balancing and timed sandwich tickets; Case 6 packed/catered sandwich production; Case 7 portion consistency, sogginess and service time.
+
+**Stocks, sauces, soups — Cards 40–60**
+- Vegetable stock: sweat mirepoix/garlic, deglaze, simmer with bouquet garni, strain, reduce, rapidly cool, label/date/refrigerate.
+- Brown stock: roast bones, tomato paste, browned mirepoix, deglaze roasting pan, simmer/skimming, strain, reduce and cool; card yield 12 gallons.
+- Fish stock: remove gills/blood clots, sweat bones/mirepoix, simmer gently, skim/strain/cool; card notes which fish bones are unsuitable due to colour/oil/flavour.
+- White stock: rinse bones, cold-water start, skim, add mirepoix/bouquet at stated stage, simmer, strain and cool.
+- Meat glaze: staged reduction and repeated skimming/straining to a honey-like consistency.
+- Béchamel: onion clouté milk infusion, blonde roux, gradual milk addition while whisking, simmer to remove floury taste, strain and hold/cool.
+- Mornay: béchamel plus cheeses, temper cream, finish smooth.
+- Hollandaise: reduction + egg yolks over double boiler; ribbon stage; gradual clarified butter while whisking.
+- Marinara: sweat garlic without browning, cook tomato to thicken, finish herbs.
+- BBQ, teriyaki, peanut, sweet-and-sour sauces; mayonnaise is a controlled egg/oil emulsion; tartar sauce is cold mayonnaise-based accompaniment.
+- Soup cards include clear consommé with raft (do not break/sink), bean soup requiring overnight soak, chowder with separately cooked potato option, and hot-and-sour thickened with slurry and egg ribbons.
+**Case fit:** Case 3 recipe standardization and menu costing; Case 4 prep/production stations, sauce troubleshooting and service; Case 5 cooling/reheating and hazardous-food controls; Case 6 bulk stock/soup production; Case 7 yield, clarity, consistency, seasoning and waste.
+**Observable faults:** cloudy stock, unskimmed impurities, burned tomato paste/garlic/roux, floury or lumpy béchamel, broken hollandaise/mayonnaise, split dressing, broken consommé raft, overcooked cream soup, poor cooling/labeling.
+
+**Appetizers / fish / seafood — Cards 61–70**
+- Potato skins: pre-baked/cool potatoes, cut/scoop, deep-fry, bacon/onion filling, cheese melt, garnish.
+- Chicken tenders: strip sizing, butter/spice coat, crumb coat, spacing on sheet pan, oven bake.
+- Egg rolls: stir-fried pork/vegetables, drain and chill filling, 2-oz filling portion, wrapper geometry/sealing with egg, deep-fry to order.
+- Stuffed mushrooms: sauté filling, pastry-bag piping into caps, bake; note warns long bain-marie hold damages firmness/colour.
+- Shrimp fritters: batter rest, 1-oz scoop, deep-fry, separate dip; shrimp count/size specified.
+- Fish cards include 6-oz portioning, pin-bone removal, broiling/baking, crust formation, butter/caper finish, and a 50-serving catfish batch. Tuna workflow emphasizes hot pan/oil, quick sear and avoiding overcooking/drying.
+- Indian shrimp curry includes marination, spice/coconut paste and controlled cooking; exact remainder needs targeted reopen because one extraction window truncated.
+**Case fit:** Case 4 appetizer/fish stations and doneness/plate quality; Case 5 seafood/allergen and cross-contamination controls; Case 6 passed/buffet appetizers and seafood batch; Case 7 guest feedback and product quality.
+
+**Poultry / meat — Cards 71–90**
+- Chicken recipes cover roast/bake/foil/broil/grill/stew/poach/à la king; workflows include portioning, marinade, cooking to endpoint, sauce/velouté, liaison and service.
+- Roast turkey: cavity prep/trussing, mirepoix, roast/rest/carve, pan gravy; card explicitly notes not to stuff whole turkeys.
+- Pork ribs/chops/loin: marination, roast/broil/grill/bake, pan gravy, trim/debone/truss, slicing and portion yield.
+- Meat loaf: binders, sauté/cool aromatics, test a small patty for seasoning before shaping, bake, rest, slice.
+- Braised steak: pound/tenderize, dredge, sear, deglaze/braise until fork tender.
+- Beef fajitas: trim silverskin, cut strips, marinate, sauté and portion into tortillas; chef note says meat dries/toughens with extended bain-marie holding.
+- Recipe families include Japanese beef/vegetables, lasagna, stews, shepherd's pie, cabbage rolls and veal cutlets; some card texts in the long PDF extraction were truncated and need targeted re-open for exact step data.
+**Case fit:** Case 2 purchasing specs, cut/yield and shortage substitution; Case 3 recipe/menu engineering; Case 4 meat/poultry production and doneness; Case 5 raw-protein safety; Case 6 banquet proteins and portion/batch scheduling; Case 7 yield, tenderness, holding and plate evaluation.
+
+**Pasta / grains / legumes — Cards 91–105**
+- Macaroni/Mornay, ravioli/tomato, vegetable cannelloni, spaghetti aglio-olio, spinach lasagna; recipes distinguish al dente cooking, sauce prep, layering, baking and final heat/hold.
+- Cannelloni card uses frozen precooked pasta sheets and a vegetable filling, rolls 1-oz filling, bakes with yogurt/buttermilk and Parmesan; useful link to the Review & Applications cannelloni failure scenario, but the exact failure is in the review set, not in this recipe card.
+- Pizza dough: yeast/liquid/flour, kneading, bulk fermentation to doubled size; vegetarian pizza adds blanching, sauté, shaping, topping and bake.
+- Vegetarian chili keeps zucchini separate until service to preserve colour; polenta has continuous stirring/lump avoidance and set/portion stage; rice pilaf has absorption method and oven alternative; fried rice uses cooled cooked rice and stir-fry reheating; risotto and Greek pasta support different starch workflows.
+**Case fit:** Case 3 standardized recipes and vegetarian menu; Case 4 pasta/rice station and service timing; Case 6 50-cover pasta/rice sides; Case 7 texture, batch yield, holding and waste.
+
+**Vegetables / potatoes — Cards 106–125**
+- Potato cards cover boil/bake/ricer/piping/deep-fry, portion shaping and finish (Duchess, puffs, baked, Boulangère).
+- Mixed vegetables, vegetable bouquet, cauliflower, broccoli au gratin, carrots/cabbage, eggplant, squash, carrots, green beans, grilled vegetables, kebabs, peas and stuffed zucchini.
+- Several recipes use blanch → shock → drain → cold hold → à-la-minute finish to preserve colour/texture. Root vegetables may be pre-cooked before grilling. Green vegetables explicitly lose colour/texture in bain-marie. Some preparations reserve vegetable stems/liquid for alternate use, supporting waste/utilization decisions.
+- Stuffed zucchini has a 50-serving yield and a 165°F/74°C internal endpoint for filling in the source.
+**Case fit:** Case 2 receiving/quality/trim and usable yield; Case 4 vegetable/garde-manger/hot-side stations; Case 6 banquet vegetable production and finishing; Case 7 colour, texture, trim waste and holding.
+
+**Baking / pastry / desserts — Cards 126–150**
+- Soft rolls: gather equipment, scale, yeast hydration, straight dough mixing, gluten-window test, fermentation, punch, divide/round/rest/shape, proof, bake.
+- Brioche: yeast/dairy/egg dough, butter incorporation, overnight refrigeration, 2-oz scaling, mould, proof and bake.
+- Cinnamon-raisin and medium wheat doughs include baker's percentage, 78–82°F yeast liquid, gluten development, fermentation/proofing and 18-oz loaf scaling.
+- Quick breads: banana nut bread uses creaming/blending and staged water/flour additions; apple walnut bread uses minimal mixing; apple-date muffins use creaming and #10/#12 portion scoop.
+- Cookies: macaroon uses meringue/folding/piping; butter cookies use creaming/piping; chocolate-chip cookies use creaming, staged eggs, 2-oz portioning and carryover bake note.
+- Cakes/brownies: chocolate applesauce cake uses scaled pan weights; brownies use sheet pan, spreading, controlled bake, cooling and cutting; chiffon genoise uses separate yolk/white foam and folding; chocolate layer cake uses staged liquid addition and pan weights.
+- Finishing: fudge/royal icing, frangipane, petit four glacé multi-stage assembly and glazing, marzipan, simple syrup, buttercream.
+- Cream puffs: pâte à choux panade, gradual egg incorporation, piping, bake until dry inside, fill after cooling/production.
+- Pie dough: cold water, cut-in fat, minimal mixing, rest/chill, divide and roll.
+- Custard: strain, portion into cups, bake in water bath, avoid overbaking, chill.
+- Chocolate mousse: whipped cream, melted chocolate, egg-yolk heating, meringue, staged folding and refrigerated set.
+**Case fit:** Case 3 bakery/dessert menu, recipe choice and scaling; Case 4 bakery/pastry station, dough state, proof, bake, finish and plating; Case 5 egg/dairy handling and cooling; Case 6 event batch and finishing schedule; Case 7 product scoring, yield/portion, appearance and defects.
+
+### Cross-cutting simulator requirements supported by the recipe cards
+
+1. **Station selection:** each recipe must name a station or a linked multi-station sequence (e.g. stock → sauce → entrée; pastry base → filling → glazing).
+2. **Mise en place is executable:** ingredient prep states and knife cuts are separate checklist/actions; “ingredients present” alone is not enough.
+3. **Batch and portion control:** recipe yield, ladle/scoop size, portion weight/count and batch scaling must be active variables. Cards include 1-, 8-, 10-, 50- and 64-serving recipes, gallons of stock, 12-gallon brown stock, 50-serving pasta/vegetable batches and multi-sheet bakery formulas.
+4. **Process gates:** temperature, time, visual cue, texture/doneness, proof state, cooling, holding and plating can gate progress; do not make every step a static “Continue”.
+5. **Technique-specific interaction:** whisk/emulsify, fold, knead, pipe, portion, sear, sauté, poach, deep-fry, roast, braise, blanch/shock, strain, reduce and plate should be distinct action patterns where pedagogically relevant.
+6. **Quality consequences:** source notes support concrete defects—broken emulsion, soggy sandwich, browned avocado/apple, wilted greens, overheld green vegetables, cloudy stock, broken raft, lumpy sauce, dry fish/meat, poor dough development, overmixed quick bread, collapsed foam, overbaked custard, poor piping/glazing.
+7. **Inventory and procurement linkage:** ingredient quantities and prep losses feed requisition, AP/EP, yield and stock depletion. Do not equate purchase-pack quantity with usable recipe quantity.
+8. **Service mode:** distinguish à-la-minute tickets from batch/buffet production. Several cards explicitly instruct “to order”; others are 50-serving/large batch. Case 6 needs production/holding/dispatch windows.
+9. **Food safety provenance:** store source HACCP notes as historical training content with source reference; current legal limits must be validated independently for the target jurisdiction before presenting as mandatory compliance.
+10. **Assessment:** score mise en place accuracy, portion/yield, technique, process control, safety actions, finished quality and service timing—not just quiz correctness.
+
+### Exact gaps to close before implementing individual recipe objects
+
+- Reopen extraction windows that were truncated in the tool output, especially card 57 onward, Indian Shrimp Curry, selected meat cards 84–90, and the middle vegetable/pasta cards where full method text was not retained.
+- Normalize OCR fractions, temperatures and units against the PDF page image before turning them into executable recipe parameters.
+- Check card 1–2 catalogue pages only; they are contents pages, not recipe production cards.
+- Cross-link recipe-card numbers with Culinary Equipment Cards and source instructional chapters; equipment must be image-verified before naming exact card equipment.
+- Confirm local food-safety rules independently before operational deployment of any source-era critical limits.
+- Only after these steps, create structured recipe data and practical case tasks. The current matrix is a source allocation and workflow design record, not a complete machine-readable recipe database.
