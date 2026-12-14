@@ -131,7 +131,7 @@ function createDiningTicket(input){
  if(!RECIPES[recipeKey])return {ok:false,error:"Неизвестная позиция меню."};
  const quantity=Number(input.quantity);
  if(!Number.isInteger(quantity)||quantity<1||quantity>12)return {ok:false,error:"Количество должно быть от 1 до 12."};
- const sequence=state.tickets.reduce((max,t)=>Math.max(max,Number((t.id.match(/(\\d+)$/)||[])[1]||0)),100)+1;
+ const sequence=state.tickets.reduce((max,t)=>Math.max(max,Number((t.id.match(/(\d+)$/)||[])[1]||0)),100)+1;
  const id="K-"+String(sequence).padStart(3,"0");
  const orderId="ORD-"+String(sequence).padStart(3,"0");
  const time=new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
