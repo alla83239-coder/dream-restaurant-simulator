@@ -1596,3 +1596,44 @@ Reopened the previously truncated card windows directly from the PDF:
 - Cards 70–73: Indian Shrimp Curry and chicken cards 71–73. Added shrimp peel/devein, vinegar marinade, coconut/coriander purée, wok aromatics and late shrimp addition; the source chef note says withhold shrimp until near service if the dish will be held. Chicken cards specify 50-cover herbed baked chicken with piece-count check, foil-baked thigh/leg packets, and skewered broiled/grilled chicken with peanut sauce.
 - Cards 82–88: Braised Steak, Beef Fajitas, Japanese Beef and Vegetables (Sukiyaki), Meat Lasagna, Old-Fashioned Beef Stew, Lamb Stew and Shepherd's Pie. Added exact process sequences, portioning and relevant service/holding notes. Notable production details: Fajitas 50 portions with 4-oz meat portion and warning against extended bain-marie hold; Japanese beef is stir-fried in separate stages; meat lasagna 50 portions with layered fillings/noodle handling/rest/cut; stew uses staged searing and vegetable addition; Shepherd's Pie uses 10-lb Duchess potato component and piped top.
 - The targeted pass reduces the earlier extraction gaps in these card ranges. Other long-window truncations still require targeted reopening before machine-readable recipe-object implementation; OCR fractions/units also need source-image validation.
+
+
+## Sixteenth source-extraction pass — Culinary Equipment Cards visual inspection — 2026-12-14
+
+### Source and method
+
+**Source:** `Culinary Essentials/Culinary_Equipment_Cards.pdf`, 51 pages. Reopened from the connected desktop folder. Text extraction confirms numbered cards and lettered callouts, but does not expose equipment names; therefore image-bearing PDF content was rendered and visually inspected. This is a visual inventory, not yet a verified one-to-one page/card index: the PDF reader exposed image assets in a flattened sequence, so exact card-number-to-image assignment must be checked against individual page renders before using card numbers in learner-facing content.
+
+### Visually confirmed equipment families
+
+- **Beverage / beverage prep:** commercial coffee brewer/urn systems; batch coffee brewer; probe/instant-read thermometers and dial food thermometer.
+- **Food storage and mise en place:** covered food pans and inserts; graduated ingredient/food-storage containers; wire dry-storage shelving; mobile ingredient bins; reach-in refrigerator; multi-door commercial refrigerator/freezer.
+- **Preparation / fabrication:** commercial slicer; planetary mixer; mixer attachments (wire whip, flat beater/paddle, dough hook); mobile utility cart; stainless-steel worktable; table-mounted can opener; food processor/blixer with bowl/blade/disc attachments; centrifugal juice extractor; bar blender.
+- **Hot line / cooking:** commercial deep fryer; large commercial kettle/tilting kettle; range/oven combination; commercial range; flat-top griddle; salamander/broiler; microwave oven; high-speed/conveyor-style oven; tilting braising pan/tilt skillet; roll-in/rack oven or heated cabinet (exact model/function requires page-level confirmation); double-compartment combi/steamer cabinet; deck/stack oven; large steam-jacketed kettle; commercial planetary cooking/mixing vessel (last two require exact page/card verification).
+- **Important uncertainty:** Some visually similar large cabinets are difficult to distinguish from a single image (proofing cabinet vs holding cabinet; convection oven vs combi oven; kettle vs mixer/cooker). Do not assign operational functions from appearance alone when controls or card labels are not visible.
+
+### Recipe and station cross-links (family-level only)
+
+- **Receiving / storage / inventory:** shelving, mobile ingredient bins, covered food pans and graduated containers, reach-in and multi-door cold storage.
+- **Mise en place / garde manger:** slicer, food processor, juice extractor, worktable, can opener, storage inserts and utility cart.
+- **Breakfast / beverage:** coffee brewer/urn, range/oven, griddle, thermometer.
+- **Hot line:** range, griddle, fryer, salamander/broiler, microwave and high-speed oven; match to recipe method only after the equipment's exact identity and operating capability are confirmed.
+- **Sauces / soups / batch production:** commercial kettle and tilt skillet/braising pan; confirm exact card identity and capacity before adding batch constraints.
+- **Bakery / pastry:** planetary mixer and attachments, ovens, worktable, racks/cabinets; connect dough hook to yeast dough, paddle to creaming/blending and whip to aeration only as validated by the relevant equipment/instructional chapter.
+- **Service / dispatch:** utility carts, holding equipment and covered pans; holding cabinet identity and safe holding parameters require further confirmation.
+
+### Design implications for the simulator
+
+1. Equipment cards should support **visual identification**, not just text recall: show the source image, ask the learner to identify the equipment and its station/function, then use it in a practical recipe task.
+2. Keep **equipment identity**, **operating procedure**, **capacity**, and **safety controls** as separate fields. A photograph alone does not establish capacity, temperature range, cleaning procedure or lockout rules.
+3. Build equipment availability as a resource constraint: a recipe cannot start a method requiring a fryer, slicer, mixer or oven if the station does not have the relevant asset or it is out of service.
+4. Add equipment incidents as simulator-authored scenarios (e.g. fryer unavailable, mixer attachment missing, cold-storage capacity constrained, slicer taken out of service). Clearly distinguish these from source-derived equipment facts.
+5. Link equipment cards to the exact recipe card and source chapter only after page/card correspondence is verified. Do not invent model names, capacities, operating temperatures or card numbers.
+
+### Verification status
+
+- 51-page source inventory confirmed.
+- Image-bearing equipment content visually inspected across the rendered asset set.
+- Equipment families above visually confirmed at family level.
+- Exact card-number/image mapping, ambiguous cabinet identities, manufacturer/model details, capacities, operating procedures and safety specifications remain unverified.
+- No learner-facing equipment identification quiz or production UI has been implemented in this pass.
