@@ -1076,3 +1076,111 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 5 Unit 5.3.1 Meat and Egg Preparation: **full instructional PDF text-inspected** (12 pages).
 - Module 5 Unit 5.3.2 Breakfast Breads and Cereals: **full instructional PDF text-inspected** (9 pages).
 - This completes the detailed instructional text pass for Units 5.1–5.3; Units 5.4–5.6 remain to be inspected.
+
+
+## Tenth source-extraction pass — Module 5 Units 5.4–5.5 — 2026-12-14
+
+### Unit 5.4.1 — What Is Garde Manger?
+
+**Source:** `5.4.1. What Is Garde Manger.pdf`, 8 pages; textbook Chapter 18, pp. 454–461. **Status: full instructional PDF text-inspected.**
+
+- Garde manger/pantry chef plans, prepares and presents cold foods: salads/dressings, cold hors d’oeuvres, fancy sandwiches, canapés, cold platters, garnishes; may also prepare some hot hors d’oeuvres, cold sauces, forcemeats, cured products and buffet centrepieces.
+- Forcemeat = ground raw meat/seafood emulsified with fat. Four types: straight (often equal pork/pork fat/other meat), country-style (coarse, pork/fat/liver/garnishes), gratin (main ingredient sautéed before grinding), mousseline (light meat with cream).
+- Dry cure: coat in salt/sweetener/flavourings, wrap; after curing wash off and cook/smoke/dry/age. Wet cure/brine: submerge in salt/sweetener/spices/herbs dissolved in water; remove/rinse then dry/smoke/age/cook. Examples: prosciutto dry-cured; bacon, tongue, brisket, corned beef and pastrami wet-cured.
+- Garde manger brigade roles listed: Boucher (meat/poultry butchery), Poissonnier (fish/shellfish), Buffetier (buffet), Hors d’Oeuvrier (hors d’oeuvres), Charcutier (sausage/smoked products), Commis (apprentice). Planning considers ingredient cost, preparation time, menu variety, colour/texture, appeal and brigade capability.
+- Workstation equipment: walk-in/reach-in refrigerators/freezers, ranges for products cooked then served cold, smoker, ice maker, slicer/mandoline, food processor, individual molds, pastry bags, garnishing set/knives, offset spatula, egg wedger/slicer, large cutters.
+- Garnish must add real value (nutrition and visual appeal) and complement meal flavour/texture. Tools and applications: peeler (vegetable/chocolate curls), zester, butter curler, melon baller/Parisienne scoop, tournée knife, fluting knife, channel knife, paring knife, decorating spatula; quenelle is purée shaped with two spoons. Garde manger may use cookie cutters/graters too.
+
+**Case mapping:** Case 3 menu/recipe and cold-food production plan; Case 4 mise en place and cold station execution; Case 5 curing/storage and sanitation controls; Case 6 buffet centrepieces and platter production; Case 7 review labour, time, cost, brigade capacity and presentation.
+
+### Unit 5.4.2 — Salads and Salad Dressings
+
+**Source:** `5.4.2. Salads and salad dressings.pdf`, 8 pages; textbook Chapter 18, pp. 462–469. **Status: full instructional PDF text-inspected.**
+
+- Salad = one or more ingredients with dressing. Five meal roles: appetizer, accompaniment, main-course, separate-course (after main before dessert) and dessert salad. Salad should complement menu, avoid repeating ingredients from other courses and balance colour, texture, flavour and weight.
+- Greens include traditional (baby lettuces, butterhead, iceberg, loose-leaf, mâche, romaine, spinach), flavour-adding (arugula, curly endive, dandelion, endive, escarole, frisée, mizuna, tat-soi, radicchio, sorrel, watercress, kale, Chinese cabbage), herbs and specialty items (mesclun, edible flowers). Spinach stems removed and leaves thoroughly washed; edible flowers from pesticide-free growers, cleaned carefully.
+- Select fresh undamaged greens; wilted leaves can be revived in ice water. Separate leaves, submerge and wash repeatedly in cold water; never rinse greens under running water (source warns of bruising); lift greens from water rather than draining grit back over them; dry thoroughly with towels or salad spinner; cut/tear into bite-size pieces. Store in original packaging, near but above freezing, away from ripening fruits.
+- Salad build sequence: foundation/base; body/main ingredients; garnish; dressing if added after composition.
+- Dressing categories include vinaigrette, fatty/creamy, cooked and fruit dressings. Vinaigrette = oil + vinegar, common 3:1 ratio; whisk vinegar/herbs first, slowly add oil; pasteurised egg can stabilise emulsion and help dressing cling. Vinaigrette should rest several hours at room temperature and be stirred before use; versions with pasteurised egg refrigerated. Fatty dressings use mayonnaise/dairy base, lemon juice, herbs/spices/condiments; cooked dressings use cooked ingredients and thickener such as cornstarch.
+- Texture/flavour considerations: dry greens before dressing; dressing must complement not overwhelm; herbs used sparingly. Source explains short-lived oil/vinegar emulsion and egg-yolk emulsification.
+
+**Case mapping:** Case 3 salad menu composition, dressing recipe standardisation and cost; Case 4 wash/dry/build/portion/dress/plate; Case 5 produce sanitation and egg-based dressing controls; Case 6 salad production for buffet/catering, cold storage and assembly timing; Case 7 evaluate wilt, grit, overdressing, emulsion separation and menu repetition.
+
+### Unit 5.4.3 — Cheese
+
+**Source:** `5.4.3. Cheese.pdf`, 6 pages; textbook Chapter 18, pp. 470–475. **Status: full instructional PDF text-inspected.**
+
+- Cheese types: hard (Cheddar, Colby, Gruyère, Jarlsberg, Swiss, Parmesan, Romano); firm (Provolone, Gouda, Edam); semisoft (buttery: Port du Salut, havarti, Bel Paese, mozzarella; veined: Gorgonzola, Roquefort, Stilton); soft (ricotta, Camembert, farmer’s, baker’s); fresh/unripened (cream cheese, cottage cheese, mascarpone, ricotta, feta); ripened soft (Camembert, brie); specialty processed and cold-pack.
+- Cheddaring stacks/turns slabs, squeezes whey and changes texture. Ripening by bacteria/mold changes texture/flavour under controlled temperature/humidity. Veined cheese mold is intentionally used and described as beneficial in the source.
+- Fresh cheeses are not aged; ripened soft cheeses should be checked for softness in the centre; ammonia odour indicates overripe and source says discard. Ripened cheeses served at room temperature after 30–60 minutes out of refrigeration; fresh/unripened cheese stays refrigerated until service.
+- Cheese must melt, not cook; heat at low temperature briefly; add to sauces near end or as baked topping near end to prevent burning.
+- Cheese board: contrasting shapes/colours, easy-to-cut selections, separate knife for each cheese, do not pre-slice; serve with bread rounds/crackers/fruit. Wrap cheese and refrigerate; soft cheese loosely wrapped in greaseproof/wax paper; unwrapped cheese dries and absorbs odours.
+
+**Case mapping:** Case 2 cheese purchasing and quality; Case 3 cheese selection for recipe/menu and food-cost portioning; Case 4 melting/finishing, sandwich and platter preparation; Case 5 refrigeration, sanitation and spoilage rejection; Case 6 cheese-board and buffet portioning; Case 7 review cost, waste, drying and overripe product.
+
+### Unit 5.4.4 — Cold Platters
+
+**Source:** `5.4.4. Cold Platters.pdf`, 7 pages; textbook Chapter 18, pp. 476–482. **Status: full instructional PDF text-inspected.**
+
+- Cold hors d’oeuvres types: single-food item; hors d’oeuvre variés (combination plate, source example about 10 small items); finger foods served on shared platter. Hors d’oeuvres should be one or two bites, attractive, flavourful and complementary to other foods.
+- Canapé structure: base/platform (cracker, toast, bread, vegetable, pastry shell), spread (flavoured butter, mustard, cream cheese, mayonnaise; protects base from sogginess), topping/nourishing element, optional liner (lettuce etc.) and garnish.
+- Canapé sequence: cut bread into geometric shapes, toast lightly and cool; spread; add liner; add topping; garnish.
+- Rolled fancy sandwich: use day-old bread, slice lengthwise with slicer; remove crust with serrated knife; roll flat under 1/8 inch; spread thinly; place colourful interior fillings at one end; roll tightly, wrap and refrigerate several hours; slice ½-inch portions and platter.
+- Cold platter examples: crudités; canapés; salads on croutons; pinwheel sandwiches; melon/prosciutto; cheese/meat/fruit. Buffet has three elements: centerpiece (may be edible food-based display), serving portions (source averages: meat 3 oz, cheese 1 oz), garnish. Plan shapes/sizes/colours/count/garnish before arranging; simple durable displays should remain attractive throughout service. Avoid repeated handling/rearrangement.
+- Cold platters kept refrigerated until service; source says below 41°F. Fruit/cheese trays: use contrasting colours/textures; whole cheese dries less and is visually stronger than pre-sliced. Combination trays include meat/fruit/cheese and antipasto; relish trays include raw/blanched/marinated vegetables and complementary dips. Cold hors d’oeuvre platter: provide separate utensils; replace dirty/compromised utensils.
+
+**Case mapping:** Case 3 cold platter/canapé menu design and portion specs; Case 4 cold station prep and assembly; Case 5 cold holding and utensil cross-contamination; Case 6 event buffet layout, centerpiece, 3-oz meat/1-oz cheese portions and service flow; Case 7 review presentation durability, waste and guest access.
+
+### Unit 5.5.1 — Sandwich-Making Basics
+
+**Source:** `5.5.1. Sandwich-Making Basics.pdf`, 9 pages; textbook Chapter 19, pp. 486–494. **Status: full PDF text-inspected; some detailed page text was captured in the first extraction in abbreviated form.**
+
+- Sandwich consists of bread, spread and fillings; five types: closed, open-face, triple-decker, finger sandwiches and wraps. Bread choice and spread/filling compatibility are core skill outcomes.
+- The chapter includes bread types and forms (e.g. Pullman, chapatti, croissant, phyllo, focaccia, crêpe, kaiser roll, torpedo roll, pita, tortilla), spreads including mayonnaise and pesto, and fillings.
+- Sandwich production must be organised; the source includes a 50-serving American Grinder master recipe and directs chilled ingredients to be kept at 41°F or below. Cheese handling: clean hands/workspace/tools; keep cheese tightly covered and refrigerated to prevent drying and cross-contamination. Low-fat/nonfat cheese may not melt as easily as regular cheese.
+- The review explicitly asks learners to compare open-face and closed sandwiches, list bread-selection guidelines and select accompaniments. A giant 7-ft submarine sandwich cut into 32 portions is used as a measurement task.
+
+**Case mapping:** Case 3 sandwich menu/recipe and bread/filling/spread choice; Case 4 production line, portion/cut/assembly and service; Case 5 cold ingredient holding, sanitation and cheese handling; Case 6 25–50+ sandwich event batch, production sequence and portions; Case 7 review consistency, cost and waste.
+
+### Unit 5.5.2 — Sandwiches
+
+**Source:** `5.5.2. Sandwiches.pdf`, 6 pages; textbook Chapter 19, pp. 495–500. **Status: full instructional PDF text-inspected.**
+
+- Hot sandwiches: closed (grilled ham/cheese, hot barbecue chicken), open-face (hot turkey/beef with gravy, crab/cheese/avocado, pizza), basic (hamburger/hot dog, burrito/taco), grilled and fried (Monte Cristo dipped in egg batter and shallow/deep fried).
+- Hot sandwich workflow: filling must already be fully cooked; grilling heats filling, it does not cook it. Assemble fully before grilling; keep cold fillings crisp and separate from hot fillings; do not overfill wraps; serve on warm plates. Avoid sauce running onto cold accompaniments and avoid oversaucing; control sauce consistency.
+- Master recipe Monte Cristo: yield 50 servings × 5 oz; turkey breast, Virginia ham, Swiss cheese, white bread, whole eggs and butter/oil; three bread layers with turkey, ham and cheese; dip in egg; griddle both sides golden; diagonal cut. Do not prepare too far ahead because it becomes soggy.
+- Hot sandwich garnishes can be served on side; au jus is meat juice served with sandwich; French dip accompanied by jus.
+- Cold sandwiches use cooked meat/poultry/fish; salad sandwiches (mayonnaise-based filling) must be assembled immediately before service to avoid soggy bread. Use moisture barrier such as lettuce; use fresh bread (day-old toast quickly buttered to retain moisture); cold sandwiches on cold plates. Club sandwich uses three bread slices, layers and cut into four triangles. Cold sandwich halves/thirds; club quarters; frilled toothpicks.
+- Accompaniments: chips, fries, soups, coleslaw, fruit/green/potato/macaroni/three-bean salads. Garnish must add shape/colour/texture/flavour.
+
+**Case mapping:** Case 3 menu engineering and hot/cold sandwich spec; Case 4 griddle/fryer/assembly line, hot/cold separation and plate service; Case 5 cooked filling/cold ingredient controls and mayonnaise-salad assembly timing; Case 6 50-serving Monte Cristo and large sandwich batch workflow; Case 7 review sogginess, sauce control, plate temperature and consistent portion/cut.
+
+### Unit 5.5.3 — Hot Appetizers
+
+**Source:** `5.5.3. Hot Appetizers.pdf`, 4 pages; textbook Chapter 19, pp. 501–504. **Status: full instructional PDF text-inspected.**
+
+- Appetizer vs hors d’oeuvre: appetizer is first course; hors d’oeuvre is small bite before meal or at reception. Service modes: passed, plated/table and buffet.
+- Types: brochettes (uniform meat/poultry/fish/vegetable pieces marinated and baked/broiled/grilled on skewers; soak bamboo skewers); filled puff pastry bouchées or boat-shaped barquettes/tartlets (bake shells ahead, fill just before service to avoid sogginess); meatballs (beef/poultry/veal/pork; sauces); rumaki (blanched bacon wrapped around vegetables/seafood/chicken liver/meat/poultry/fruit, then fried/baked/broiled); stuffed potato skins; chicken wings.
+- Table service: individual plate/bowl presentation; buffet: group on platters, garnish, space for easy pickup; butler service: one/two bites, easy to eat standing without knife/fork, items flow toward guest, napkin provided.
+- Hold hot; cook/assemble near service. Swedish meatballs may be cooked and held briefly; bouchées assembled just before service. Chafing dishes for buffet hot holding; polysulfone containers for steam-table or refrigerated storage.
+
+**Case mapping:** Case 3 appetizer menu and portion specification; Case 4 production and final assembly; Case 5 hot holding and safe storage; Case 6 choose service mode, production quantity, chafing/transport and staff flow; Case 7 evaluate presentation, ease of guest pickup, temperature and waste.
+
+### Source-grounded incident opportunities from Units 5.4–5.5
+- Garde manger: insufficient cold storage; slicer/mandoline unavailable; garnish is decorative but clashes with flavour/texture; forcemeat fat/emulsion fails; cured product skips rinse/finishing step; platter plan exceeds brigade/time/cost capacity.
+- Salads: gritty greens, bruised leaves from running-water wash, wet greens dilute dressing, wilted greens, over-herbed salad, dressing separates, wrong oil/vinegar ratio, ingredient repeats main course, over-dressed salad.
+- Cheese: fresh cheese held warm; ripened cheese served cold; cheese pre-sliced and dries; cheese sauce overheated and burns/separates; overripe soft cheese has ammonia odour.
+- Cold platters: canapé base becomes soggy; platter overcrowded; guests cannot pick up items without touching others; platter left unrefrigerated; shared/dirty utensils contaminate foods; meat/cheese portions inconsistent.
+- Sandwiches: bread tears because spread too cold/firm; salad filling makes bread soggy; hot filling is undercooked before grilling; cold lettuce wilts under hot cheese; wrap overfilled; sauce floods cold side; sandwich batch assembled too early.
+- Hot appetizers: brochette pieces uneven; bamboo skewers burn; pastry shell filled too early and soggy; butler-service item too large or needs cutlery; hot buffet item not held appropriately.
+- These process faults are source-derived. Rival sabotage, equipment breakdown and guest complaints remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 5 Unit 5.4.1 What Is Garde Manger: **full instructional PDF text-inspected** (8 pages).
+- Module 5 Unit 5.4.2 Salads and Salad Dressings: **full instructional PDF text-inspected** (8 pages).
+- Module 5 Unit 5.4.3 Cheese: **full instructional PDF text-inspected** (6 pages).
+- Module 5 Unit 5.4.4 Cold Platters: **full instructional PDF text-inspected** (7 pages).
+- Module 5 Unit 5.5.1 Sandwich-Making Basics: **full PDF text-inspected** (9 pages); detailed transcription of every bread subsection not repeated in this matrix.
+- Module 5 Unit 5.5.2 Sandwiches: **full instructional PDF text-inspected** (6 pages).
+- Module 5 Unit 5.5.3 Hot Appetizers: **full instructional PDF text-inspected** (4 pages).
+- This completes the detailed instructional text pass for Module 5 Units 5.1–5.5; Unit 5.6 Stocks, Sauces and Soups remains.
