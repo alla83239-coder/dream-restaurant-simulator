@@ -5,7 +5,7 @@ const kitchen=fs.readFileSync("simulator/v6/kitchen-sim-v2.js","utf8");
 const dining=fs.readFileSync("simulator/v6/dining-room-sim-v2.js","utf8");
 const html=fs.readFileSync("simulator/v6/kitchen-preview.html","utf8");
 const vm=require("node:vm");
-assert.ok(kitchen.includes('data-view==="dining"'),"kitchen view dispatches to dining room");
+assert.ok(kitchen.includes('state.activeView==="dining"'),"kitchen view dispatches to dining room");
 assert.ok(kitchen.includes("function createDiningTicket(input)"),"dining orders enter through a dedicated command");
 assert.ok(kitchen.includes("input.idempotencyKey")&&kitchen.includes("state.diningIdempotency"),"duplicate submissions are idempotent");
 assert.ok(kitchen.includes('state.tickets.push(ticket)'),"submitted dining ticket enters the live kitchen queue");
