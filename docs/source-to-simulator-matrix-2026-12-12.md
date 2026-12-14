@@ -1587,3 +1587,12 @@ Where the card does not provide an equipment list, the simulator must not invent
 - Cross-link recipe-card numbers with Culinary Equipment Cards and source instructional chapters; equipment must be image-verified before naming exact card equipment.
 - Confirm local food-safety rules independently before operational deployment of any source-era critical limits.
 - Only after these steps, create structured recipe data and practical case tasks. The current matrix is a source allocation and workflow design record, not a complete machine-readable recipe database.
+
+
+### Targeted gap-closure pass — 2026-12-14
+
+Reopened the previously truncated card windows directly from the PDF:
+- Cards 57–58: Hungarian Goulash Soup and Cream of Cauliflower Soup. Added goulash sequence (render salt pork, sear beef, sweat aromatics/paprika, simmer, staged potato cook, spätzle service) and cream soup sequence (roux/thickener, stock, purée, tempered cream, separately blanched florets).
+- Cards 70–73: Indian Shrimp Curry and chicken cards 71–73. Added shrimp peel/devein, vinegar marinade, coconut/coriander purée, wok aromatics and late shrimp addition; the source chef note says withhold shrimp until near service if the dish will be held. Chicken cards specify 50-cover herbed baked chicken with piece-count check, foil-baked thigh/leg packets, and skewered broiled/grilled chicken with peanut sauce.
+- Cards 82–88: Braised Steak, Beef Fajitas, Japanese Beef and Vegetables (Sukiyaki), Meat Lasagna, Old-Fashioned Beef Stew, Lamb Stew and Shepherd's Pie. Added exact process sequences, portioning and relevant service/holding notes. Notable production details: Fajitas 50 portions with 4-oz meat portion and warning against extended bain-marie hold; Japanese beef is stir-fried in separate stages; meat lasagna 50 portions with layered fillings/noodle handling/rest/cut; stew uses staged searing and vegetable addition; Shepherd's Pie uses 10-lb Duchess potato component and piped top.
+- The targeted pass reduces the earlier extraction gaps in these card ranges. Other long-window truncations still require targeted reopening before machine-readable recipe-object implementation; OCR fractions/units also need source-image validation.
