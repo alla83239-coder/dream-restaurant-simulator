@@ -136,10 +136,9 @@ function createDiningTicket(input){
  const orderId="ORD-"+String(sequence).padStart(3,"0");
  const time=new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
  const ticket={id,order:orderId,table:String(input.table||"Стол 01"),guest:String(input.guest||"Гость"),received:time,due:input.due||"18:55",priority:input.priority==="high"?"high":"normal",recipe:recipeKey,quantity,status:"received",assignee:"",step:0,mise:false,quality:null,history:[time+" · Заказ создан официантом из зала",time+" · Передан на кухню"],station:RECIPES[recipeKey].station,feedback:null,source:"dining-room",guestNote:String(input.note||"")};
- state.tickets.push(ticket);state.selectedTicket=id;state.activeView="board";
+ state.tickets.push(ticket);state.selectedTicket=id;state.activeView="dining";
  if(input.idempotencyKey)state.diningIdempotency[input.idempotencyKey]={ticketId:id,orderId:orderId};
  log("Зал → кухня: "+orderId+" / "+id+" · "+ticket.table+" · "+RECIPES[recipeKey].name+" × "+quantity);
- render();
  return {ok:true,ticketId:id,orderId};
 }
 const api={getState:()=>JSON.parse(JSON.stringify(state)),recipes:RECIPES,staff:STAFF,createDiningTicket:createDiningTicket,openDining:()=>{state.activeView="dining";render()},refresh:render};
