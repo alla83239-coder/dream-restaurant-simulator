@@ -830,3 +830,132 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 5 Unit 5.9.3 Principles of Cooking Meat: **full instructional PDF text-inspected** (7 pages).
 - Meat cuts posters are present in the source; use as visual assets only after matching the diagram labels.
 - Regulatory/temperature/storage values in this textbook are source-era content; verify against current local requirements before using them as compliance rules.
+
+
+## Eighth source-extraction pass — Module 5 Units 5.10–5.11 — 2026-12-14
+
+### Unit 5.10.1 — Pasta
+
+**Source:** `5.10.1. Pasta.pdf`, 9 pages; textbook Chapter 24, pp. 614–622. **Status: full instructional PDF text-inspected.**
+
+- Pasta is a grain-based starch; wheat flour and liquid (water/eggs) are basic ingredients; oil may enrich dough. Commercial dried pasta is commonly semolina (high-protein hard wheat) and should be hard/brittle, snap cleanly, have a dull/pitted surface; smooth shiny dried pasta does not hold sauce as well. Fresh pasta cooks faster, needs refrigeration tightly wrapped, and has short shelf life; kitchen-made fresh pasta requires labour and consistency control.
+- Dried pasta market forms include tube, flat and shaped; common pack sizes include 1-, 5-, 10-lb bags/boxes and 20-lb cases. Dried pasta stores cool/dry at 50–70°F (source text). Fresh/frozen pasta has different handling/storage.
+- Shape and sauce matching examples: angel hair with thin marinara; fettuccini with Alfredo; lasagne sheets for layered casserole; manicotti/cannelloni for stuffing; orzo for pilaf/salad/soup; penne/fusilli with thicker sauces; soba for Asian hot/cold dishes.
+- Pasta may be boiled or baked. Baked pasta is usually partially boiled, filled/layered with sauce and other ingredients, then baked. Meat fillings must be fully cooked before stuffing because the pasta cook/bake time may not safely cook raw meat. Partially cooked tubes must not be overcooked because they continue cooking in the oven and need enough structure to hold filling.
+- General boil procedure: at least 1 gallon water per pound pasta in a sufficiently large stockpot; about 1 oz salt per gallon; bring to full boil, add pasta, stir occasionally, test by tasting; drain in colander. If serving immediately, do not rinse; if serving later, rinse with cold running water, drain, toss gently with a little oil. Fresh pasta is not generally batch-cooked ahead because it softens quickly.
+- Doneness = al dente, tender but firm. Undercooked is hard; overcooked becomes mushy. Cooking time depends on shape, amount of water and altitude. Serve immediately when cooked to order; have sauce, vegetables and garnish ready.
+- Stuffing sequence: select pasta; boil fully/partially; drain and shock; make and chill filling; sauce base in baking dish/hotel pan; pipe filling with pastry bag; cover with sauce; bake per standardized recipe.
+- Leftover cooked pasta can be frozen in serving portions, best with sauce.
+
+**Case mapping**
+- Case 3: select pasta form and sauce/menu match; standardized recipe and portion yield.
+- Case 4: boil-to-order and batch workflows; water/pasta ratio; al dente checks; colander and stockpot selection; sauce/plate timing; stuffing and baked pasta sequence.
+- Case 5: raw meat filling must be cooked before stuffing; sanitation and correct chilling/handling.
+- Case 6: event batch volume, pasta cooking capacity, holding/finishing timing and portioning.
+- Case 7: review overcooked/sticky pasta, low water volume, batch size and service delay.
+
+### Unit 5.10.2 — Rice and Other Grains
+
+**Source:** `5.10.2. Rice and Other Grains.pdf`, 10 pages; textbook Chapter 24, pp. 623–632. **Status: full instructional PDF text-inspected.**
+
+- Rice types: short-grain (most starch, sticky/tender; risotto), medium-grain (firm hot, sticky when cool), long-grain (separate grains, not sticky when correctly cooked).
+- Processing: brown rice is unpolished with hull removed, chewy/nutty and needs more water/time; white rice has outer layers removed, cooks faster with less water but loses some nutrients; enriched white rice has vitamin/mineral coating; converted/parboiled rice is steamed then dried, takes longer and slightly more liquid, stays fluffy/separate on steam table.
+- Specialty rice: Arborio for risotto; jasmine/basmati for side dishes; basmati rinse and 1½ cups water per cup; wild rice is water grass, use 3× water; red rice with earthy flavour. Rice storage: uncooked airtight at room temperature in a dry/dark place; brown rice has shorter shelf life due to retained oil. Cooked rice should be used promptly and refrigerated quickly; source warns of spoilage risk if held at room temperature.
+- Other grains/products: barley (3:1 liquid); oatmeal (2:1); oat berries/groats (4:1); cracked wheat (2:1); couscous (soak, drain, steam; precooked stands about 5 min); kasha (1–1.5:1); semolina; quinoa; triticale; kamut; amaranth; spelt; cornmeal/polenta; hominy; grits; masa harina. The source provides specific uses and preparation methods.
+- Four grain methods:
+  1. Boiling: grain into salted boiling water, simmer until tender.
+  2. Steaming: add correct boiling liquid ratio, cover until absorbed; range, oven, convection steamer or rice cooker.
+  3. Braising/pilaf: sauté grains in fat, optionally aromatics, add seasoned liquid; range or oven; oil coats grains and helps keep them separate; done when liquid absorbed and small holes appear; stand covered 5–10 minutes if needed.
+  4. Risotto: sauté grain; add small amounts of hot liquid gradually, stirring until absorbed, repeat until cooked but still firm; creamy result; serve immediately.
+- Master recipe Polenta: 10 portions × 4 oz; 2 qt water, 1½ tsp salt, 1 lb medium-ground cornmeal. Boil water, salt, gradually add cornmeal while stirring; reduce heat and simmer about 30 minutes until thick and pulling from pot sides; spread ½-inch in oiled pan, rest, cut portions. Hold at 135°F or above (source-era value; current compliance verification required). Lumps persist if not removed before simmering.
+- Grains lose texture quickly if held too long; cool unused grains properly, label/date, refrigerate airtight.
+
+**Case mapping**
+- Case 3: grain variety and menu fit; portion/yield and recipe conversion; rice/grain supplier unit-cost comparison.
+- Case 4: select grain/method/equipment; rice cooker/steamer/pot/hotel pan; liquid ratio; pilaf/risotto sequence; doneness and service.
+- Case 5: cooked-rice time/temperature control and safe cooling; storage and corrective action.
+- Case 6: rice/grain production for 150-person banquet; batch and holding schedule; choose converted rice or service method based on separate-grain holding; portion and yield.
+- Case 7: evaluate texture/clumping/drying and holding-related quality losses.
+
+### Unit 5.11.1 — Fruits
+
+**Source:** `5.11.1. Fruits.pdf`, 10 pages; textbook Chapter 25, pp. 636–645. **Status: instructional text inspected across all 10 pages; the detailed frozen-fruit section was only partially captured in the current extraction, so do not claim every paragraph has been transcribed.**
+
+- Eight categories: citrus, melons, berries, drupes/stone fruit, pomes, grapes, tropical and exotic fruits. Quality characteristics and ripening behaviour differ by category.
+- Fresh fruit can be purchased ripe/unripe, by count/weight, in flats/lugs/cartons; prepared fresh fruit saves labour but may cost more and lose freshness/flavour. Seasonality can guide menu and cost decisions. Source describes voluntary USDA grades Fancy, No. 1, No. 2 and No. 3.
+- Ethylene gas accelerates ripening. Apples, melons and bananas emit large amounts; isolate them from delicate fruit/vegetables. Chilling slows ripening. Some fruits (e.g. citrus/berries) do not ripen further after picking; bananas and some others do; pineapple is described as ripening only on the plant.
+- Canned fruit is sold in syrup, water, juice or solid pack; store sealed cans cool/dry; after opening transfer, label/date/refrigerate. Do not buy dented or bulging cans; source identifies bulging as a possible botulism warning.
+- Frozen fruit: freezing changes texture because cell structure breaks; IQF reduces ice crystals and helps preserve shape; maintain stable 0°F/–18°C or below, reseal moisture-proof containers; thawing may cause softness/mushiness. Dried fruits include raisins, apricots, apples, figs, plums, bananas; use in baking, compotes and chutneys; rehydrate briefly in boiling water; store airtight, labelled/dated, cool and away from sunlight; buy amounts for use within a month.
+- Before cooking: wash, drain, remove stems/peel as needed, cut, remove pits/seeds/core; dip susceptible cut fruit in citrus juice to prevent enzymatic browning.
+- Dry methods: broil/grill quickly to avoid mushiness; rotate 90° for crosshatch; bake fruit in cobblers/stuffed fruit or with meats; sauté sliced fruit in butter/sugar/spices; deep-fry battered banana/pineapple/apple after drying surface.
+- Moist methods: poach fruit in water/syrup at low temperature to retain shape/flavour; simmer fresh/frozen/canned/dried fruit with liquid/sugar/honey/spices for compote/stewed fruit.
+- Overcooking makes fruit mushy; source suggests sugar or acid/lemon juice to help retain firmness. Plate with colour/balance, clean rim; compote in compotier; fruit fondue uses bite-size fruit dipped in chocolate/cream sauce.
+
+**Case mapping**
+- Case 2: seasonal/local sourcing, ripeness, grade, market form, packaging and spoilage.
+- Case 3: menu and dessert/sauce planning by fruit category, seasonality and cooking behaviour.
+- Case 4: fruit prep and dry/moist cooking; browning prevention; texture/doneness; plate/garnish.
+- Case 6: fruit portions, event dessert and buffet prep; prepared vs fresh labour/cost trade-off.
+- Case 7: review waste, ripeness, storage/ethylene and texture outcomes.
+
+### Unit 5.11.2 — Vegetables
+
+**Source:** `5.11.2. Vegetables.pdf`, 13 pages; textbook Chapter 25, pp. 646–658. **Status: full instructional PDF text-inspected.**
+
+- Culinary categories: squash family; roots/tubers; seeds/pods; cabbage family; stems/stalks/shoots; onion family; fruit-vegetables; leafy greens.
+- Fresh produce grading in the source is voluntary; quality cues vary by family (firmness, weight, colour, no blemishes/mould/browning; leafy greens crisp/bright).
+- Starchy vegetables (potatoes, winter squash, onion family) stored dry at 60–70°F in source; most other vegetables at 41°F or below; separate from ethylene-emitting fruits.
+- Potatoes: source storage 45–55°F, dry/dark, not refrigerated; green potatoes contain solanine and must be discarded. Mealy potatoes (starchy) for frying/baking/whipping/purée; waxy for boiling. Market forms fresh, canned, frozen/precut, dehydrated.
+- Preserved vegetables: canned products are cleaned/peeled/cut/cooked; canned/frozen/dried alter flavour/texture/nutrients. Canned uses net weight vs drained weight and packing medium; discard swollen/dented/discoloured cans. Frozen products preserve more colour/nutrients, may be raw/part-cooked/cooked; do not refreeze unused portions; store at 0°F/–18°C or below.
+- Vegetable mise en place: wash just before preparation under cold running water; scrub roots; briefly soak cabbage-family vegetables in salted water; wash leafy greens in water bath and lift out to leave grit behind. Keep cut vegetables refrigerated. Peel only inedible parts; uniform cuts support even cooking. Mandoline has metal carriage to protect fingers.
+- Cut vocabulary and dimensions are given for French fry, brunoise, stick, mirepoix, baton, chips, julienne, fine matchstick, tournée, large/medium/small dice, round, diagonal/bias and chiffonade.
+- Dry methods: broil/grill for caramelization; bake root vegetables; sauté quickly in small fat after mise en place (firm vegetables may need blanching first); deep-fry even pieces, remove excess moisture, usually batter-coated. Do not use flavoured oils for deep-frying.
+- Moist methods: blanch and shock; parboil for partial cooking/strong flavour/skin removal; steam in perforated container; simmer in shallow water; poach in enough simmering liquid to cover; braise in seasoned liquid/sauce and serve the cooking liquid. Green vegetables cook uncovered to let acid escape; red vegetables covered and may need added acid. Use minimum cooking time/liquid to retain nutrients; cook close to service in batches.
+- Doneness is product-specific: fork-tender; leafy vegetables brighter and slightly wilted; assess look, taste, smell and feel, not only time.
+- Master recipe Sweet and Spicy Broccoli, 6 servings × 10 oz: blanch and shock broccoli; blend some florets/stems with sauce ingredients in food processor; distribute over remaining florets; serve immediately. Recipe notes older broccoli has stronger odour.
+- Plate uniformly cut vegetables attractively; source describes entrée-front/vegetables-back, centre entrée with vegetables around, vegetables centre with entrée leaning/sliced around, and bouquetière (three or more vegetables).
+
+**Case mapping**
+- Case 2: receiving and storage by category; potato grade/type and market form; reject green/solanine potatoes, poor produce and unsafe cans.
+- Case 3: menu and recipe design; choose potato type and vegetable cut/method by product and desired texture; standardize prep.
+- Case 4: produce washing/cutting, mandoline safety, uniform cuts, blanch/shock, dry/moist cooking, doneness, plating.
+- Case 5: sanitation, foreign matter, can integrity, storage/ethylene, solanine, cross-contamination and corrective action.
+- Case 6: batch preparation for event, market-form trade-offs, cut uniformity, holding/service timing and portion/yield.
+- Case 7: assess colour, texture, flavour, nutrient retention, waste and delayed holding effects.
+
+### Unit 5.11.3 — Legumes
+
+**Source:** `5.11.3. Legumes.pdf`, 8 pages; textbook Chapter 25, pp. 659–666. **Status: full instructional PDF text-inspected.**
+
+- Legumes include peas, beans, lentils, soybeans and peanuts. Dried legume seeds are pulses. Uses: soups, salads, dips/spreads, snacks, entrées and meat substitutes.
+- Quality: bright colour, uniform size, not marked, shrivelled, damaged or broken. Grades: U.S. No. 1 highest, No. 2 above average, No. 3 medium.
+- Purchase enough for about one month; old legumes need more liquid and longer cooking. Store cool, dark, dry, ventilated; opened packages airtight/moisture-proof, off floor, away from humidity/light; do not refrigerate dry legumes. Canned and preprocessed (pre-soaked) forms are also available.
+- All legumes must be cooked for digestibility; red kidney beans contain a natural toxin destroyed by cooking. Sort out discoloured/shrivelled beans and foreign objects (pebbles/stems), rinse repeatedly until clear; remove floaters. Most require soaking: overnight in 3× water refrigerated, or quick-soak by boiling briefly, covering/resting one hour, then discarding water.
+- Simmer soaked legumes 30 minutes to 3 hours until tender but not too soft; taste to test. Keep cooking liquid while cooling to retain moisture. Rapid-cool using smaller quantities in pre-chilled shallow pans, ice bath, or frozen cold paddles (sanitise paddles).
+- Cooked legumes: label/date/refrigerate and use within three days; freeze airtight/moisture-proof if not used within three days, source says up to six months. Keep enough cooking liquid to cover and retain moisture.
+- Master recipe Lentil Stuffed Zucchini: 6 servings × 11 oz; lentils simmered with water/vegetables about 30 min; zucchini boiled about 15 min, hollowed, filled, topped with Parmesan/breadcrumbs, baked at 350°F for 30 min until tender. Source holding value 135°F or above (verify current requirements before compliance use).
+
+**Case mapping**
+- Case 2: choose dried/canned/preprocessed legumes, assess age/quality, plan soak/cook lead time and storage.
+- Case 3: plant-protein menu design, portion/yield and recipe scaling.
+- Case 4: sort/rinse/soak/simmer/test/cool/finish; stuffed vegetable assembly and bake.
+- Case 5: foreign-body removal, kidney bean cooking, mold/moisture prevention, rapid cooling and storage controls.
+- Case 6: batch soak and long lead-time schedule, event yield/portion calculation and cooling logistics.
+- Case 7: review over/undercooked texture, age-related cook-time, yield, waste and cooling compliance.
+
+### Source-grounded incident opportunities from Units 5.10–5.11
+
+- Pasta: insufficient water or overcrowded pot causes sticky clumps; pasta is not tested and is mushy; pasta intended for bake is fully cooked before assembly; raw meat filling is stuffed into pasta; service ticket arrives but sauce/garnish mise en place is not ready.
+- Rice/grains: brown/white/converted rice uses the wrong liquid ratio; risotto liquid added all at once rather than gradually; pilaf grains are scorched; rice is held too long and clumps/dries; cooked rice remains at room temperature; polenta has lumps or fails to reach the pull-away stage.
+- Fruit: ethylene-sensitive produce stored beside bananas/apples/melons; cut fruit browns; fragile fruit overcooked; damaged/bulging canned fruit accepted; frozen fruit thaws and refreezes; dried fruit used without rehydration.
+- Vegetables: green potatoes accepted; wrong potato type chosen for boiling/frying; cut sizes vary and cook unevenly; leafy greens retain grit; firm vegetables are sautéed without blanching; green/red vegetables cooked with wrong lid/acidity; vegetables cooked/held too long and lose colour/texture.
+- Legumes: old beans planned without extra soak/cook time; foreign material not sorted out; floaters retained; soaking omitted; beans not cooked enough; cooked legumes cooled in deep containers or stored without date.
+- These process faults are source-derived. Rival sabotage, equipment breakdown and guest complaints remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 5 Unit 5.10.1 Pasta: **full instructional PDF text-inspected** (9 pages).
+- Module 5 Unit 5.10.2 Rice and Other Grains: **full instructional PDF text-inspected** (10 pages).
+- Module 5 Unit 5.11.1 Fruits: **all 10 pages opened across batches; frozen-fruit section detail only partially captured**.
+- Module 5 Unit 5.11.2 Vegetables: **full instructional PDF text-inspected** (13 pages).
+- Module 5 Unit 5.11.3 Legumes: **full instructional PDF text-inspected** (8 pages).
+- This completes the main instructional text pass for Module 5 product groups except Unit 5.2–5.6, whose detailed instructional chapters still need full review. Previously inspected Unit 5.1 and Units 5.7–5.9 are recorded above.
