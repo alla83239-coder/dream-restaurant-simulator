@@ -1253,3 +1253,74 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 5 Unit 5.6.2 Sauces: **pages 2–9 text-inspected**; reading guide and final review page not separately captured.
 - Module 5 Unit 5.6.3 Soups: **full instructional PDF text-inspected** (8 pages).
 - This completes the detailed instructional text pass for Module 5 Units 5.1–5.11, with the explicit partial-capture caveats above for 5.6.2 and 5.11.1.
+
+
+## Twelfth source-extraction pass — Module 6 ingredients, biscuits, cookies and pies — 2026-12-14
+
+### Unit 6.1.2 — Bakeshop Ingredients
+
+**Source:** `6.1.2. Bakeshop Ingredients.pdf`, 14 pages; textbook Chapter 26, pp. 687–700. **Status: pages 1–7 text-inspected in this pass; later pages not fully captured.**
+
+- Baking formulas require exact ingredients and exact proportions; substituting the same quantity of a different flour/fat may change texture and taste.
+- Flour: hard wheat/high protein (bread flour) develops more gluten and supports elastic bread dough/volume/chew; soft wheat/low protein (cake/pastry flour) produces tender products. Bread flour for yeast breads/pizza/bagels; cake flour for tender cakes; pastry flour for pies/cookies/muffins/quick breads. Whole-wheat, cracked wheat and non-wheat flours have distinct gluten/texture behaviour and often need blending with bread flour.
+- Liquids (water, milk, cream, eggs, syrup, butter water) must be accurately measured. Water hydrates flour and forms gluten; water temperature adjusts dough temperature. Excess liquid in pie dough creates excess gluten/toughness.
+- Milk/cream affect flavour, texture, crust colour, tenderness and staling; nonfat dry milk can be used dry or reconstituted; buttermilk acid helps produce tender, pale biscuit crumb. Heavy cream tenderizes and is used in toppings/fillings/custards.
+- Fats coat flour and limit long gluten strands, tenderizing product; also affect flavour, moistness, browning, flakiness and leavening. Vegetable shortening has high melting point and supports flaky pie dough/cookies/cakes; emulsified/high-ratio shortening supports high water/sugar and moist cakes; oil spreads through mixture and tenderizes but should not replace solid shortening in formulas requiring flakiness/volume; butter has strong flavour but is 80% fat and softens at room temperature; margarine contains added colour/flavour/water.
+- Sugars/sweeteners add flavour, browning, moisture retention, tenderness, yeast food and meringue stabilization. Types described include molasses, brown, turbinado, coarse/sanding, granulated, confectioners', superfine, corn syrup, maple syrup and honey; storage/handling differ (e.g. airtight brown sugar; honey cool/dry, not refrigerated).
+- The chapter continues with eggs, leaveners and flavourings; their later pages remain to be captured before a complete ingredient taxonomy is claimed.
+
+**Case mapping:** Case 3 formula selection/ingredient specification; Case 4 weigh/measure/temperature and mixing; Case 5 ingredient substitution/storage and allergen/food-safety checks; Case 6 ingredient availability and scaled batch formulation; Case 7 diagnose texture/volume/colour defects from ingredient mismatch.
+
+### Unit 6.3.1 — Making Biscuits
+
+**Source:** `6.3.1. Making Biscuits.pdf`, 8 pages; textbook Chapter 28, pp. 728–735. **Status: full instructional PDF text-inspected.**
+
+- Quick breads are bread/cake-like products without yeast; chemical leavening (double-acting baking powder/baking soda) replaces fermentation/proofing. Ingredients: flour, eggs, fat, sugar, salt, chemical leavener and liquid. Proportions determine dough/batter type. Quick breads include pancakes, biscuits, muffins, scones, waffles and loaf breads.
+- Three mixing methods: biscuit method (cut fat into dry ingredients until cornmeal-like, then add liquid; flaky products); blending method (liquid, sugar, liquid fat and eggs together, then dry ingredients; muffins/fruit breads); creaming method (solid shortening + sugar creamed light/fluffy, eggs added one at a time, then dry/liquid alternated; cake-like muffin texture).
+- Biscuit dough: sift dry ingredients; scale accurately; cut/rub shortening into dry ingredients with paddle/pastry knife; whisk eggs/milk separately; add liquids and mix lightly; turn to floured bench; dust top; knead lightly with fingertips, fold/rotate 90° 5–10 times; dough soft/elastic, not sticky; rest 15 min.
+- Roll ½–1 inch thick, uniform; cut straight down without twisting (twisting deflates and inhibits rise); place with space between on greased/parchment sheet pan; brush egg wash; allow 10 min relaxation; bake at 400–425°F for 8–10 min until lightly browned; cool on wire racks and serve hot.
+- Scrap management: cut close together to reduce scrap; reworked/rerolled dough becomes tougher. Quality: same size, flat tops/straight sides, golden crust, creamy or flaky crumb, light/tender/flaky, layers separate, delicate flavour; bitter taste may indicate excess baking powder/soda.
+
+**Case mapping:** Case 3 select biscuit recipe and method; Case 4 biscuit station execution, mixer attachment/bench tools, dough rest, rolling/cutting, pan layout and bake; Case 5 egg wash/ingredient handling and equipment sanitation; Case 6 scaled breakfast/event biscuit batch and production schedule; Case 7 diagnose tough/flat/deflated/bitter/uneven biscuits.
+
+### Unit 6.4.1 — Cookies
+
+**Source:** `6.4.1. Cookies.pdf`, 8 pages; textbook Chapter 29, pp. 746–753. **Status: full instructional PDF text-inspected.**
+
+- Texture categories: crisp (low moisture, stiff dough, high sugar, spreads more, dries quickly; airtight storage, no refrigeration); soft (low fat/sugar, high liquid; syrups retain moisture; bake until bottoms/edges light golden; airtight, no refrigeration); chewy (high egg/sugar/liquid, low fat; gluten development contributes chew).
+- Six spread factors: flour type (pastry flour medium gluten), sugar type (granulated spreads more than confectioners'), liquid/egg amount, baking soda (relaxes gluten), fat type (butter/margarine spread more than shortening), oven temperature (too low = excessive spread; too high = little/no spread).
+- One-stage method: all ingredients including melted butter/oil at room temperature, accurately measured; paddle on low 2–3 min; scrape bowl. Creaming method: cream sugar/fat/flavourings/salt at room temperature (~70°F) with paddle until light; add eggs in stages at low speed; sift dry ingredients separately; add dry ingredients on low only until incorporated; overmixing develops gluten and prevents proper spread.
+- Five types: drop, rolled, icebox, molded and bar. Drop: scoop equal size onto parchment, space for spread. Rolled: chill dough, roll to 1/8 inch with minimal flour, cut close together; roll scraps once only, discard after second cut. Icebox: log, wrap/chill, slice and bake as needed. Molded: shape; some tuiles/almond lace shaped after baking while warm. Bar: shape long bars, bake and cut; biscotti baked, sliced diagonally and baked again at 375°F until dry/lightly browned.
+- Bake on clean, flat/unwarped pans with parchment; double-pan rich dough to prevent burnt bottoms; reverse racks halfway if baking two sheets. Carryover baking continues after removal; source suggests slightly underbake; wait until firm enough before removing from pans; bottoms/edges light golden brown. Troubleshooting links ingredient errors to spread, crumbly/hard/dry/lack of spread.
+
+**Case mapping:** Case 3 cookie product/formula and texture target; Case 4 batch mixing, portioning, spacing, shaping, oven loading and cooling; Case 5 ingredient accuracy and safe storage; Case 6 large batch/icebox make-ahead workflow; Case 7 quality scoring and root-cause troubleshooting.
+
+### Unit 6.4.3 — Pies
+
+**Source:** `6.4.3. Pies.pdf`, 6 pages; textbook Chapter 29, pp. 764–769. **Status: full instructional PDF text-inspected.**
+
+- Basic pie dough 3:2:1 by weight (3 flour : 2 fat : 1 water). Pastry flour provides enough gluten to hold shape without toughness; cold water/milk at 40°F or below; too much liquid develops excess gluten, too little makes crust fall apart. Vegetable shortening (melting point 90–100°F) is identified as best fat for consistent flakiness; fat particle size determines flake.
+- Dough types: flaky (fat left in walnut-size long flakes or pea-size short flakes) vs mealy (fat blended more fully to coarse-cornmeal texture; less liquid; protects crust from moisture in custard/fruit fillings).
+- Mixing: sift flour/salt; cut/rub fat; add cold liquid; mix only until holds; wrap/chill; can rest overnight; refrigerate no longer than one week; freeze airtight labelled 8–10 oz portions and thaw overnight. Avoid overmixing.
+- Scaling: 9-inch top crust 7 oz, bottom crust 8 oz; add 1 oz top/2 oz bottom per additional inch diameter. Roll uniformly to 1/8 inch, lightly dust, fit pan without stretching/air bubbles; flute edges. Two-crust pie: cold filling, moisten edge with water/egg wash, seal, tuck, flute, optional wash/glaze.
+- Blind baking: pierce shell with fork/dough docker; parchment + dried beans/pastry weights or inverted empty pan to prevent blisters.
+- Fillings: fruit, cream, custard, soft and chiffon. Fruit filling can be ready-made commercial cans/pails or made in-house; cool filling before adding to unbaked shell. Fruit pies bake 400–425°F until golden. Cornstarch sets gel; modified starch resists freeze breakdown; tapioca/flour may cloud filling; pregelatinized starch used where fruit need not be cooked first.
+- Cream pie = cornstarch-thickened egg custard/pastry cream in pre-baked shell; often meringue top. Custard/soft pie filling contains egg and firms during baking; start 400–425°F for 10 min then reduce to 325–350°F; do not overcook. Chiffon filling (cooked fruit or cream + gelatin) folds in meringue, fills prebaked shell and chills.
+- Doneness: custard/soft pie done when no liquid shakes; fruit pie per formula. Custard/cream pies refrigerated; baked fruit pie may stay room temperature; unbaked shells/fruit pies can freeze up to two months.
+- Master Basic Pie Dough: yield 1 lb 8¼ oz (three 8-oz crusts); 12 oz pastry flour, 8 oz vegetable shortening, ¼ oz salt, 4 oz ice-cold water, optional dry milk solids; rub shortening into flour, dissolve salt in water, mix just until sticky, rest/chill, divide and roll.
+
+**Case mapping:** Case 3 dessert menu, formula scaling, pie style/filling/starch selection; Case 4 pie dough mixing, rolling/panning/fluting/blind bake/fill/bake/finish; Case 5 cold dough/filling handling and refrigerated cream/custard storage; Case 6 pie production for buffet/event and batch schedule; Case 7 diagnose tough crust, soggy bottom, leaking filling, overbaked custard and uneven bake.
+
+### Source-grounded incident opportunities from this pass
+- Bakeshop ingredients: wrong flour substituted; too much pie liquid develops gluten; oil replaces shortening and crust loses flake/volume; fat/ingredient temperature shifts dough handling; honey crystallizes after refrigeration.
+- Biscuits: overmix/overknead; twisted cutter deflates; inconsistent thickness/spacing; insufficient rest; excess leavener causes bitterness; reworked scraps become tough.
+- Cookies: wrong fat/sugar/flour changes spread; low oven temperature causes excessive spread; over-creaming or overmixing changes texture; cookies packed too closely; warped pans and no rack reversal cause uneven bake; carryover overbakes.
+- Pies: warm liquid/fat; overmixed dough; wrong fat particle size; stretched crust/air pockets; excess dusting flour; filling too warm; blind-bake blisters; custard overcooked; pie filling too thin or cloudy; cream pie held warm.
+- These faults are source-derived; sabotage and equipment breakdown remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 6 Unit 6.1.2 Bakeshop Ingredients: **pages 1–7 text-inspected; pages 8–14 pending**.
+- Module 6 Unit 6.3.1 Making Biscuits: **full instructional PDF text-inspected** (8 pages).
+- Module 6 Unit 6.4.1 Cookies: **full instructional PDF text-inspected** (8 pages).
+- Module 6 Unit 6.4.3 Pies: **full instructional PDF text-inspected** (6 pages).
+- Module 6 Unit 6.4.2 Cakes and Specialty Desserts remain to be reviewed in detail; prior Reviews and Applications task mapping does not replace instructional chapter review.
