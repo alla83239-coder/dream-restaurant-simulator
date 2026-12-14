@@ -513,3 +513,34 @@ The activity pack is text-inspected across its major task sequence:
 - Module 5 Unit 5.1.3 Moist Cooking Techniques: **full instructional PDF text-inspected** (7 pages).
 - Module 5 Unit 5.7.3 Cooking Fish and Shellfish: **full instructional PDF text-inspected** (7 pages).
 - This is not full inspection of every Module 5 chapter. Other product-group instructional chapters remain to be reviewed.
+
+
+### Unit 5.8 — Cooking Poultry
+
+**Source:** `5.8.2. Cooking Poultry.pdf`, 7 pages; textbook Chapter 22, pp. 576–582. **Status: full PDF text-inspected.**
+
+- The chapter covers roasting/baking, broiling/grilling, pan-frying, deep-frying, pressure-frying, sautéing, simmering, poaching and braising.
+- Roasting temperatures are product-specific: chicken 375–400°F; turkey starts at 400–425°F to brown skin, then reduces to 325°F; duck/goose 375–425°F; squab 400°F; game hen 375–400°F. The chapter describes whole-bird roasting and part-bird baking, high-to-low temperature sequencing, basting larger birds every 15–20 minutes, rack-roasting fatty duck/goose, and barding lean game birds.
+- Carving procedure includes a 20-minute rest, separating leg/thigh joints, removing breast, and slicing across the grain.
+- Broiling/grilling: smaller birds/parts; preheat, prepare and oil/marinate, presentation-side down, rotate 90 degrees for crosshatch marks, brush during cooking and turn safely. The chapter gives 165°F/74°C for 15 seconds.
+- Frying: pan-frying below oil smoking point; deep-frying poultry at 325–350°F; dark meat takes longer than light meat and should be cooked separately; only one layer in fryer basket to avoid cooling oil/greasy product. Pressure-frying is described as faster and at lower temperatures than ordinary frying.
+- Sautéing: thin slices or flattened poultry, small amount of hot fat, presentation side down, turn and verify doneness; deglaze pan for a sauce.
+- Simmering is recommended for older/tougher birds; poaching for whole young/tender birds; fully cover in seasoned stock/liquid. Braising combines searing and moist cooking; chapter sequence uses liquid to cover two-thirds, covered simmering, fork-tender check and 165°F/15-second internal temperature.
+- Stuffing safety: all parts, including stuffing, must reach 165°F/74°C; the chapter recommends cooking stuffing separately and storing prepared wet/dry components refrigerated in a shallow pan, not with raw poultry.
+- Presentation: vegetables, casseroles, wild rice, potatoes, pasta; garnishes may include vegetables, fruits and nuts.
+
+**Case mapping and simulator implications**
+- Case 4: poultry-specific method/temperature selection; high-to-low roasting; basting/barding; grill-mark sequence; separate dark/light meat fryer batches; one-layer basket capacity; sauté/deglaze; simmer/poach/braise; carving and plating.
+- Case 5: raw poultry cross-contamination; stuffed-poultry undercooking; unsafe stuffing storage; internal-temperature verification and corrective action.
+- Case 6: poultry menu for large guest counts, batch planning, fryer/oven capacity, holding and banquet plating.
+- Case 2: whole bird vs parts, edible yield and cost comparison (supported also by Chapter 22 Reviews and Applications).
+- Observable evidence: chosen cut/method; product-specific temperature profile; batch separation; internal temperature/time; stuffing disposition; carving/rest; sauce and plate quality.
+
+### Source-grounded poultry incident opportunities
+
+- Whole turkey is browning too quickly: learner must reduce oven temperature and protect internal moisture.
+- Duck/goose is being basted unnecessarily and becomes greasy; learner must use rack/fat drainage.
+- Fryer basket is overloaded or dark/light meat mixed, causing oil cooling and uneven doneness.
+- A whole stuffed bird reaches target temperature in the meat but stuffing does not; learner must reject unsafe service and use separate stuffing.
+- Older/tough bird is assigned a quick dry method rather than a suitable moist/combination method.
+- These process incidents are grounded in the chapter. Sabotage, mechanical failure and customer complaints remain simulator-authored narrative additions.
