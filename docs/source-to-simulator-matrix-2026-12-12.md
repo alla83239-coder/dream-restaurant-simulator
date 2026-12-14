@@ -689,3 +689,34 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 6 Unit 6.1.1 Bakeshop Formulas and Equipment: **full instructional PDF text-inspected** (13 pages).
 - This chapter confirms equipment labels/functions against the visually inspected Equipment Cards; ambiguous visual items should still be matched to the exact instructional subsection before building a quiz.
 - Module 6 Unit 6.1.2 Bakeshop Ingredients and remaining instructional chapters are not yet inspected.
+
+
+### Unit 6.3 — Making Muffins
+
+**Source:** `6.3.2. Making Muffins.pdf`, 7 pages; textbook Chapter 28, pp. 736–742. **Status: full PDF text-inspected.**
+
+- Muffins use either blending method (liquid fat/oil) or creaming method (solid shortening/fat and sugar creamed first). The creaming method uses a paddle; eggs are added one at a time, then flour/liquid alternated in approximately three additions.
+- Blending method: combine liquids and sugar; sift dry ingredients separately; combine and mix only until dry ingredients are moistened. Batter should remain lumpy; overmixing creates toughness.
+- Portioning: use a portion scoop for uniform volume; fill cups/pans one-half to three-quarters full. Use baking cups for a moist/tender exterior or grease pan for a crust.
+- Quick-bread batter uses chemical leavening, not yeast fermentation. Baking soda needs an acid; baking powder contains both base and powdered acid. Old/poorly stored leavening deteriorates; the source states potency can decline about 10% per month and recommends airtight containers in a cool, dry place, dated for freshness.
+- Muffin bake sequence: conventional oven 385–400°F; portion with scoop without remixing; add garnish/streusel; bake per formula; test by spring-back and golden-brown top; cool pan on wire rack until warm, turn out and cool.
+- Quality rubric: round, dome-shaped tops; uniform size; golden-brown surface; even grain; tender, moist crumb without tunnels; pleasant sweet flavour and no bitter aftertaste from excess leavening.
+- Loaf quick bread: blending or creaming by formula; lightly mix to avoid gluten development; bake in greased loaf pans at 400°F (source procedure), test firm/spring-back or clean skewer; avoid tunnels/stringy crumb from overmixing.
+- Muffin batter may be premade/refrigerated up to three days or frozen up to two weeks; thaw frozen batter overnight in refrigerator.
+
+**Case mapping and simulator implications**
+- Case 3: select method, formula and product variant; calculate yield and portion cost.
+- Case 4: full muffin station—scale, mix correctly, scoop, pan, garnish, bake, test, cool and evaluate. Leavening fault, overmixing, pan-fill and oven timing should be distinct failure modes.
+- Case 5: leavening storage/freshness, contamination and corrective action.
+- Case 6: guest-count change vs fixed ingredient stock; batch yield and portioning; event bake timing and holding/dispatch.
+- Case 7: use appearance/colour/texture/flavour rubric and root-cause analysis.
+
+**Source-grounded incidents**
+- Guest count increases but muffin ingredients are fixed: calculate feasible yield and make a production/portion decision rather than silently multiplying ingredients.
+- Batter is overmixed and becomes tough; batter is mixed again during portioning and loses volume; cups are overfilled; baking powder is old or incorrectly measured; batter is left after mixing instead of baked immediately; oven is overloaded; muffins fail spring-back test; excess leavening creates bitter aftertaste/tunnels.
+- These faults are source-derived; sabotage and equipment breakdowns remain simulator-authored.
+
+### Revised verification ledger — 2026-12-14
+
+- Module 6 Unit 6.3.2 Making Muffins: **full instructional PDF text-inspected** (7 pages).
+- This provides a complete quick-bread production example alongside the full yeast-dough workflow; biscuits and dessert/pastry chapters remain to be inspected.
