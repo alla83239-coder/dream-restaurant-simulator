@@ -1989,3 +1989,14 @@ No speech-to-text/transcription engine is installed on the connected desktop, an
 - Exact letter-to-image matching still requires close crops for Cards 6, 18, 24, 27, 30, 34, 47, 48 and 49; no letter labels are invented.
 - Card 23 size chart, Card 33 scale capacity and other tiny printed values must be checked directly from high-resolution page images before being encoded as data.
 - This pass completes the **page-level visual inventory** of the equipment deck; it does not yet complete operational specifications, safety procedures, equipment-to-recipe crosswalk or interactive implementation.
+
+
+### Erratum — equipment cards 28–30 page association check — 2026-12-14
+
+A second pass against the page-local PDF markers found that the earlier compact summary table's descriptions for Cards 28–30 were shifted across adjacent page groups. Use the following page-heading anchored correction in preference to the earlier rows:
+
+- **PDF p. 31 / Card 29:** carving/serving fork, perforated skimmer/spider and spring-hinged food tongs.
+- **PDF p. 32 / Card 30:** meat tenderizer/mallet, multi-arm cake/pie divider or portion marker, and hand brush.
+- **PDF p. 30 / Card 28:** the serving-tool group (spoons/spatulas) belongs to this card, not the carving-fork/skimmer/tongs group.
+
+The page headings and image groups are associated; exact letter-to-image order for multi-item cards remains subject to close-crop verification. This erratum supersedes the earlier incorrect assignment of Card 29 to the meat mallet/divider/brush group and the earlier statement that Card 30 was unresolved.
