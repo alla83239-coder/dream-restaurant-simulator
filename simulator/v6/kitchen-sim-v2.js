@@ -38,7 +38,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 function selected(){return state.tickets.find(t=>t.id===state.selectedTicket)||state.tickets[0]}
 function recipe(t){return RECIPES[t.recipe]}
 function log(message){state.events.unshift({time:new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"}),message});}
-function statusLabel(s){return ({received:"Получен",acknowledged:"Принят",assigned:"Назначен",mise_en_place:"Mise en place",in_preparation:"В работе",quality_check:"Контроль качества",at_pass:"На раздаче",served:"Выдан"})[s]||s}
+function statusLabel(s){return ({received:"Получен",acknowledged:"Принят",assigned:"Назначен",mise_en_place:"Mise en place",in_preparation:"В работе",quality_check:"Контроль качества",at_pass:"На раздаче",collected:"Забран официантом",served:"Выдан"})[s]||s}
 function canStart(t){return !!t.assignee&&state.incidentResolved}
 function renderBoard(){
  const tickets=state.tickets.map(t=>{const r=recipe(t);return `<button class="ticket-card ${state.selectedTicket===t.id?"selected":""}" data-ticket="${t.id}">
@@ -55,9 +55,10 @@ function renderDetail(){
  const progress=Math.min(100,Math.round(t.step/r.steps.length*100));
  const steps=r.steps.map((s,i)=>`<div class="process-step ${i<t.step?"complete":i===t.step?"current":""}"><span class="step-index">${i<t.step?"✓":String(i+1).padStart(2,"0")}</span><div><b>${esc(s.title)}</b><small>${esc(s.hint)}</small></div>${i<t.step?'<span class="step-done">ГОТОВО</span>':i===t.step?'<span class="step-current">ТЕКУЩИЙ ЭТАП</span>':""}</div>`).join("");
  let action="";
- if(t.status==="served") action='<div class="success-box">Заказ выдан гостю. Цикл тикета завершён.</div>';
- else if(t.quality==="pass") action='<div class="success-box">Контроль качества пройден. Заказ готов к передаче на раздачу.</div><button class="btn primary full" id="toPass">Передать на раздачу →</button>';
- else if(t.status==="quality_check") action=`<div class="quality-box"><b>Контроль качества</b><p>Сверьте блюдо с рецептурой, размер порции, внешний вид и выполнение модификаторов.</p><div class="quality-actions"><button class="btn primary" id="qcPass">✓ Соответствует</button><button class="btn danger" id="qcFail">↻ Нужна переделка</button></div></div>`;
+ if(t.status==="served") action=t.feedback?'<div class="success-box">Заказ выдан. Отзыв гостя записан: '+esc(t.feedback)+'.</div>':'<div class="success-box">Заказ выдан гостю. Зафиксируйте обратную связь.</div><div class="quality-actions"><button class="btn primary" data-feedback="positive">Доволен</button><button class="btn" data-feedback="neutral">Нейтрально</button><button class="btn danger" data-feedback="complaint">Жалоба</button></div>';
+ else if(t.status==="collected") action='<div class="success-box">Официант забрал блюдо с раздачи.</div><button class="btn primary full" id="markServed">Подтвердить подачу гостю →</button>';
+ else if(t.status==="at_pass") action='<div class="success-box">Блюдо принято на раздаче. Ожидается официант.</div><button class="btn primary full" id="collectByWaiter">Официант забрал заказ →</button>';
+ else if(t.quality==="pass") action='<div class="success-box">Контроль качества пройден. Заказ готов к передаче на раздачу.</div><button class="btn primary full" id="toPass">Передать на раздачу →</button>'; else if(t.status==="quality_check") action=`<div class="quality-box"><b>Контроль качества</b><p>Сверьте блюдо с рецептурой, размер порции, внешний вид и выполнение модификаторов.</p><div class="quality-actions"><button class="btn primary" id="qcPass">✓ Соответствует</button><button class="btn danger" id="qcFail">↻ Нужна переделка</button></div></div>`;
  else if(t.step<r.steps.length) action=`<button class="btn primary full" id="nextStep" ${!canStart(t)?"disabled":""}>${esc(r.steps[t.step].action)} →</button>${!t.assignee?'<small class="blocked-note">Сначала назначьте ответственного.</small>':!state.incidentResolved?'<small class="blocked-note">Сначала устраните инцидент с оборудованием.</small>':""}`;
  else action="";
  $("#detailPanel").innerHTML=`<div class="detail-head"><div><span class="eyebrow">TICKET DETAIL · ${t.id}</span><h2>${esc(r.name)}</h2><p>${esc(t.order)} · ${esc(t.table)} · ${esc(t.guest)}</p></div><span class="status-pill ${t.status}">${statusLabel(t.status)}</span></div>
@@ -73,6 +74,9 @@ function renderDetail(){
  const qc=$("#qcPass");if(qc)qc.addEventListener("click",()=>{t.quality="pass";t.status="quality_check";t.history.push("Контроль качества пройден");log(t.id+": контроль качества пройден");render()});
  const fail=$("#qcFail");if(fail)fail.addEventListener("click",()=>{t.quality="fail";t.step=Math.max(0,t.step-1);t.status="in_preparation";t.history.push("Контроль не пройден · требуется переделка");log(t.id+": контроль не пройден, назначена переделка");render()});
  const pass=$("#toPass");if(pass)pass.addEventListener("click",()=>{t.status="at_pass";t.history.push("На раздаче · ожидает официанта");log(t.id+": блюдо передано на раздачу");render()});
+ const collect=$("#collectByWaiter");if(collect)collect.addEventListener("click",()=>{t.status="collected";t.history.push("Официант забрал блюдо с раздачи");log(t.id+": официант подтвердил получение");render()});
+ const served=$("#markServed");if(served)served.addEventListener("click",()=>{t.status="served";t.history.push("Подача гостю подтверждена");log(t.id+": заказ подан гостю");render()});
+ $("#detailPanel").querySelectorAll("[data-feedback]").forEach(b=>b.addEventListener("click",()=>{t.feedback=b.dataset.feedback;t.history.push("Обратная связь гостя: "+t.feedback);log(t.id+": обратная связь гостя записана ("+t.feedback+")");render()}));
 }
 function advance(t){
  if(!canStart(t))return;
