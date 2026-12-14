@@ -1324,3 +1324,83 @@ This sequence should be represented as a staged production workflow with checkpo
 - Module 6 Unit 6.4.1 Cookies: **full instructional PDF text-inspected** (8 pages).
 - Module 6 Unit 6.4.3 Pies: **full instructional PDF text-inspected** (6 pages).
 - Module 6 Unit 6.4.2 Cakes and Specialty Desserts remain to be reviewed in detail; prior Reviews and Applications task mapping does not replace instructional chapter review.
+
+
+## Thirteenth source-extraction pass — Module 6 yeast dough, cake ingredients and desserts — 2026-12-14
+
+### Unit 6.1.2 — Bakeshop Ingredients (completion)
+
+**Source:** `6.1.2. Bakeshop Ingredients.pdf`, 14 pages; textbook Chapter 26, pp. 687–700. **Status: full instructional PDF text-inspected.**
+
+Additional captured content completing the ingredient chapter:
+- Egg products: fresh/frozen/dried; frozen egg products thaw in refrigerator and must not sit at room temperature; dried egg whites are preferred by some bakers for stable meringues.
+- Leavening: air (whipped egg whites), steam (important for puff pastry/croissants), baking soda (requires acid), double-acting baking powder (releases gas with moisture and heat), yeast (fermentation creates CO₂ and alcohol). Baking soda must be mixed thoroughly to avoid aftertaste.
+- Yeast forms: compressed yeast refrigerated, creamy white/crumbly/fresh smell; reject brown/slimy/sour-smelling product. Active dry yeast reactivated at 100–110°F; source says use 50% less active dry than compressed. Quick-rise yeast mixed with dry ingredients, then warm water; unopened/frozen shelf life.
+- Salt controls fermentation and affects gluten/flavour; inaccurate amount or timing harms baked product. Flavourings include extracts/spices; ground spices release quickly and are often purchased in quantities usable within three months.
+- Chocolate/cocoa products: unsweetened, semisweet, white, cocoa powder and Dutch-process cocoa. Chocolate tempering distributes crystals for shiny/creamy finish. Cocoa powder absorbs moisture and contributes structure; Dutch-process uses alkali, darker/milder, and requires formula adjustment if substituted.
+- Additives: nutrients, colouring agents, emulsifiers, thickeners/stabilizers, humectants, bleaching/maturing agents, acidity regulators, fat replacers and bulking agents. Examples in source include lecithin, carrageenan, pectin, modified starch, glycerine, chlorine, potassium bromate, benzoyl peroxide, ascorbic acid, sodium bicarbonate and polydextrose. Treat regulatory use as source-era instructional examples, not current legal permission.
+- Nuts used for flavour/texture/colour; list includes almonds, chestnuts, coconut, hazelnuts, macadamia, peanuts, pecans, pine nuts, pistachios and walnuts.
+- Mixing vocabulary and equipment: beating (vigorous, add air/develop gluten), blending (combine evenly), creaming (fat+sugar, add air), cut-in (solid fat into dry ingredients to target particle size), folding (gentle, preserve air), kneading (develop gluten), sifting (remove lumps/blend/add air), stirring, whipping. Batters have near-equal dry/liquid and pour; doughs contain less liquid and are hand-workable/cuttable. Carryover baking continues after removal and can overbake product.
+
+### Unit 6.2.1 — Yeast Dough Basics
+
+**Source:** `6.2.1. Yeast Dough Basics.pdf`, 8 pages; textbook Chapter 27, pp. 704–711. **Status: full instructional PDF text-inspected.**
+
+- Yeast leavens dough by fermentation: CO₂ bubbles expand; gluten balances gas retention and structure. Dough is flour/meal + liquid paste; a peel slides bread onto oven hearth.
+- Yeast types: compressed, active dry, quick-rise dry. Dry yeast is about twice as strong as compressed; use double dry yeast quantity when substituting compressed for dry, and half as much dry when replacing compressed. Quick-rise uses same proportions as active dry.
+- Yeast temperature sensitivity: growth slows below 34°F; yeast cells die above 138°F; ideal fermentation range 78–82°F. Use before expiry. Compressed yeast softened in a portion of liquid about 85°F; dry active yeast is reactivated in 100–110°F liquid (per Chapter 26 ingredient section); quick-rise is blended with dry ingredients before liquid.
+- Starter = flour, yeast and warm liquid beginning leavening; portion used to leaven dough; sourdough starter available as active dry cultures.
+- Three regular yeast dough classes:
+  - Hard lean: 0–1% fat and sugar; flour/water/salt/yeast; dry chewy crumb, hard crust; crusty rolls, whole-grain/rye/sourdough.
+  - Soft medium: 6–9% fat/sugar; soft crumb/crust; elastic and tears easily; Pullman sandwich bread, dinner rolls, cloverleaf and Parker House rolls.
+  - Sweet rich: up to 25% fat and sugar; soft/heavy/moist; bread flour gluten supports enrichment; adding excess flour toughens; examples coffee cakes, cinnamon buns, doughnuts.
+- Rolled-in-fat yeast dough: fat folded/rolled into dough in alternating layers; steam separates layers in baking, creating flaky texture. Butter must be workable (warm too soft, cold cracks); margarine/shortening may improve handling/cost. Gluten develops during folding/rolling, so little kneading; overdevelopment makes tough/chewy. Sheeters support consistency.
+- Croissants: soft wet dough with bread flour, yeast, cold milk, salt, butter and little sugar; rolled-in fat 25–50% dough weight; light golden, flaky layers, open crumb; may be crescent or gipfel. Danish dough sweeter/richer, egg/milk-enriched, with 10–50% rolled-in fat; softer/flakier/tenderer and more intense flavour than croissant.
+
+**Case mapping:** Case 3 menu/recipe selection and dough type; Case 4 yeast handling, dough class, starter, temperature and rolled-in-fat lamination; Case 5 yeast viability/expiry and safe storage; Case 6 bakery batch and sheeter capacity; Case 7 diagnose poor fermentation, tough dough, dense crumb, broken butter layers and product-quality defects.
+
+### Unit 6.4.2 — Cakes
+
+**Source:** `6.4.2. Cakes.pdf`, 10 pages; textbook Chapter 29, pp. 754–763. **Status: full instructional PDF text-inspected.**
+
+- Five cake types distinguished by mixing method: high-fat/creaming, high-ratio, low-fat/blending, sponge, angel food and chiffon (source lists five cake classes, with sponge/angel food/chiffon as separate foam-related methods).
+- High-fat cakes: creaming method; shortening/fat and sugar creamed, eggs incorporated, dry/liquid alternated; fat traps air for volume/tenderness. High-ratio cakes use emulsified shortening and high liquid/sugar ratio; extra-moist/tender.
+- Low-fat cakes: blending method; oil/liquid and dry ingredients combined according to formula. Foam cakes depend on whipped eggs: sponge warms whole eggs and sugar to create high-volume foam; angel food uses egg-white foam and gradually added sugar; chiffon folds whipped whites into yolk/oil mixture.
+- Meringue peaks/foam handling and folding preserve air; overmixing collapses air cells. Chiffon sequence in source: whip yolks with half sugar; whip whites with remaining sugar to medium/stiff peaks; fold dry ingredients into yolks; gently fold meringue into yolk mixture in portions.
+- Prepare pans before mixing; grease/flour or line parchment; fill ½–⅔ full; spread evenly with offset spatula; avoid overworking; fill same level across layer pans. Tap non-foam cakes to release large bubbles. Fill promptly and bake directly to avoid foam collapse. Creaming-method cake batter scaled by weight; blending method by weight or volume.
+- Pan type/size must match cake: source chart gives high-fat round 8", square 9×9", loaf 2¼×3½×8"; low-fat round 8", sheet 18×26" (½" for jelly/sponge roll), tube 10" (angel food/chiffon) with specified batter weights.
+- Altitude adjustment source examples: reduce leavener 15% at 2,000 ft, 40% at 5,000 ft, 60% at 8,000 ft; above 3,000 ft increase bake temperature 25°F. These are source-specific textbook examples, not universal formula corrections.
+- Bake with level oven/shelves; pans separated for airflow; do not open door/disturb cake before set. Too hot = crust sets before rise/uneven dark crust; too cool = poor texture/volume/collapse.
+- Doneness: cake tester clean; centre springs back; cake pulls slightly from pan. Cool at least 15 min before unmoulding. Special unmoulding for sheet and tube cakes.
+- Icing protects moisture and adds flavour/richness. Types: fudge, simple/French/Italian/German/Swiss buttercream, royal icing. Match icing weight to cake type; simple syrup is sugar dissolved in hot water. Fill layers before icing; crumb coat/tap crumbs; spread evenly from centre to edges, down sides; pipe decorations with pastry bag. Ice cream cake frozen before icing. Store airtight/refrigerated; cover/box decorated cakes against odours; bring to room temperature before service.
+
+**Case mapping:** Case 3 cake type/formula/pan/icing and scaled yield; Case 4 mixing/foam handling, panning, bake/doneness, cooling, filling and icing; Case 5 egg/dairy icing handling and refrigeration; Case 6 tier/layer/sheet cake batch and event schedule; Case 7 diagnose collapse, coarse crumb, uneven bake, dry cake, icing defects and size variance.
+
+### Unit 6.4.2 — Specialty Desserts
+
+**Source:** `6.4.2. Specialty Desserts.pdf`, 5 pages; textbook Chapter 29, pp. 770–774. **Status: full instructional PDF text-inspected.**
+
+- Specialty dessert groups: frozen desserts; custards/puddings; Bavarians, chiffons and mousses. Frozen desserts include ice cream, frozen yogurt, sherbet and sorbet. Custard-style ice cream uses cooked vanilla custard (cream, milk, eggs, sugar, flavourings); American-style has no eggs and is uncooked; gelato is denser. Frozen yogurt adds yogurt; sherbet includes small amount milk/cream; sorbet omits dairy. Churning while freezing incorporates air and keeps ice crystals small.
+- Custards: eggs + milk/cream + flavourings + sweetener; cooked on range/double boiler or baked. Puddings: milk, sugar, eggs, flavourings and cornstarch/cream.
+- Cream desserts food safety: store in food-grade plastic or stainless; do not serve leftover cream-filled products such as éclairs/cream puffs; cover during cooling; cool quickly in shallow pans; use pasteurised eggs for Bavarians/chiffons/mousses.
+- Stirred custard: constant stirring in double boiler/saucepan; less firm than baked custard. Baked custard: egg coagulation thickens; overbaking causes curdling/breaking/watery texture; remove while centre slightly fluid. Temper hot liquid gradually into egg mixture; bain-marie insulates; source oven 325–350°F and double-boiler 165–170°F.
+- Baked custard sequence: blend eggs/sugar/salt/vanilla; scald milk; gradually temper milk into eggs while stirring; skim bubbles; pour into cups in shallow hotel pan; add water halfway up cups; bake at 325°F until set like firm gelatin; cool, label/date, refrigerate covered.
+- Starch-thickened puddings: boil starch in saucepan; pastry cream is an example; mould/chill/unmould. Baked puddings include rice and bread pudding with fruit/nuts.
+- Bavarian cream: whipped cream + gelatin + flavoured custard; bloom gelatin in cold liquid, dissolve in hot custard, cool near set, fold in whipped cream, mould. Gelatin amount critical (too much rubbery, too little fails to hold).
+- Crème anglaise: scald cream/vanilla; whisk egg yolks/sugar; temper with small amount hot dairy; gradually combine over double boiler while whisking; cook to coat-spoon consistency.
+- Chiffon uses meringue instead of whipped cream; mousse uses both meringue and whipped cream; fruit or melted chocolate base. Store egg/cream desserts refrigerated/frozen; ice cream/sherbet at 0°F or below; source serving-softening window 8–15°F for 24 hours (source-era values; verify equipment/product guidance before operational use).
+
+**Case mapping:** Case 3 dessert menu and production choice; Case 4 custard, pudding, crème anglaise, frozen dessert, Bavarian/chiffon/mousse workflows; Case 5 egg/dairy safety, cooling and refrigeration; Case 6 event dessert batch, moulding/freezing/portioning; Case 7 evaluate curdling, set, texture, volume, crystal size and storage defects.
+
+### Source-grounded incident opportunities from this pass
+- Yeast dough: wrong yeast substitution ratio; expired yeast; liquid too hot/cold; excess flour added to rich dough; butter cracks/softens during lamination; over-kneading rolled-in-fat dough.
+- Cake: wrong flour/fat/leavener; foam collapses while waiting for pans; pans overfilled or uneven; oven door opened; temperature mismatch; cake removed too early; icing too heavy; filling squeezes out; cake absorbs refrigerator odour.
+- Specialty desserts: custard curdles from untempered eggs; baked custard overcooks; gelatin too high/low; whipped cream/meringue folded too aggressively; ice cream freezes solid due to poor churning; cream-filled product held over; slow cooling.
+- These faults are source-derived; sabotage and equipment breakdown remain simulator-authored narrative additions.
+
+### Revised verification ledger — 2026-12-14
+- Module 6 Unit 6.1.2 Bakeshop Ingredients: **full instructional PDF text-inspected** (14 pages).
+- Module 6 Unit 6.2.1 Yeast Dough Basics: **full instructional PDF text-inspected** (8 pages).
+- Module 6 Unit 6.4.2 Cakes: **full instructional PDF text-inspected** (10 pages).
+- Module 6 Unit 6.4.2 Specialty Desserts: **full instructional PDF text-inspected** (5 pages).
+- Alongside previously reviewed 6.1.1, 6.2.2, 6.3.1–6.3.2 and 6.4.1/6.4.3, this completes the main instructional content pass for Module 6. Career Spotlight and Culinary Project files still require review.
