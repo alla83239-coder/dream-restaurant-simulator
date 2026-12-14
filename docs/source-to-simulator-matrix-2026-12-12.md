@@ -387,3 +387,48 @@ The activity pack is text-inspected across its major task sequence:
 - Module 6 Reviews and Applications: Chapters 26–29 now **text-inspected** (4 chapter exercise sets, each 3 pages).
 - This is review-task-sheet coverage only. It does not mean every instructional page in each chapter or every recipe card has been transcribed.
 - The reviewed task sheets directly support the production curriculum from cold kitchen, breakfast, stocks/sauces/soups, sandwich/appetizer, seafood, meat, poultry, grains, fruit/vegetables/legumes, yeast bread, quick bread, pastry and desserts.
+
+
+## Fourth source-extraction pass — Culinary Equipment Cards visual review — 2026-12-14
+
+### Equipment-card visual inventory
+
+**Source:** `Culinary Essentials/Culinary_Equipment_Cards.pdf`, 51 pages. Pages 1–2 are cover/copyright; pages 3–51 contain numbered visual cards and labelled callouts. The cards were visually inspected in page batches. OCR alone is insufficient for this source because the equipment names are embedded in images; identifications below are visual identifications, not OCR text.
+
+**Equipment and tool families visibly represented:**
+
+- **Beverage / beverage service:** commercial coffee brewers, hot-water/coffee dispensers and thermal coffee servers.
+- **Temperature control and food storage:** probe/dial and digital thermometers; food-storage containers and lids; ingredient bins; wire shelving; upright, reach-in and under-counter refrigeration; mobile refrigeration/holding cabinet.
+- **Preparation and processing:** commercial meat slicer; planetary mixer with whisk, paddle and dough hook; utility and stainless work tables; can opener; food processor with cutting/shredding discs; juice extractor; bar blender; vegetable-processing/cutting equipment.
+- **Cooking equipment:** commercial dishwasher; deep fryer; range/oven combinations; gas range; griddle; salamander/broiler; commercial microwave; convection oven; tilting skillet/braising pan; steam cabinet/steamer; deck/rotary-style ovens; tilting kettle and large-batch mixing/cooking equipment. Some individual appliance types in the visual set need confirmation against Unit 4.1 instructional descriptions before using a more specific label in learner-facing content.
+- **Holding, transport and service:** heated serving/buffet line; hot-food holding cabinet; insulated food carrier; chafing dish; hotel pans/steam-table pans; mobile carts and work tables.
+- **Measuring and portion control:** portion scoops/disher sizes; ladles; slotted and solid serving spoons; portion/bench scales; digital scales; measuring cups and spoons; measuring containers.
+- **Knives and hand tools:** chef’s, paring, utility, slicer/carving, serrated and specialty knives; knife storage; knife/tool kits; whisks; melon baller; apple corer/slicer; channel/zest tools; cheese grater; bench scraper; tongs; skimmers; spatulas/turners; pastry brush; dough docker; pastry bags and tips.
+- **Straining and processing smallwares:** fine-mesh strainers, chinois/conical strainer, colander, food mill/ricer and related sieving tools.
+- **Cookware and bakeware:** stockpots, saucepans, sauté pans, wok and skillet; sheet pans; mixing bowls; hotel pans; round cake pans; loaf pans; muffin pans; tart/pie pans; tube/angel-food cake pans; ramekins; cake rings/cutters and other pastry moulds; rolling pins.
+
+### Case mapping — equipment as an operational decision
+
+| Case | Equipment use that should be simulated | Observable evidence |
+|---|---|---|
+| 2 — Purchasing & Supply Chain | Receiving thermometers, scales, storage containers, ingredient bins, shelving and refrigeration/holding capacity. | Correct receiving measurement; product condition/temperature decision; suitable storage assignment; capacity/rotation record. |
+| 3 — Menu & Recipe Development | Recipe-appropriate cookware, smallwares, scales, measuring tools, mixers, food processors and bakeware; equipment availability/capacity as a menu feasibility constraint. | Standardized equipment list linked to recipe; measured quantities; batch capacity and yield assumptions; feasible equipment choice. |
+| 4 — Restaurant Opening & First Service | Station setup: range/oven, fryer, griddle, broiler, slicer, mixer, processor, blender, dishwasher, work tables, hand tools and pass/holding equipment. | Equipment-to-task match; safe setup/readiness check; station mise en place; sequence and timing; correct tool selection; doneness and plating. |
+| 5 — Safety, Quality & Emergency Response | Thermometers, refrigeration, hot/cold holding, dishwasher/sanitation equipment, safe knife/tool handling and faulty-equipment isolation. | Measurement record; hold/reject/corrective action; sanitation status; equipment-outage response and safe escalation. |
+| 6 — Catering, Events & Delivery | Batch-capacity equipment, ovens/steamers, large pots/kettles, scales, portion scoops/ladles, hot-holding cabinets, insulated carriers, buffet line and chafing dishes. | Equipment plan against guest count/menu; batch and portion calculations; holding/transport plan; service-line setup. |
+| 7 — Full Restaurant Operation & Critical Review | Equipment availability, utilisation, maintenance/outage impact and bottleneck review across stations. | Evidence-based capacity, downtime, waste, service-speed and quality review; corrective priority. |
+
+### Red-team findings from the equipment source
+
+1. **Do not turn this into a picture-only flashcard quiz.** Identification can be one short onboarding activity, but the main assessment must ask the learner to choose equipment for a concrete task, explain the match through capacity/function, and use it in the production sequence.
+2. **Equipment is not decoration.** A wrong or unavailable tool must affect time, yield, product quality, safety or service capacity. Examples grounded in the source workflows include insufficient refrigeration/storage capacity, unavailable slicer or mixer, wrong pan/oven capacity, fryer capacity/recovery constraints, and inadequate hot holding for banquet batches. Breakdown/sabotage incidents remain simulator-authored narrative events, not textbook claims.
+3. **Separate fixed equipment from smallwares.** The station workflow should identify both: e.g. oven + sheet pan + scale + measuring tools + scraper/brush + timer/thermometer as appropriate. Do not treat selecting “oven” as a complete baking mise en place.
+4. **Match tools to source tasks.** Examples: thermometer for meat doneness and receiving; scales/measures for recipe conversion and baker’s percentage; scoops/ladles for portion control; slicer/knives for meat and sandwich preparation; mixer/proofing/oven/pans for yeast dough; piping bags/tips and choux tools for cream puffs; insulated carriers and hot-holding equipment for catering.
+5. **Do not assume every card is an active asset requirement.** Coffee-brewing equipment and some service items belong in Beverage/Service workflows where relevant; equipment should only appear in the case where the menu, order or incident requires it.
+6. **Visual confidence boundary:** the visual inventory is a first-pass recognition of the pictured items. Before creating a labelled drag-and-drop assessment, cross-check ambiguous commercial appliances and every callout letter against the Unit 4.1 and Unit 4.2 instructional text. Do not infer model-specific operating parameters from the photographs.
+
+### Revised verification ledger — 2026-12-14
+
+- `Culinary_Equipment_Cards.pdf`: **visual review completed for all 51 pages**; equipment families and operational case uses recorded. Exact callout-label transcription and cross-check against Unit 4.1/4.2 remain pending.
+- Equipment visual identification is now no longer wholly pending; it is **visually reviewed, label reconciliation pending**.
+- This pass does not claim that every instructional chapter in Modules 5–6 has been fully read, that all recipe cards are mapped, or that any MP3 track has been content-verified.
