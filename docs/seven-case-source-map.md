@@ -175,3 +175,47 @@ The folder contains the six Culinary Essentials modules, unit PDFs, chapter revi
 4. A later case unlocks only after the previous case is formally closed.
 5. The same source chapter must not be silently rewritten as generic quiz material. Preserve its key concepts, vocabulary, procedures, examples, calculations and Review & Applications tasks; split long source text into sequential reading screens.
 6. Do not mark an end-to-end route as tested until its buttons and state transitions have been exercised in the deployed browser and, separately, in Moodle/SCORM.
+
+
+---
+
+# Approved campaign amendment — Case 08 (2026-12-19)
+
+The filename “seven-case source map” is historical. The approved campaign contains **eight cases**. This amendment supersedes the seven-case count above and the former post-game franchise placement. It does not change the separate eight-mission Module 1 safety sequence.
+
+## Case 08 — Michelin Celebration & Franchise
+**Status:** approved campaign case; exact source-page mapping and implementation remain to be verified.
+
+**Purpose:** plan and execute a high-profile gala banquet celebrating the restaurant's Michelin stars, then evaluate whether the restaurant can responsibly expand through franchising.
+
+**Culinary Essentials source candidates to inspect and map page by page:**
+- Culinary_Catering_Activities.pdf.
+- Module 4 — Professional Kitchen: Career Spotlight — Banquets and Catering.
+- Unit 4.1.3 — Holding and Service Equipment.
+- Unit 4.4 — Creating Menus: menu planning/design and pricing.
+- Unit 4.5 — Standardized Recipes and recipe measurement/conversion.
+- Unit 4.6 — Calculate Food Costs / Manage Food Cost Factors.
+- Module 1 — Culinary Safety: HACCP, The Flow of Food and relevant safety controls.
+- Culinary_Equipment_Cards.pdf, Culinary_Math_Skills.pdf, Culinary_Recipe_Cards.pdf.
+- Business_Plan_Project_Template_CE.pdf for expansion planning.
+
+These are candidates, not proof that every page has been imported or verified. Record exact page/task, coverage, implementation location and QA status before marking Verified.
+
+**EXCELLENT! source mapping:** inspect the actual coursebook, module worksheets, dossier worksheets, tests and audio. Candidate domains include banqueting, menu design, service, dietary communication, event planning, professional correspondence, management and business expansion. Do not infer a module/page/track from topic similarity. Uninspected material remains Pending inspection.
+
+**Language Lab:** dedicated Case 08 lab with source-backed reading/listening/vocabulary/grammar/writing/speaking where supported. Professional outputs may include event proposal, menu presentation, staff briefing, supplier communication, event report, press/VIP communication and franchise pitch. Original scenario prompts must be marked Project-authored.
+
+**Operational sequence:** (1) receive and validate gala brief, covers, VIP and press requirements; (2) design special menu linked to the restaurant concept and controlled recipes; (3) calculate yields, portions, demand, food cost, price, labour and margin; (4) confirm suppliers, quantities, delivery windows and receiving/stock plans; (5) build production schedule, mise en place, stations, staffing and equipment plan; (6) configure floor/table plan, service sequence, ticket routing, kitchen/bar production and pass/QC; (7) execute banquet with persistent incidents and guest feedback; (8) manage VIP/media/reputation ethically; (9) evaluate franchise terms, investment, royalties, training/support, brand/recipe standards, supply-chain capacity, quality assurance, risks, cash flow and scalability; (10) submit documented go / conditional-go / no-go decision and final evidence report.
+
+**Unexpected events:** supplier shortfall, delayed delivery, equipment failure, production bottleneck, staffing gap, dietary/allergen change, VIP request, press issue and guest complaint. Each incident requires trigger, evidence, affected systems, responsible role, response options, consequences, recovery and persistent record.
+
+**Required deliverables:** gala brief; special menu and recipe pack; budget/costing/margin report; purchasing/receiving records; production/station/staff plans; floor plan and event run sheet; incident register; guest/VIP/press feedback; franchise feasibility model and risk register; expansion decision; final Case 08 report.
+
+**Shared-state rule:** Case 08 uses the same restaurant, menu, recipes, stock lots, staff, suppliers, guest records, finance, incidents and eight KPIs established in Cases 1–7. It is not a disconnected event minigame. The six approved recurring characters retain their roles and coordinate the case.
+
+## Campaign-wide reconciliation
+- Campaign routing/unlocks: eight cases.
+- Case 5 is the intensive safety/quality case; its eight nested safety missions are not campaign cases.
+- Case 7: Full Restaurant Operation & Critical Review.
+- Case 8: Michelin Celebration & Franchise, not a post-game bonus.
+- Migrate runtime navigation, progress, reports, SCORM state, documentation and QA to eight cases. Do not claim completion until Case 08 is implemented and tested.
