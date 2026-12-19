@@ -6,7 +6,7 @@ Status: first source-based curriculum slice implemented; not the full Case 1 cur
 
 | Source | Inspected content | Implementation |
 |---|---|---|
-| Unit 2, Chapter 3.3, “Entrepreneurship Opportunities”, pp. 73–78 | Full six-page PDF extraction inspected | Screens 1–5 and Review/Applications screen: entrepreneurship, ownership models, franchise, business plan, legal/recordkeeping context, review tasks |
+| Unit 2, Chapter 3, Section 3.3, “Entrepreneurship Opportunities”, pp. 73–78 | Full six-page PDF extraction inspected | Screens 1–5 and Review/Applications screen: entrepreneurship, ownership models, franchise, business plan, legal/recordkeeping context, review tasks |
 | Business Plan Project Template, 20 pages | Full PDF extraction inspected | Screens 7–9: complete table-of-contents structure, detailed section requirements, supporting evidence |
 | Unit 2, Chapter 3.1 “Careers in Foodservice” | PDF inspected; career roles and kitchen brigade extracted | Not yet implemented; reserved for role/organisation lesson |
 | Unit 2, Chapter 3.2 “Foodservice Trends” | File identified; content extraction pending | Pending |
