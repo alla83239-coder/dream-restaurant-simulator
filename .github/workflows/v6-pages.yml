@@ -2,7 +2,7 @@ name: Publish Golden Service Quest preview
 
 on:
   push:
-    branches: [main]
+    branches: [main, architecture-v2-red-team]
     paths:
       - "simulator/**"
       - ".github/workflows/v6-pages.yml"
