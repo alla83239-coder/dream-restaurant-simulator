@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 var screens=[
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · PAGES 73–74',title:'Entrepreneurship and small-business opportunities',body:`## Reading guide
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · PAGES 73–74',title:'Entrepreneurship and small-business opportunities',body:`## Reading guide
 
 **Key concepts:** Identify small-business opportunities available in foodservice. Describe the function of a business plan.
 
@@ -30,7 +30,7 @@ Disadvantages:
 ### Partnership example from the source
 
 Michelle invested $15,000 and Alonzo invested $25,000 in their deli. Their net profit for the first year was $30,000. Their agreement distributes profit in proportion to investment. Calculate each partner’s share by finding each investment as a fraction of the total investment, then multiplying by the net profit.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · PAGE 75',title:'Independent, chain and franchise restaurants',body:`## Foodservice businesses
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · PAGE 75',title:'Independent, chain and franchise restaurants',body:`## Foodservice businesses
 
 There are three patterns of restaurant ownership: **independent, chain, and franchise**.
 
@@ -53,7 +53,7 @@ Franchises can be expensive to own and operate. The owner needs substantial fund
 **Advantages:** ownership and creative control; job satisfaction; earning potential as the business grows.
 
 **Disadvantages:** financial risk and high overhead costs; competition; no guarantee of success. The source notes that expenses and overhead can be high. An overhead cost is an expense other than food and wages.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · PAGES 75–76',title:'Foodservice management and the business plan',body:`## Foodservice management opportunities
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · PAGES 75–76',title:'Foodservice management and the business plan',body:`## Foodservice management opportunities
 
 A foodservice consultant offers advice and information to foodservice business owners and managers. Advice may cover menu design, kitchen operations, pricing and cost control, or marketing. An employee recruiter helps businesses find suitable employees.
 
@@ -80,7 +80,7 @@ A **business plan** is a document that describes a new business and a strategy t
 - Growth Plan — how the business will expand.
 - Contingency Plan — plans to minimize business risks.
 - Cover page, title page, table of contents and supporting documents.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · PAGE 77',title:'Forms of business ownership',body:`## Types of business ownership
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · PAGE 77',title:'Forms of business ownership',body:`## Types of business ownership
 
 ### Sole proprietorship
 
@@ -105,7 +105,7 @@ A corporation is created when a state grants an individual or group a charter wi
 **Advantages:** financing is easier than in other forms; shareholder financial liability is limited.
 
 **Disadvantages:** setup is expensive; record keeping can be time-consuming and costly; taxes may be higher.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · PAGE 78',title:'Government requirements, licensing and records',body:`## Government requirements
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · PAGE 78',title:'Government requirements, licensing and records',body:`## Government requirements
 
 The source describes the U.S. economic system as a free enterprise system: businesses or individuals may buy and sell products and set prices with little government control. Businesses are still subject to controls such as workplace safety standards, price controls and fair-wage laws.
 
@@ -120,7 +120,7 @@ Before setting up a foodservice business, an owner needs a license granting perm
 Accurate, updated financial records are necessary to run a successful business. These include detailed accounts of income and spending. Records may be kept by the owner or an accountant, including with record-keeping software.
 
 **Jurisdiction note:** These are the requirements described in the U.S.-focused textbook. They are not a statement of current Russian or Dutch licensing, zoning, insurance or employment law.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3.3 · REVIEW KEY CONCEPTS · PAGE 78',title:'Reviews and Applications',body:`## Review Key Concepts
+{source:'CULINARY ESSENTIALS · UNIT 2 · CHAPTER 3 · SECTION 3.3 · REVIEW KEY CONCEPTS · PAGE 78',title:'Reviews and Applications',body:`## Review Key Concepts
 
 1. Describe foodservice management entrepreneurship opportunities.
 2. List the components of a business plan.
