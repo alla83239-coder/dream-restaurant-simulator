@@ -260,6 +260,86 @@ Complete and explain:
 3. If a business does not monitor costs, it ________ (risk) its financial performance.
 
 **Audio control:** The OCR identifies listening tasks, but audio filenames/tracks have not been verified against the supplied audio library. No track numbers are assigned.`},
+{source:'CULINARY ESSENTIALS · UNIT 2 · SECTION 3.2 · FOODservice TRENDS · PAGES 67–72',title:'Foodservice trends and changing guest needs',body:`## Track the market, not just the menu
+
+The textbook defines a **trend** as a general preference or dislike within an industry. Foodservice trends may be influenced by society, culture, ethnic diversity, population changes and the economy. Foodservice operations track and analyse trends to understand changing customer needs.
+
+The source identifies seven trends:
+- More theme and chain restaurants.
+- Family-friendly restaurant atmospheres.
+- Interest in ethnic foods.
+- Foodservice expansion in sports facilities.
+- Special events and private parties centred around food.
+- Demand for healthier food options and environmentally friendly restaurants.
+- Supermarkets offering prepared and packaged ready-to-eat meals.
+
+### Factors affecting demand
+
+Family structure and schedules influence where and when people eat. Working hours and limited time increase demand for convenient takeaway and delivery. Customers may seek healthier choices, varied cuisines and value for money.
+
+### Commercial and non-commercial operations
+
+A non-commercial operation works to cover daily expenses such as wages and food costs. A commercial operation aims to earn more than its daily expenses, creating profit. The source gives schools and hospitals as non-commercial examples and fast-food chains and fine-dining restaurants as commercial examples.
+
+### Application
+
+For the proposed restaurant, identify three relevant trends. For each, state the evidence you would collect, the guest segment affected and the operational implication. Do not treat a trend as proof of local demand without research.`},
+{source:'CULINARY ESSENTIALS · UNIT 2 · SECTION 3.1 · CAREER OPTIONS · PAGES 61–66',title:'Foodservice roles and organisational structure',body:`## Careers across foodservice
+
+The textbook distinguishes management and non-management career opportunities. Management opportunities include research chef, food scientist, catering director, kitchen manager and executive chef. Non-management roles include cashier, cook, server, sous chef and host.
+
+Restaurant job opportunities vary by format. Quick-service operations may employ managers, cashiers, prep cooks, line cooks, dishwashers and cleaners. Full-service restaurants may add dining-room managers, hosts, servers, bussers, kitchen managers, sauté cooks and pantry chefs. Fine-dining operations may include a maître d’, head server, captain, executive chef, sous chef and pastry chef.
+
+## Management layers
+
+- **Employees** perform operational roles such as cooking, serving and cleaning.
+- **First-line managers / supervisors** directly manage kitchen and service employees.
+- **Middle managers** coordinate first-line managers and help ensure rules are followed.
+- **Top managers / administrators** set policies and procedures and make major decisions about sales, personnel and finance.
+
+### Application
+
+Assign responsibilities for the concept-development stage to the six-person operating team. Distinguish decision authority from specialist advice. Explain which roles will be needed at opening and which may be combined in a small operation.`},
+{source:'CULINARY ESSENTIALS · UNIT 3 · SECTION 7.1 · MANAGEMENT BASICS · PAGES 169–177',title:'Management skills, communication and cost control',body:`## The manager’s responsibilities
+
+The textbook identifies communication, time management, resource management and leadership as core management skills. Managers must understand business and facility needs as well as staff needs.
+
+A communication lapse can affect the operation. Effective managers listen to employees and customers, maintain an open-door approach and address problems. When handling complaints, the source recommends listening attentively, acknowledging frustration, responding promptly, offering compensation when appropriate, reassuring the guest, identifying the cause and preventing recurrence.
+
+## Time and labour management
+
+Managers balance employee availability, seating sections and shift coverage. Overstaffing occurs when too many employees are scheduled, increasing labour expense and reducing productivity. Scheduling should match staffing to forecast demand and service requirements.
+
+## Profitability and controls
+
+The chapter introduces direct and indirect labour, human resources, cost orientation, income, expenses, profit and loss statements, forecasting, bookkeeping, break-even analysis, food-cost percentage and inventory percentage.
+
+### Application
+
+Create a first staffing assumption for the concept. Identify service periods, roles required, coverage risks and the evidence still needed to calculate labour cost. Do not enter invented wage rates as real costs.`},
+{source:'CULINARY ESSENTIALS · UNIT 3 · SECTION 7.3 · FOODSERVICE MARKETING · PAGES 187–192',title:'Marketplace analysis, positioning and public relations',body:`## Analyse the marketplace
+
+The textbook defines the marketplace as the location, people and atmosphere of a geographic area. Before opening, a foodservice business researches location, customer base, competition and trends.
+
+### Location
+
+Consider access, traffic patterns, affordability, physical condition, renovation needs, why a previous owner left, nearby activity, parking and future development.
+
+### Customer base
+
+The **clientele** is the business’s main customer group. A **market segment** is a group with shared characteristics. The **target market** is the segment the business most wants to attract. The source distinguishes focused targeting from mass marketing.
+
+### Competition
+
+A competitor offers similar products or services. Research how many competitors exist, how close they are, what they offer and how the proposed operation will be meaningfully different.
+
+### Trends and positioning
+
+A current opportunity may change as the area develops. Positioning shapes what potential guests think the restaurant offers in food and service. Public relations and promotion help communicate that position.
+
+### Application
+
+Prepare a marketplace evidence checklist for the proposed site: footfall by daypart, access, parking, rent, local demographics, direct and indirect competitors, menu prices, nearby employers/events, planned developments and guest interviews. Separate verified observations from assumptions.`},
 {source:'PROJECT-AUTHORED · CASE 01 · APPLICATION',title:'Apply the source material to the restaurant brief',body:`## Build the first evidence-backed concept brief
 
 Use the preceding source material to prepare these sections before you approve an investment:
