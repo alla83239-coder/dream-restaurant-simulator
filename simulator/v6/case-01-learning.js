@@ -260,7 +260,7 @@ Complete and explain:
 3. If a business does not monitor costs, it ________ (risk) its financial performance.
 
 **Audio control:** The OCR identifies listening tasks, but audio filenames/tracks have not been verified against the supplied audio library. No track numbers are assigned.`},
-{source:'CULINARY ESSENTIALS · UNIT 2 · SECTION 3.2 · FOODservice TRENDS · PAGES 67–72',title:'Foodservice trends and changing guest needs',body:`## Track the market, not just the menu
+{source:'CULINARY ESSENTIALS · UNIT 2 · SECTION 3.2 · Foodservice Trends · PAGES 67–72',title:'Foodservice trends and changing guest needs',body:`## Track the market, not just the menu
 
 The textbook defines a **trend** as a general preference or dislike within an industry. Foodservice trends may be influenced by society, culture, ethnic diversity, population changes and the economy. Foodservice operations track and analyse trends to understand changing customer needs.
 
