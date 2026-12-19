@@ -13,6 +13,13 @@ Status: first source-based curriculum slice implemented; not the full Case 1 cur
 | Module 2 “Reviews and Applications” | File identified; content extraction pending | Pending |
 | Module 3, Section 3.1.1 “Management Basics” | File identified; content extraction pending | Pending |
 
+
+| Unit 2, Section 3.1 “Career Options”, pp. 61–66 | Career paths and management layers inspected | Screen 14 |
+| Unit 2, Section 3.2 “Foodservice Trends”, pp. 67–72 | Trend drivers, seven trends, commercial/non-commercial operations inspected | Screen 13 |
+| Unit 3, Section 7.1 “Management Basics”, pp. 169–177 | Management roles, communication, complaints, scheduling and cost-control vocabulary inspected | Screen 15 |
+| Unit 3, Section 7.3 “Foodservice Marketing”, pp. 187–192 | Marketplace, location, clientele, segments, competition, trends and positioning inspected | Screen 16 |
+| Unit 2, “Chapters 2.1–2.3 Reviews and Applications”, 3 pages | Chapter review/application tasks inspected | Review and Applications extension pending |
+
 ## EXCELLENT! (aligned language curriculum)
 
 | Source | Inspected content | Implementation |
