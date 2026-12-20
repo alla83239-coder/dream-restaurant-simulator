@@ -1,6 +1,6 @@
 # Restaurant Operations Runtime — prototype specification
 
-**Status:** implementation prototype; browser and Moodle QA pending.
+**Status:** implementation prototype; isolated headless-browser smoke test passed; full application and Moodle QA pending.
 
 ## Included desktop applications
 - Management Dashboard
@@ -32,7 +32,7 @@ Two explicit training incidents can be triggered:
 
 Each incident records evidence, affected systems, responsible role, response and recovery notes. Choosing to ignore or merely document leaves the incident unresolved.
 
-## Known limitations
+## Validation completed\n- JavaScript parser check passed for the existing safety runtime, campaign shell, Case 1 learning module and operations runtime.\n- A local headless Chromium smoke test loaded the actual branch scripts in a minimal host page and exercised the Dining Room → Kitchen/Bar flow.\n- Verified declared-allergy hold, cancellation of the milk-containing line, manager verification, independent station-line progression through service, remake availability and persistence after page reload.\n- No JavaScript page errors were reported during that smoke test. The test did not connect to Moodle or validate the complete production page/assets.\n\n## Known limitations
 - Training prototype, not a live POS or certified food-safety tool.
 - Sample stock is not linked to standardized recipes, yields, units of measure, supplier orders, invoices or real receiving records.
 - No full remake workflow yet; cancelled production is recorded as waste when stock has been consumed.
