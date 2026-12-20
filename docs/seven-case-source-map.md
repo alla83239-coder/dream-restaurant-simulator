@@ -205,3 +205,26 @@ The filename “seven-case source map” is historical. The approved campaign co
 - Case 7: Full Restaurant Operation & Critical Review.
 - Case 8: Michelin Celebration & Franchise, not a post-game bonus.
 - Update runtime navigation, progression, reports, SCORM state and QA to eight. Do not claim completion until Case 8 is implemented and tested.
+
+
+## Campaign resolution — 20 December 2026
+
+This map now documents the eight-case narrative campaign. The previous seven-case title is historical; the approved Case 08 is **Michelin Celebration & Franchise**. Case 07 remains the integrated full-restaurant operation and critic review. Module 1's eight safety missions, including Final Safety Audit, are a distinct learning sequence and are not campaign case IDs.
+
+### Case 08 — Michelin Celebration & Franchise
+**Verified Culinary Essentials sources**
+- Module 4 — Career Spotlight: Banquets and Catering, pp. 368–369: client-led event design, menu/decor/setup, forecasting and food/beverage budgets, interpersonal and listening skills, coordination with chef and operations, banquet/catering roles.
+- Module 4 — Unit 4.4.2: Menu Planning and Design, pp. 313–316: variety, balance, placement, serving size, proportion, visual appeal, nutrition, flexibility, food-allergy information and truth-in-menu accuracy.
+- Module 4 — Unit 4.5: Standardized Recipe Basics: recipe yield, portions, ingredients, method and consistent production controls (verify individual recipe-card data against the PDF before encoding values).
+- `Culinary_Catering_Activities.pdf`, Catering Project 2 — Sit-Down Banquet: event theme and guest brief, banquet menu and portions, room arrangement, equipment/rental costs, catering contract, work schedule, portfolio and performance evaluation.
+- Supporting templates in the same activity pack: Catering Contract (C-13), Catering Equipment Checklist (C-14), Catering Work Schedule (C-15), room arrangement and menu planning worksheets.
+
+**Verified EXCELLENT! alignment**
+- Module 5 — Menus: menu planning, tasting-menu language, menu descriptions, menu types, dietary requirements and comparatives.
+- Module 7 — Service: guest welcome, table service, beverage service, professional complaint responses and service vocabulary.
+- The new Case 08 Language Lab uses original applied tasks and clearly labels source references; it does not claim that its custom scenario text is verbatim coursebook content.
+
+**Equipment and recipe audit still required**
+- Cross-check `Culinary_Equipment_Cards.pdf`, `Culinary_Recipe_Cards.pdf`, `Culinary_Math_Skills.pdf` and the standardized recipe project against every proposed gala dish and station.
+- Do not invent equipment capacities, yields, cooking temperatures or legal limits. Capture source page/card references and mark uncertain values Pending verification.
+- The live kitchen board must use the restaurant's actual approved menu/recipe data rather than decorative placeholder tickets.
