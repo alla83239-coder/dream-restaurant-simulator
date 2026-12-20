@@ -105,3 +105,8 @@ Do not delete Case 08, move it silently, or relabel it as a seventh case. Recomm
 This is a static red-team audit based on the named repository files. No runtime code was changed by this audit. No browser interaction, deployment validation or live Moodle test is claimed.
 
 **Decision:** proceed with a compatibility-first domain layer and vertical slice. Keep the Case 08 curriculum conflict open as a tracked dependency; do not resolve it by deleting or silently renumbering existing content.
+
+
+## Superseded campaign resolution — 20 December 2026
+
+The earlier recommendation to retain a seven-case campaign was based on the then-current master plan and is superseded by the explicit eight-case campaign decision. Campaign Case 08 is Michelin Celebration & Franchise. The Module 1 Final Safety Audit remains a separate project, with separate state and completion handling. The old audit's statement that runtime Case 08 is Final Safety Audit is historical and must not guide campaign routing. This branch contains an initial implementation; static checks have passed, but browser, learner-state migration and Moodle testing remain open.
