@@ -318,3 +318,12 @@ The restaurant prepares a gala banquet celebrating its Michelin stars. The event
 
 ## Campaign cases vs. safety missions
 The eight Module 1 safety missions are nested within the safety strand. They are not the eight campaign cases. Case 5 is the intensive safety/quality case; safety practices continue throughout all eight cases. Review runtime routes, dashboard labels, progress, unlocks, reports, SCORM state, tests and release notes for obsolete seven-case counts. Changing a displayed number without implementing Case 8 is not completion.
+
+
+## Campaign scope clarification — 20 December 2026
+
+The approved narrative campaign is **eight cases**, not seven. Case 07 is Full Restaurant Operation & Critical Review; Case 08 is Michelin Celebration & Franchise. The separate eight-item Module 1 safety mission sequence (including Final Safety Audit) remains intact and must not be merged into campaign case numbering.
+
+Case 08 is a full operational capstone: event brief, gala menu and recipe control, VIP/press guest journey, room/equipment/staffing plan, production schedule and kitchen pass, live incident response, event P&L, and franchise feasibility/pilot decision. The Case 08 Language Lab is source-aligned to Culinary Essentials Banquets and Catering, Unit 4.4 menu planning, standardized recipes, and EXCELLENT! Modules 5 and 7. Its custom tasks are project-authored applications, not copied coursebook exercises.
+
+Implementation status: an initial isolated runtime integration exists on branch `fix/eight-case-michelin-integration`. It is not yet a production release; browser regression, saved-state migration and live Moodle SCORM testing remain outstanding.

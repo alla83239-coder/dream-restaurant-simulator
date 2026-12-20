@@ -287,3 +287,14 @@ After the final result, allow the player to choose a new location (suburb, city 
 - SCORM 1.2 package builds and its manifest includes all required assets.
 - GitHub Pages preview and package build pass CI.
 - Browser and LMS testing are reported separately; never claim Moodle testing without a real LMS launch.
+
+
+## Approved campaign resolution — 20 December 2026
+
+The production campaign contains **eight narrative cases**. The previous seven-case statement is superseded. Case 07 remains the integrated restaurant operation and critic review; Case 08 is a full Michelin recognition gala and franchise-readiness capstone, not an epilogue. Module 1's eight safety missions remain a separate learning sequence.
+
+Case 08 operational deliverables: client/event brief and guaranteed guest count; gala concept and VIP/press guest journey; balanced multi-course menu; standardized recipe/yield/portion and allergen controls; event budget and supplier confirmation; room arrangement, equipment checklist and staffing; production schedule and kitchen pass; live incident response; event financial review; franchise feasibility and pilot gates.
+
+Source alignment verified against the connected Culinary Essentials library: Module 4 Career Spotlight — Banquets and Catering (pp. 368–369); Unit 4.4.2 Menu Planning and Design (pp. 313–316); Unit 4.5 Standardized Recipe Basics; Culinary Catering Activities — Catering Project 2 (Sit-Down Banquet). Language Lab source spine: EXCELLENT! Module 5 — Menus and Module 7 — Service. Case 08 Language Lab tasks are original applications of those sources, not copied textbook exercises.
+
+Implementation note: the new Case 08 workflow is a separate module from `case08-project.js`. The existing Final Safety Audit remains preserved as its own project/mission and must not be relabelled as the Michelin case.

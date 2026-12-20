@@ -279,3 +279,10 @@ The first implementation is not accepted until all tests below pass in a real br
 10. Only then expand the same shared contracts into other case workflows.
 
 **Current implementation status:** none of the contracts in this document should be described as implemented until the corresponding runtime code and acceptance tests exist and pass.
+
+
+## Campaign identifier correction — 20 December 2026
+
+Campaign case identifiers are `case_01` through `case_08`. `case_07` is Full Restaurant Operation & Critical Review; `case_08` is Michelin Celebration & Franchise. Module 1 safety missions retain their separate identifiers `m1_mission_01` through `m1_mission_08`; Final Safety Audit is not campaign `case_08`.
+
+Case 08 evidence objects should cover event brief/guest count, menu and standardized-recipe references, equipment and room plan, staffing and work schedule, production tickets/pass checks, incident records/corrective actions, event revenue/costs, franchise workstreams and pilot go/no-go decision. Persist these as additive, versioned state; do not overwrite or discard legacy learner state.
