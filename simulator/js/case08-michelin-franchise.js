@@ -28,6 +28,7 @@
   function state() {
     S.academy = S.academy || {};
     var a = S.academy.michelinCase8 = S.academy.michelinCase8 || {};
+    S.academy.case8 = S.academy.case8 || { approved:false, incident:{equipment:null,allergen:null} };
     a.fields = a.fields || {};
     a.completed = a.completed || {};
     a.incidentActions = Array.isArray(a.incidentActions) ? a.incidentActions : [];
@@ -40,7 +41,7 @@
     return Number.isInteger(n) && n >= 0 && n < 8 ? n : 0;
   }
   function complete(key) { return !!state().completed[key]; }
-  function allComplete() { return KEYS.every(complete); }
+  function allComplete() { return KEYS.every(complete) && !!(S.academy.case8 && S.academy.case8.approved); }
   function choice(field, value, label, selected) {
     return '<button type="button" class="m8-choice '+(selected===value?'selected':'')+'" data-action="michelin-choice" data-field="'+field+'" data-value="'+value+'">'+label+'</button>';
   }
@@ -72,7 +73,7 @@
     } else if(i===3) {
       html = '<div class="m8-grid">'+
         '<label class="m8-field"><span>Approved event budget (simulation currency)</span><input id="m8-budget" type="number" min="1" value="'+escHtml(f.budget||"")+'"></label>'+
-        '<label class="m8-field"><span>Estimated total event cost</span><input id="m8-cost" type="number" min="1" value="'+escHtml(f.cost||"")+'"></label></div>'+
+        '<label class="m8-field"><span>Estimated total event cost</span><input id="m8-cost" type="number" min="1" value="'+escHtml(f.cost||"")+'"></label><label class="m8-field"><span>Ticket revenue per guest</span><input id="m8-ticket" type="number" min="1" value="'+escHtml(f.ticketPrice||"")+'"></label></div>'+
         '<h3>Supplier decision</h3><div class="m8-choice-grid">'+choice("supplier","confirmed","Written availability and terms confirmed",f.supplier)+choice("supplier","pending","Availability still pending",f.supplier)+choice("supplier","substitute","Approved alternative supplier confirmed",f.supplier)+'</div>'+
         '<div class="m8-note">The cost and budget values are scenario inputs, not industry benchmarks. Include food, beverage, labour, hire, décor, transport and contingency in your estimate.</div>';
     } else if(i===4) {
@@ -118,7 +119,7 @@
     if(i===0){f.client=val("m8-client");f.covers=val("m8-covers");f.date=val("m8-date");return !!f.client&&Number(f.covers)>=80&&!!f.date;}
     if(i===1){f.protocol=val("m8-protocol");return !!f.theme&&f.protocol.split(/\s+/).filter(Boolean).length>=25;}
     if(i===2){f.menu=val("m8-menu");return !!f.menuStyle&&f.menu.split(/\s+/).filter(Boolean).length>=30;}
-    if(i===3){f.budget=val("m8-budget");f.cost=val("m8-cost");return Number(f.budget)>0&&Number(f.cost)>0&&Number(f.cost)<=Number(f.budget)&&["confirmed","substitute"].includes(f.supplier);}
+    if(i===3){f.budget=val("m8-budget");f.cost=val("m8-cost");f.ticketPrice=val("m8-ticket");var covers=Number(f.covers)||120,available=Math.max(0,Number(S.funds||0)-Number(S.spent||0));return Number(f.budget)>0&&Number(f.cost)>0&&Number(f.cost)<=Number(f.budget)&&Number(f.budget)<=available&&Number(f.ticketPrice)>0&&covers*Number(f.ticketPrice)>=Number(f.cost)&&["confirmed","substitute"].includes(f.supplier);}
     if(i===4){f.foh=val("m8-foh");f.boh=val("m8-boh");var c=Number(f.covers)||120;return !!f.layout&&Number(f.foh)>=Math.ceil(c/12)&&Number(f.boh)>=Math.ceil(c/15);}
     if(i===5){return JSON.stringify(a.productionSequence||[])===JSON.stringify(["mise","brief","production","quality","pass"]);}
     if(i===6){return ["stop","verify","communicate"].every(function(x){return a.incidentActions.includes(x);});}
@@ -138,6 +139,7 @@
     if(action==="michelin-submit"){
       if(!collect(i)){toast("Complete the required fields and resolve the validation notes before continuing.","error");save();render();return true;}
       a.completed[KEYS[i]]=true;
+      if(i===7){var cap=S.academy.case8=S.academy.case8||{};cap.approved=true;cap.guests=Number(a.fields.covers)||120;cap.budget=Number(a.fields.budget)||0;cap.price=Number(a.fields.ticketPrice)||0;cap.incident={equipment:"safe",allergen:"safe"};cap.franchise=a.fields.franchise||"";}
       save();
       if(i<7){S.academy.caseRouteIndex[8]=i+1;save();render();}
       else {toast("Michelin Celebration & Franchise project completed. Open the case report to review the evidence.","success");render();}
@@ -147,5 +149,8 @@
     return false;
   }
   window.GSQ_CASE08={render:render,handle:handle,isComplete:complete,allComplete:allComplete,keys:KEYS.slice()};
-  if(Number(S.view)===29&&Number(S.academy&&S.academy.activeCase)===8)render();
+  var previousRender=window.render, previousHandle=window.handleAction;
+  window.render=function(){if(Number(S.view)===33&&Number(S.academy&&S.academy.activeCase)===8){render();return;}return previousRender.apply(this,arguments);};
+  window.handleAction=function(button){if(button&&Number(S.view)===33&&Number(S.academy&&S.academy.activeCase)===8&&handle(button))return true;return previousHandle.apply(this,arguments);};
+  if(Number(S.view)===33&&Number(S.academy&&S.academy.activeCase)===8)render();
 })();
