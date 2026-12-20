@@ -279,3 +279,42 @@ A module is not complete because it renders. It must pass all relevant gates:
 10. Merge only after acceptance evidence is recorded.
 
 **Current status:** this is the approved design baseline. The production application has not yet been migrated to this architecture. Existing root and v6 applications remain separate until a deliberate, tested consolidation plan is approved.
+
+
+---
+
+# Approved amendment — eight-case campaign (2026-12-19)
+
+This amendment records the user's explicit approval of an eight-case campaign. It supersedes every seven-case campaign count and every “post-game franchise” placement elsewhere in this document. The eight Module 1 safety missions are a nested learning sequence, not campaign cases.
+
+## Canonical campaign
+1. Restaurant Concept & Business Plan.
+2. Purchasing & Supply Chain.
+3. Menu & Recipe Development.
+4. Restaurant Opening & First Service.
+5. Safety, Quality & Emergency Response.
+6. Catering, Events & Delivery.
+7. Full Restaurant Operation & Critical Review.
+8. **Michelin Celebration & Franchise.**
+
+## Case 8 — Michelin Celebration & Franchise
+Case 8 is a full independent case with its own entry, workspace, story arc, learning sequence, Language Lab, operational simulation, unexpected incidents, assessment, report and closeout. It is not an epilogue or optional post-game screen.
+
+The restaurant prepares a gala banquet celebrating its Michelin stars. The event attracts VIP guests, press and potential franchise partners. The learner must deliver the banquet through the real restaurant workflow, then assess whether the business is ready to scale.
+
+**Operational scope:** analyse the event brief; design a special menu linked to the established concept and controlled recipes; calculate yields, portions, ingredient demand, allergens, food cost, labour, logistics, contingency and margin; plan purchasing/receiving/storage; schedule mise en place, stations, staff, equipment and service; configure floor/table plan and ticket routing; execute Kitchen/Bar/Dining Room production and QC; manage VIPs, press and reputation ethically; resolve incidents; evaluate franchise investment, fees/royalties, support, training, standards, supply capacity, quality assurance, risks, cash flow and scalability; submit a documented go / conditional-go / no-go decision.
+
+**Incidents:** supplier shortfall/delay, receiving discrepancy, equipment failure, production bottleneck, staffing gap, dietary/allergen change, VIP request, press issue and guest complaint. Each must have trigger, evidence, affected apps, responsible role, options, consequences, recovery and persistent record.
+
+**Six approved characters remain unchanged:** Mara Kovač (manager, VIP/guest relations, press and reputation); Luca Ferraro (suppliers/procurement/receiving); Elena Novak (menu/recipes/kitchen/quality); Theo Banks (staffing/service/floor operations); Sara Haddad (safety/allergens/HACCP); Noah Reid (event logistics/equipment/delivery). All six coordinate within their existing domains; no replacement core character.
+
+**Required deliverables:** gala brief; special menu and recipe pack; costing/budget/margin report; purchase and receiving evidence; production/station/staff plans; floor plan and event run sheet; incident register; guest/VIP/press report; franchise feasibility model and risk register; expansion decision; final Case 8 report.
+
+**Language Lab:** dedicated source-mapped lab, not a generic vocabulary game. Potential professional outputs include event proposal, menu presentation, staff briefing, supplier correspondence, event report, press/VIP communication and franchise pitch. Every textbook activity must cite exact inspected EXCELLENT! source title, module/unit, page/task and verified media filename/track. Uninspected items remain Pending inspection; original prompts are Project-authored. Never infer audio mappings.
+
+**Culinary Essentials source candidates requiring exact page/task inspection:** Culinary Catering Activities; Career Spotlight — Banquets and Catering; holding/service equipment; menu planning/design/pricing; standardized recipes and measurement/conversion; food-cost control; HACCP/flow of food; equipment, math and recipe cards; Business Plan Project Template. Candidate listing is not proof of import or verification.
+
+**Acceptance:** Case 8 uses the same canonical restaurant state as Cases 1–7; recipes, quantities, allergens, procurement and costs reconcile; no ticket bypasses quality/safety controls; incidents propagate and persist; franchise decision uses transparent assumptions and risk/capacity evidence; own Language Lab/report/assessment/closeout; included in routes, unlocks, SCORM, reporting and QA.
+
+## Campaign cases vs. safety missions
+The eight Module 1 safety missions are nested within the safety strand. They are not the eight campaign cases. Case 5 is the intensive safety/quality case; safety practices continue throughout all eight cases. Review runtime routes, dashboard labels, progress, unlocks, reports, SCORM state, tests and release notes for obsolete seven-case counts. Changing a displayed number without implementing Case 8 is not completion.
