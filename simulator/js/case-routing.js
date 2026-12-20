@@ -43,6 +43,9 @@
     ] },
     7: { title: "The Restaurant Critic", subtitle: "Mara · Final Mission", story: "The critic arrives incognito. All decisions from the previous cases shape the final service and restaurant review.", tasks: [
       { view: 20, label: "Complete the final critic mission", short: "Final service" }
+    ] },
+    8: { title: "Michelin Celebration & Franchise", subtitle: "Mara · Events & Growth Director", story: "Deliver a full recognition gala for VIP guests and press, coordinate the banquet and its live kitchen, resolve service incidents, review the event and build a responsible franchise expansion proposal.", tasks: [
+      { view: 33, label: "Plan and deliver the Michelin gala; submit the franchise plan", short: "Gala & franchise" }
     ] }
   };
 
@@ -85,7 +88,8 @@
     if (task.workspace === "catering") return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 5 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
     if (id === 6 && task.view === 15) return (S.orders || []).some(function (order) { return !!order.catering; });
-    if (id === 7 && task.view === 20) return !!(S.academy && S.academy.criticComplete);\n    if (id === 8 && task.view === 33) return !!(window.GSQ_CASE08 && window.GSQ_CASE08.allComplete());
+    if (id === 7 && task.view === 20) return !!(S.academy && S.academy.criticComplete);
+    if (id === 8 && task.view === 33) return !!(window.GSQ_CASE08 && window.GSQ_CASE08.allComplete());
     if (id === 1 && task.view === 4) return !!(S.design.style && S.design.furniture && floorPlanComplete());
     if (id === 1 && task.view === 27) return !!(S.academy && S.academy.industryBudget && S.academy.industryBudget.approved);
     if (id === 1 && task.view === 28) return !!(S.academy && S.academy.grantPitch && S.academy.grantPitch.submitted);
@@ -106,7 +110,8 @@
     if (id === 4) return Object.keys(S.staff || {}).length >= POSITIONS.length && (S.reservations || []).some(function (r) { return r.status === "assigned" || r.status === "seated"; }) && (S.orders || []).length > 0 && (S.orders || []).some(function (x) { return ["ready", "served", "feedback", "closed"].includes(x.status); });
     if (id === 5) return Object.keys(S.incidents || {}).length >= 2 || (S.operations && S.operations.incidentLog || []).length >= 2;
     if (id === 6) return (S.challenge && S.challenge.done || []).length > 0 && (S.orders || []).some(function (x) { return !!x.catering; });
-    if (id === 7) return !!(S.academy && S.academy.criticComplete);\n    if (id === 8) return !!(window.GSQ_CASE08 && window.GSQ_CASE08.allComplete());
+    if (id === 7) return !!(S.academy && S.academy.criticComplete);
+    if (id === 8) return !!(window.GSQ_CASE08 && window.GSQ_CASE08.allComplete());
     return false;
   }
 
