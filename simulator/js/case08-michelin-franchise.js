@@ -142,7 +142,7 @@
       if(i===7){var cap=S.academy.case8=S.academy.case8||{};cap.approved=true;cap.guests=Number(a.fields.covers)||120;cap.budget=Number(a.fields.budget)||0;cap.price=Number(a.fields.ticketPrice)||0;cap.incident={equipment:"safe",allergen:"safe"};cap.franchise=a.fields.franchise||"";}
       save();
       if(i<7){S.academy.caseRouteIndex[8]=i+1;save();render();}
-      else {toast("Michelin Celebration & Franchise project completed. Open the case report to review the evidence.","success");render();}
+      else {S.academy.caseRouteComplete=S.academy.caseRouteComplete||{};S.academy.caseRouteComplete[8]=true;S.view=22;save();window.render();toast("Michelin Celebration & Franchise project completed. Review the case report to close the campaign.","success");}
       return true;
     }
     if(action==="michelin-back"){S.academy.caseRouteIndex[8]=Math.max(0,i-1);save();render();return true;}
