@@ -1,4 +1,4 @@
-GOLDEN SERVICE QUEST 5.3.0 · COURSEBOOK LANGUAGE LAB + FINAL AUDIT
+GOLDEN SERVICE QUEST 5.3.0 · COURSEBOOK LANGUAGE LAB + EIGHT-CASE CAMPAIGN
 
 Validation performed
 - JavaScript syntax checked for every file in js/.
@@ -22,8 +22,8 @@ Validation limits
 - The browser security policy blocked opening a local file:// package for visual preview. Static JavaScript, activity-data, SCORM XML and resource checks passed.
 - A live Moodle SCORM launch was not available, so LMS resume and grade reporting still need confirmation in Moodle.
 
-Case 08 integration — Final Safety Audit
-- Added Case 08 to the existing Case Academy hub; it unlocks only after Case 07 is complete.
+Module 1 Final Safety Audit — separate project
+- The Final Safety Audit project is separate from campaign case numbering; it no longer claims or completes campaign Case 08.
 - Added 35 sequential project screens, one Continue action per screen, a screen progress bar, editable project fields and a dynamic inspection-sheet builder.
 - Included the source project requirements, suggested interview questions, Safety Manual task, HACCP task and selected Review and Applications activities.
 - Preserved the distinction between source requirements and simulator scaffolding; local inspection rules and emergency contacts are not invented.
@@ -32,3 +32,10 @@ Case 08 integration — Final Safety Audit
 - Static validation: Case 08 JavaScript syntax passed; manifest XML parsed; every manifest-declared resource exists.
 - Case 08 data array contains 35 screens.
 - A live browser visual test and Moodle SCORM launch were not available in this build session; verify navigation, project persistence, mobile layout and LMS completion after import.
+
+
+## Case 08 campaign integration — 20 December 2026
+- Added the Michelin Celebration & Franchise campaign case, with its own eight-stage event workflow and dedicated Language Lab.
+- Added source-aligned Culinary Essentials / EXCELLENT! references and authored learning tasks; the separate Module 1 Final Safety Audit remains a standalone project.
+- Static JavaScript syntax checks passed for the new and modified campaign modules; SCORM manifest XML parsed and the new resources were found in the manifest.
+- Browser interaction, saved-state regression, full package resource validation and live Moodle SCORM launch have not yet been completed.
