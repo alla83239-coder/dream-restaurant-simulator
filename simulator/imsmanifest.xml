@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<manifest identifier="MANIFEST_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520" version="1.0"
+<manifest identifier="MANIFEST_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520" version="1.0"
  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
- <organizations default="ORG_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520"><organization identifier="ORG_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520"><title>Golden Service Quest</title>
-  <item identifier="ITEM_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520" identifierref="RES_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520" isvisible="true"><title>Golden Service Quest 5.3.0 · Restaurant English Simulation · 8 Cases</title></item>
+ <organizations default="ORG_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520"><organization identifier="ORG_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520"><title>Golden Service Quest</title>
+  <item identifier="ITEM_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520" identifierref="RES_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520" isvisible="true"><title>Golden Service Quest 5.3.0 · Restaurant English Simulation · 8 Cases</title></item>
  </organization></organizations>
- <resources><resource identifier="RES_GSQ_LANGUAGE_LAB_SEVEN_CASE_ENGLISH_LABS_V520" type="webcontent" adlcp:scormtype="sco" href="index.html">
+ <resources><resource identifier="RES_GSQ_LANGUAGE_LAB_EIGHT_CASE_ENGLISH_LABS_V520" type="webcontent" adlcp:scormtype="sco" href="index.html">
   <file href="index.html" />
   <file href="css/main.css" />
   <file href="css/language-lab-case1.css" />
   <file href="css/case-routing.css" />
   <file href="css/practical-case1.css" />
   <file href="css/desktop-shell.css" />
+  <file href="css/case08-michelin.css" />
   <file href="js/assets.js" />
   <file href="js/data.js" />
   <file href="js/menu-expansion.js" />
@@ -40,6 +41,7 @@
   <file href="js/desktop-shell.js" />
   <file href="js/case-routing.js" />
   <file href="js/case08-project.js" />
+  <file href="js/case08-michelin-franchise.js" />
   <file href="assets/audio/module-1-track-02.mp3" />
   <file href="assets/audio/module-1-track-04.mp3" />
   <file href="assets/audio/module-1-track-06.mp3" />
@@ -205,6 +207,7 @@
   <file href="assets/images/recipe-visual-083.jpg" />
   <file href="assets/images/recipe-visual-084.jpg" />
  </resource>  <file href="js/language-labs-expanded.js" />
+  <file href="js/case08-language-lab.js" />
   <file href="assets/audio/module-1-track-10.mp3" />
   <file href="assets/audio/module-1-track-15.mp3" />
   <file href="assets/audio/module-1-track-21.mp3" />
